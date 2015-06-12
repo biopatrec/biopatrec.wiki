@@ -26,7 +26,7 @@ It is probably not a surprise for anybody the fact that the media tend to exagge
  * Although the previous points are rather pessimistic, there are a lot of intelligent and dedicated people trying to improve robotic prostheses, so we'll get there!
 
 ## Media on artificial limbs 
-*Control*
+**Control**
  * [Prosthetic Limbs, Controlled by Thought](http://www.nytimes.com/2015/05/21/technology/a-bionic-approach-to-prosthetics-controlled-by-thought.html?ref=technology&_r=1) by The New York Time, May 2014.
  * [Can modern prosthetics actually help reclaim the sense of touch?](http://youtu.be/16dlxeDxuWM) by PBS, Feb 2015.
  * [The Chuck Yeager of advanced arm prosthetics](http://www.pbs.org/newshour/updates/chuck-yeager-advanced-arm-prosthetics/) by PBS, Feb 2015.
@@ -50,7 +50,7 @@ It is probably not a surprise for anybody the fact that the media tend to exagge
  * ['60 Minutes': Revolutionizing prosthetics](http://cnettv.cnet.com/2001-1_53-50005779.html) by CBS News sometime before 2009.
  * [Cutting edge prosthetic arms](http://www.youtube.com/watch?v=T6R5bm6qx2E) by Pentagon Channel sometime before May 2008.
 
-*Hardware*
+**Hardware**
  * [Amputee Makes History with APL’s Modular Prosthetic Limb](https://www.youtube.com/watch?v=9NOncx2jU0Q) by JHU, Dec 2014.
  * [Darpa's super-dexterous robot arm gets FDA approval](http://www.wired.co.uk/news/archive/2014-05/12/darpa-robotic-limb-fda-approval) by Wired UK, May 2014.
  * [How its Made Artificial Limbs (socket attachment)](https://www.youtube.com/watch?v=y1T9sS4A7To) by How Its Made, 21 Jan 2014.
@@ -58,21 +58,21 @@ It is probably not a surprise for anybody the fact that the media tend to exagge
  * [Modular Prosthetic Limb](http://www.youtube.com/watch?v=3HsccKwoeOM&feature=related) by JHU/APL sometime before Feb 2011.
  * [Dean Kamen's Robotic "Luke" Arm](http://youtu.be/R0_mLumx-6Y) by Spectrum Magazine in 2008.
 
-*Hardware on budget*
+**Hardware on budget**
  * [Low-cost 3D-printed prosthetic hand to be tested on amputees in Ecuador](http://www.gizmag.com/3d-printed-prosthetic-hand/34615/?utm_source=Gizmag+Subscribers&utm_campaign=30149df3b2-UA-2235360-4&utm_medium=email&utm_term=0_65b67362bd-30149df3b2-76705984) by Gizmag in Nov 2014.
  * [The Boy and the Bionic Hand](http://www.gereports.com/post/93402305860/the-boy-and-the-bionic-hand-a-chance-hospital) by GE in Aug 2014.
  * [Inexpensive home-brewed prostheses created using 3D printers](http://www.gizmag.com/inexpensive-prostheses/26009/) by Gizmag in Jan 2013.
 
-*Alternatives*
+**Alternatives**
  * [7 Finger Robot](http://youtu.be/FTJW5YSRZhw) by MIT July 2014.
 
-== Media on commercially available prostheses ==
+## Media on commercially available prostheses
 
  * [iLimb Digitis](http://youtu.be/uf0IeSwZRGA) by Digital Trends Mar 2014.
  * [The bionic hand with the human touch](http://edition.cnn.com/video/?/video/business/2013/01/31/make-create-innovate-i-limb-prosthetics-will-am-britney-spears.cnn#/video/business/2013/01/31/make-create-innovate-i-limb-prosthetics-will-am-britney-spears.cnn) by CNN in Jan 2013.
  * [Amputee Patrick demonstrates his new bionic hand](http://www.bbc.co.uk/news/health-13378036) by BBC news in May 2011.
 
-== Media related BioPatRec ==
+## Media related BioPatRec 
 
  * [Why Amputees Get Virtual Reality Limbs](https://www.youtube.com/watch?v=tRmYNwWRR78) by Dnews in Mar 2014.
  * [Phantom menace: augmented reality eases missing limb pain](https://theconversation.com/phantom-menace-augmented-reality-eases-missing-limb-pain-23479) by The Conversention in Feb 2014.
@@ -82,11 +82,11 @@ It is probably not a surprise for anybody the fact that the media tend to exagge
   * [Futuremag #16](http://www.futuremag.fr/emission/emission-16) by ARTE May 2014 (French, starts 08:20)
   * [Futuremag #16](http://www.futuremag.de/sendung/sendung-16) by ARTE May 2014 (German, starts 08:20)
 
-== Talks and Academic Lectures ==
+## Talks and Academic Lectures 
 
 Keep in mind that presenters would mostly focused on their group's work, and of course their own approach to the different problems.
 
-==== Control ====
+### Control 
  * [Bionic limbs integrated to bone, nerves, and muscles](http://youtu.be/V4UQU4392wM) by Max Ortiz Catalan at TEDx Göteborg, Nov 2014.
  * [Targeted Muscle Reinnervation](https://www.youtube.com/watch?v=6J_I9NlkHJc) by Pedro Irazoqui at nanoHUB.org, Apr 2014.
  * [The new bionics that let us run, climb and dance](http://www.ted.com/talks/hugh_herr_the_new_bionics_that_let_us_run_climb_and_dance#t-534507) by Hugh Herr at TED,  Mar 2014.
@@ -94,14 +94,14 @@ Keep in mind that presenters would mostly focused on their group's work, and of 
  * [Bionic Being: The New Prosthetics](http://youtu.be/3dGgSuaQg1s) by Shawn Kelly at Carnegie Mellon University, Jun 2011.
  * [Robotics: New Possibilities in Prosthetic Limbs](http://www.youtube.com/watch?v=y_NGycsdW5o) by Michael Goldfarb at Vanderbilt University, 2010.
 
-==== Hardware ====
+### Hardware 
  * [Developing world's lightest ever prosthetic hand](https://youtu.be/75wpABkscHU) by Gerwin Smit at TEDx Delft, Dec 2013.
  * [A helping hand with prosthetics](https://www.youtube.com/watch?v=jaRNbgRK8k4) by Joel Gibbard at TEDx Exeter, Apr 2013.
  * [The sore problem of prosthetic limbs](http://www.ted.com/talks/david_sengeh_the_sore_problem_of_prosthetic_limbs) by David Sengeh at TED, Mar 2014.
  * [The $80 prosthetic knee that's changing lives](http://www.ted.com/talks/krista_donaldson_the_80_prosthetic_knee_that_s_changing_lives) by Krista Donaldson at TED Women, Dec 2013.
  * [New prosthetic arm for veterans](http://www.youtube.com/watch?v=RiJzJ771vDw) by Dean Kamen at TED, Mar 2007.
 
-==== Motivational ====
+### Motivational
  * [The aesthetics of prosthetics](https://youtu.be/uCZAmTAveII) by Kevin Connolly at TEDxBozeman, Apr 2012.
  * [Living beyond limits](https://www.youtube.com/watch?v=N2QZM7azGoA&sns%3Dem) by Amy Purdy at TED, Jun 2011.
  * [Changing my legs - and my mindset](http://www.ted.com/talks/aimee_mullins_on_running) by Aimee Mullins at TED, Feb 1998.
