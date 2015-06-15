@@ -1,4 +1,4 @@
-  * [Home](http://code.google.com/p/biopatrec/)
+  * [Home](https://github.com/biopatrec/biopatrec/wiki)
   * [Highlights](BioPatRec_Highlights.md)
   * [Startup Guide](BioPatRec_StartupGuide.md)
   * [Requirements](BioPatRec_Requirements.md)
