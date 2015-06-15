@@ -9,7 +9,7 @@ The Virtual Reality Environment (VRE) is written using Ogre3D, so when loading t
 
 The VRE can be started but will not run until a Socket Connection is setup. During startup it listens to port **23068** for incoming connections on the local machine. Then a TCP connection is setup with the environment, where the data for movements is transferred according to the [VRE\_Protocol](VRE_Protocol.md).
 
-A feature of the VRE is the [TACTest](TACTest.md). This is a test to see how fast a user can go to a desired position, for instance to close the hand, and will provide concrete data for direct comparison between pattern recognitions.
+A feature of the VRE is the [TACTest](TAC_Test.md). This is a test to see how fast a user can go to a desired position, for instance to close the hand, and will provide concrete data for direct comparison between pattern recognitions.
 
 When using the VRE you cannot perform movements that are not supported. To see a list of the supported movements see the map of dofs in [VRE\_Protocol](VRE_Protocol.md) page.
 
