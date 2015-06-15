@@ -8,10 +8,10 @@
   * [Source Code](SourceCode.md)
   * [BioPatRec](BioPatRec.md)
     * [Comm](Comm.md)
-    * SigRecordings
-    * SigTreatment
-    * SigFeatures
-    * PatRec
+    * [SigRecordings](SigRecordings.md)
+    * [SigTreatment](SigTreatment.md)
+    * [SigFeatures](SigFeatures.md)
+    * [PatRec](PatRec.md)
     * [Control](Control.md)
   * Structures:
     * [recSession](recSession.md)
