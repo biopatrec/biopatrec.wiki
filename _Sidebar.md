@@ -6,7 +6,7 @@
     * [RoadMap\_TVA](RoadMap_TVA.md)
     * [RoadMap\_TRE](RoadMap_TRE.md)
   * [Source Code](SourceCode.md)
-  * BioPatRec
+  * [BioPatRec](BioPatRec.md)
     * [Comm](Comm.md)
     * SigRecordings
     * SigTreatment
