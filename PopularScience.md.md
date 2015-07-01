@@ -1,5 +1,6 @@
 # Popular “Science” on Artificial Limbs / Bionic Limbs / Robotic Prostheses #
 
+
 If you are looking at this page as an introduction to the field, or just for curiosity, please be aware that the content of these articles has not been scientifically reviewed, and therefore any information provided must be taken with caution, and not as the absolute truth. Of course, we cannot generalize completely, as few of them can be rather accurate.
 
 It is probably not a surprise for anybody the fact that the media tend to exaggerate and raise false expectations on what science and technology can currently offer. At the same time, there is no doubt that the amount and quality of the work done by the scientists and engineers featured in these videos deserves recognition and respect. Unfortunately, their work is often misinterpreted by some “journalist” that feel that without exaggerated promises of futuristic achievements, it is not interesting enough to be published. With that being said, it is our responsibility as a community of professionals and scientists to share and comment on these articles, so please feel free to do so!
