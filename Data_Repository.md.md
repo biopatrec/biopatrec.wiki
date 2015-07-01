@@ -1,8 +1,8 @@
-This folder contains a repository of myoelectric recording sessions ([recSession](recSession.md)) useful for development, as well as for algorithms benchmarking on common data sets.
+The recording session described below can be download from the [data repository](https://github.com/biopatrec/biopatrec/tree/Data_Repository) branch. We recommend to place the folders containing these files into a folder called "Data repository" within the BioPatRec root folder.
+
+This is a repository of myoelectric recording sessions ([recSession](recSession.md)) useful for development, as well as for algorithms benchmarking on common data sets.
 
 Remember that even if you are using the same data to compare different algorithms, small variations in signal processing and training settings can make a difference on the final results.
-
-The recording session described below can be download from the data repository branch
 
 ## 10mov4chUntargetedForearm ##
   * 10 hand and wrist motions
