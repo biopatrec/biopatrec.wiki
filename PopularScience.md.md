@@ -25,6 +25,7 @@ It is probably not a surprise for anybody the fact that the media tend to exagge
 
 ## Media on artificial limbs ##
 **Control**
+  * [An artificial leg which can feel and reduce pain](http://www.euronews.com/2015/06/11/an-artificial-leg-which-can-feel-and-reduce-pain/) by Euronews, Jun 2015.
   * [Prosthetic Limbs, Controlled by Thought](http://www.nytimes.com/2015/05/21/technology/a-bionic-approach-to-prosthetics-controlled-by-thought.html?ref=technology&_r=1) by The New York Times, May 2014.
   * [Can modern prosthetics actually help reclaim the sense of touch?](http://youtu.be/16dlxeDxuWM) by PBS, Feb 2015.
   * [The Chuck Yeager of advanced arm prosthetics](http://www.pbs.org/newshour/updates/chuck-yeager-advanced-arm-prosthetics/) by PBS, Feb 2015.
