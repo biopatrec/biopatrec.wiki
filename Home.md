@@ -1,3 +1,5 @@
+**NOTE: We are just moving from Google Code!!! so there might be a few problems in the wiki with images and descriptions.**
+
 BioPatRec is a research platform (on MATLAB) that allows you to easily implement algorithms to be tested in a real-life and challenging problem: The control of artificial limbs via the decoding (or pattern recognition) of bioelectric signals. Algorithms in the following areas apply:
 
 * Signal processing
