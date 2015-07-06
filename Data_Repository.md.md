@@ -4,7 +4,7 @@ This is a repository of myoelectric recording sessions ([recSession](recSession.
 
 Remember that even if you are using the same data to compare different algorithms, small variations in signal processing and training settings can make a difference on the final results.
 
-## 10mov4chUntargetedForearm ##
+##[10mov4chUntargetedForearm](https://github.com/biopatrec/biopatrec/tree/Data_Repository/10mov4chForearmUntargeted)##
   * 10 hand and wrist motions
     * Hand Open/Close
     * Wrist Flex/Extend
@@ -33,7 +33,7 @@ Remember that even if you are using the same data to compare different algorithm
     * Galvanic isolation rated to 1,500 Vrms
   * Signals were digitized at 2 kHz with a 14-bits resolution.
 
-## 6mov8chUFS (Untargeted Forearm Simultaneous) ##
+##[6mov8chUFS (Untargeted Forearm Simultaneous)](https://github.com/biopatrec/biopatrec/tree/Data_Repository/6mov8chFUS)##
   * 27 clases
     * 6 Individual hand and wrist motions
       * Hand Open/Close
