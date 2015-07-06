@@ -21,7 +21,7 @@ Currently, the model being developed, is split into four parts:
 
 Each of the three first parts, are representing the steps in the model from the work of Fougner <sup>[1]</sup>, and beside the model is a scenario of simultaneous proportional control, see figure under this paragraph. The last part, system training, is containing information about the training of the system, thereof [SGT](NTNU_Screen_guided_training.md) and [PGT](NTNU_Prosthesis_guided_training.md). In the figure being shown, the system training is fed into part 4 during the offline-training of the algorithms.
 
-![https://biopatrec.googlecode.com/svn/wiki/img/Prosthesis_Control_Model_and_SimProp2D.jpg](https://github.com/biopatrec/biopatrec/blob/master/wiki/img/Prosthesis_Control_Model_and_SimProp2D.jpg)
+![https://github.com/biopatrec/biopatrec/blob/wiki/img/Prosthesis_Control_Model_and_SimProp2D.jpg](https://github.com/biopatrec/biopatrec/blob/wiki/img/Prosthesis_Control_Model_and_SimProp2D.jpg)
 
 # Source code #
 
