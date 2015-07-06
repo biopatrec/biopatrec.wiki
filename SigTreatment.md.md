@@ -7,7 +7,7 @@ The signal treatment module contains routines to:
   * Remove movements and channels which are of no interest (for any reason)
   * Remove transient periods of the contraction (if required). This is done by selecting a contraction time percentage (cTp) between 0 and 1. A cTp of 0.7 is recommended as it includes part of the transient period. The following picture illustrates its effect:
 
-![https://biopatrec.googlecode.com/svn/wiki/img/Biopatrec_paper/cTp.jpg](https://github.com/biopatrec/biopatrec/blob/master/wiki/img/Biopatrec_paper/cTp.jpg)
+![https://github.com/biopatrec/biopatrec/blob/wiki/img/Biopatrec_paper/cTp.jpg](https://github.com/biopatrec/biopatrec/blob/wiki/img/Biopatrec_paper/cTp.jpg)
 > _[Fig. 2 from BioPatRec paper](http://www.scfbm.org/content/8/1/11)_
 
 
@@ -27,7 +27,7 @@ The signal treatment module contains routines to:
     * overlap (if required)
     * Number of time windows per set (training, validation and testing)
 
-![https://biopatrec.googlecode.com/svn/wiki/img/Biopatrec_paper/Biopatrec_siganlprocessing_timewindow.png](https://github.com/biopatrec/biopatrec/blob/master/wiki/img/Biopatrec_paper/Biopatrec_siganlprocessing_timewindow.png)
+![https://github.com/biopatrec/biopatrec/blob/wiki/img/Biopatrec_paper/Biopatrec_siganlprocessing_timewindow.png](https://github.com/biopatrec/biopatrec/blob/wiki/img/Biopatrec_paper/Biopatrec_siganlprocessing_timewindow.png)
 > _[Fig. 3 from BioPatRec paper](http://www.scfbm.org/content/8/1/11)_
 
 These functions are easily accessible from the [GUI\_SigTreatment](GUI_SigTreatment.md) which is loaded by the [Load\_patRec](Load_patRec.md) function requiring [recSession](recSession.md). Once the signal segmentation is accomplished, feature extraction continues [SigFeatures](SigFeatures.md). Additionally, filters can also be called in the GUI\_Recordings for one-shot recordings.
@@ -40,7 +40,7 @@ A summary of features can be find in [BioPatRec\_Highlights](BioPatRec_Highlight
 
 The following illustration shows how the myoelectric signals were treated in the [BioPatRec paper](http://www.scfbm.org/content/8/1/11) experiment.
 
-![https://biopatrec.googlecode.com/svn/wiki/img/Biopatrec_paper/Biopatrec_signaltreatment.png](https://github.com/biopatrec/biopatrec/blob/master/wiki/img/Biopatrec_paper/Biopatrec_signaltreatment.png)
+![https://github.com/biopatrec/biopatrec/blob/wiki/img/Biopatrec_paper/Biopatrec_signaltreatment.png](https://github.com/biopatrec/biopatrec/blob/wiki/img/Biopatrec_paper/Biopatrec_signaltreatment.png)
 > _[Fig. 7 from BioPatRec paper](http://www.scfbm.org/content/8/1/11)_
 
 # More signal treatment? #
