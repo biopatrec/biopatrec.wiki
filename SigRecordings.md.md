@@ -22,7 +22,7 @@ The following illustration is an example of the recording session GUI in the [Bi
 ## Ramp Recording Session ##
 This is similar to the standard recording session but using an increasing muscular effort. During the recording session the subject is guided by a visual indicator to gradually increase the contraction effort over time (ramp-like).
 
-![https://biopatrec.googlecode.com/svn/wiki/img/BioPatRec_TRE/Biopatrec_TRE_ramptracking.png](https://github.com/biopatrec/biopatrec/blob/master/wiki/img/BioPatRec_TRE/Biopatrec_TRE_ramptracking.png)
+![https://github.com/biopatrec/biopatrec/blob/wiki/img/BioPatRec_TRE/Biopatrec_TRE_ramptracking.png](https://github.com/biopatrec/biopatrec/blob/wiki/img/BioPatRec_TRE/Biopatrec_TRE_ramptracking.png)
 
 The system instantaneously calculates the level of effort of the user and displays it on the ramp, giving a feedback to the user by which is possible to manage the correct variation of effort during the recording. In order to calculate the "amount of effort" and to be able to represent it on the guide ramp, the system needs two more recording sessions that must be made necessarily before the main recording. At first, user is asked to remain in a relaxed position, so acquiring the minimum voluntary contraction. After that, the user is asked to do a quick recording session performing all selected movements with maximum effort possible (maximum voluntary contraction). With these data, the system will be able to calculate an instantaneous average effort and represent it by putting it in proportion between the minimum and the maximum effort previously recorded.
 
