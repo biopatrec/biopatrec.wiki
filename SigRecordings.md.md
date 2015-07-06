@@ -16,7 +16,7 @@ The recording session is facilitated by a GUI showing the user which motions nee
 
 The following illustration is an example of the recording session GUI in the [BioPatRec paper](http://www.scfbm.org/content/8/1/11) experiment.
 
-![https://biopatrec.googlecode.com/svn/wiki/img/BioPatRec_TRE/Biopatrec_TRE_recordingsession.png](https://github.com/biopatrec/biopatrec/blob/master/wiki/img/BioPatRec_TRE/Biopatrec_TRE_recordingsession.png)
+![https://github.com/biopatrec/biopatrec/blob/wiki/img/BioPatRec_TRE/Biopatrec_TRE_recordingsession.png](https://github.com/biopatrec/biopatrec/blob/wiki/img/BioPatRec_TRE/Biopatrec_TRE_recordingsession.png)
 > _[Fig. 6 from BioPatRec paper](http://www.scfbm.org/content/8/1/11)_
 
 ## Ramp Recording Session ##
@@ -28,10 +28,10 @@ The system instantaneously calculates the level of effort of the user and displa
 
 The result after a dynamic recording session should be, more or less, like the image below.
 
-![https://biopatrec.googlecode.com/svn/wiki/img/BioPatRec_TRE/Biopatrec_TRE_rampexample.png](https://github.com/biopatrec/biopatrec/blob/master/wiki/img/BioPatRec_TRE/Biopatrec_TRE_rampexample.png)
+![https://github.com/biopatrec/biopatrec/blob/wiki/img/BioPatRec_TRE/Biopatrec_TRE_rampexample.png](https://github.com/biopatrec/biopatrec/blob/wiki/img/BioPatRec_TRE/Biopatrec_TRE_rampexample.png)
 
 # Recording GUI #
 
 Regardless to the type of recording you are doing, single or complete session, you will see your acquired signals in the same GUI. The GUI\_Recording has been optimized and included into BioPatRec TRE release. It allows the user to see more then 4 input channels in the same time. The new GUI has been done with special regard to the efficiency, trying to reduce the plotting latency, and so, the Matlab interference with the acquisition process. The signals plot is divided into two windows, one dedicated to the time and one dedicated to the frequency. The different channels are shifted along the vertical axe and indicated by the channel index on the left side of the windows. When the recording is complete you can see the previous acquisition set displayed in the two figures. Only at this point the GUI let the user access the process tools available on the right side of the plots. Using the channel plot tool the user can select only one channel and see it with more detail, or he can choose to come back to the previous "all togheter plot" by pressing on "Plot All". It is possible to apply filters or features extraction using the respective tools, and it is always possible to restore the signals by pressing "Plot All" button. With the button "Load" the user can check a previous recording or a recording session, in the second case the "Show Recording Session" GUI will help the user to select which movement to plot, giving also all the details about the selected recording session. All these tools are briefly summarized in the following figure.
 
-![https://biopatrec.googlecode.com/svn/wiki/img/BioPatRec_TRE/BioPatRec_TRE_RecordingGUI.png](https://github.com/biopatrec/biopatrec/blob/master/wiki/img/BioPatRec_TRE/BioPatRec_TRE_RecordingGUI.png)
+![https://github.com/biopatrec/biopatrec/blob/wiki/img/BioPatRec_TRE/BioPatRec_TRE_RecordingGUI.png](https://github.com/biopatrec/biopatrec/blob/wiki/img/BioPatRec_TRE/BioPatRec_TRE_RecordingGUI.png)
