@@ -24,7 +24,7 @@ BioPatRec is structured in different modules, and their related routines can be 
 
 See [BioPatRec\_Roadmap](BioPatRec_Roadmap.md) for quick overview of the relevant functions in each module.
 
-![master/wiki/img/Biopatrec_flow.png](https://github.com/biopatrec/biopatrec/blob/wiki/img/Biopatrec_flow.png)
+![https://github.com/biopatrec/biopatrec/blob/wiki/img/Biopatrec_flow.png](https://github.com/biopatrec/biopatrec/blob/wiki/img/Biopatrec_flow.png)
 
 BioPatRec has a modular design based in data structures. This means that as long as you use the same data structures, you can use different modules independently if you wish.
 
