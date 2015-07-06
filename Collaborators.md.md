@@ -1,14 +1,20 @@
 # Who's in? #
 
-  * Max Ortiz C., EE, PhD.c
+  * Max Ortiz Catalan, PhD.
     * Natural Control of Artificial Limbs Through an Osseointegrated Implant
-    * **Chalmers University of Technology / Centre of Orthopaedic Osseointegration / Integrum AB, Sweden**
+    * **Chalmers University of Technology / Centre for Advanced Reconstruction of Extremities / Integrum AB, Sweden**
     * BioPatRec developer
 
-  * Nichlas Sander, MSc.
-    * Biomedical Engineering and Computer Science
+  * Morten Bak Kristoffersen, MSc.
+    * Medialogy
     * **Chalmers University of Technology / Integrum AB, Sweden**
-    * [VRE](VRE.md) developer
+    * Originally at **Aalborg University, Denmark**
+    * BioPatRec interest: Augmented Reality
+
+  * Enzo Mastinu, PhD.c
+    * Prosthetic control and digital electronics
+    * **Chalmers University of Technology / Integrum AB, Sweden**
+    * BioPatRec developer
 
 ## Pre-release versions of BioPatRec have been shared to: ##
 
@@ -72,10 +78,10 @@
     * **University of Arkansas at Little Rock, USA**
     * BioPatRec interest: Signal processing and myoelectric control
 
-  * Morten Bak Kristoffersen, MSc.
-    * Medialogy
-    * **Aalborg University, Denmark**
-    * BioPatRec interest: Augmented Reality
+  * Nichlas Sander, MSc.
+    * Biomedical Engineering and Computer Science
+    * **Chalmers University of Technology / Integrum AB, Sweden**
+    * [VRE](VRE.md) developer
 
   * Veronika Handrick, MSc.c
     * Biomedical Eng.
