@@ -1,6 +1,6 @@
 # Feature extraction #
 
-![https://biopatrec.googlecode.com/svn/wiki/img/Biopatrec_paper/Biopatrec_signalfeatures_featurevectors.png](https://github.com/biopatrec/biopatrec/blob/master/wiki/img/Biopatrec_paper/Biopatrec_signalfeatures_featurevectors.png)
+![https://github.com/biopatrec/biopatrec/blob/wiki/img/Biopatrec_paper/Biopatrec_signalfeatures_featurevectors.png](https://github.com/biopatrec/biopatrec/blob/wiki/img/Biopatrec_paper/Biopatrec_signalfeatures_featurevectors.png)
 _Feature vectors constructed from myoelectric signals.  [Fig. 4 from BioPatRec paper](http://www.scfbm.org/content/8/1/11)_
 
 Although there are few PatRec algorithms that can be feed directly with time series, such as myoelectric signals, the vast majority require discrete values. In our case, these signal features are extracted from fixed time windows, or signal segmentation, handle by SigTreatment.
