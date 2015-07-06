@@ -27,7 +27,7 @@ These are (r x c) matrices where
   * r = rows = number of data sets
   * c = columns = number of outputs
 
-![https://biopatrec.googlecode.com/svn/wiki/img/Biopatrec_paper/Biopatrec_patternrecognition_thexSets.png](https://github.com/biopatrec/biopatrec/blob/master/wiki/img/Biopatrec_paper/Biopatrec_patternrecognition_thexSets.png)
+![https://github.com/biopatrec/biopatrec/blob/wiki/img/Biopatrec_paper/Biopatrec_patternrecognition_thexSets.png](https://github.com/biopatrec/biopatrec/blob/wiki/img/Biopatrec_paper/Biopatrec_patternrecognition_thexSets.png)
 > [Fig. 5 from BioPatRec paper](http://www.scfbm.org/content/8/1/11)
 
 
