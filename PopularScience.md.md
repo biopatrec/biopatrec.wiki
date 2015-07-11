@@ -100,7 +100,8 @@ Keep in mind that presenters would mostly focused on their group's work, and of 
   * [The $80 prosthetic knee that's changing lives](http://www.ted.com/talks/krista_donaldson_the_80_prosthetic_knee_that_s_changing_lives) by Krista Donaldson at TED Women, Dec 2013.
   * [New prosthetic arm for veterans](http://www.youtube.com/watch?v=RiJzJ771vDw) by Dean Kamen at TED, Mar 2007.
 
-#### Motivational ####
+#### Inspirational ####
+  * [Baby charlotte Grows](http://attitudelive.com/documentary/baby-charlotte-grows) by AttitudeLive, 2015.
   * [The aesthetics of prosthetics](https://youtu.be/uCZAmTAveII) by Kevin Connolly at TEDxBozeman, Apr 2012.
   * [Living beyond limits](https://www.youtube.com/watch?v=N2QZM7azGoA&sns%3Dem) by Amy Purdy at TED, Jun 2011.
   * [Changing my legs - and my mindset](http://www.ted.com/talks/aimee_mullins_on_running) by Aimee Mullins at TED, Feb 1998.
