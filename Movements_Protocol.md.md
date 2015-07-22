@@ -27,9 +27,9 @@ The movements are initialised in the _Load\_patRec_ function by _InitMotors_. Th
 
 For each line the movements follow this standard:
 
-|#1|#2|#3|#4|#5|
-|:-|:-|:-|:-|:-|
-|id|name|vre byte|direction|motor object index|
+\#1 | \#2 | \#3 | \#4 | \#5 
+--- | --- | --- | --- | ---  
+id | name | vre byte | direction | motor object index 
 
 Each movement is then created using the movement class (movement.m).
 
@@ -39,8 +39,8 @@ The last parameter is an identifier to state which motor is connected to the mov
 
 The motors are initialised in the _Load\_patRec_ function, before the movements. They are retrieved from _motors.def_ where each line represents a motor and its position or speed during activation (in percentage).
 
-|#1|#2|#3|
-|:-|:-|:-|
+\#1 | \#2 | \#3
+--- | --- | --- 
 |id|type|percentage of position or speed|
 
 Each movement is then created using the motor class (motor.m).
