@@ -29,5 +29,11 @@ The data repository is available at the branch "[Data_Repository](https://github
    * SVN checkout address: https://github.com/biopatrec/biopatrec/branches/Data_Repository/6mov8chFUS_MLP_Topologies
 
 ## Step-by-Step instructions using Tortoise SVN
-
+ * Download and install _TortoiseSVN_
+ * Create a new folder in the desired directory
+ * Right click on the folder and click on _SVN Checkout_ in the dropdown menu, a _Checkout_ GUI will open
+ * Here paste in _URL of repository_ the checkout address of the desired recording session (from the list above).  
+ * Click ok
+ * The recording session is downloading
+  
 
