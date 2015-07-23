@@ -30,10 +30,10 @@ The data repository is available at the branch "[Data_Repository](https://github
 
 ## Step-by-Step instructions using Tortoise SVN
  * Download and install _TortoiseSVN_
- * Create a new folder in the desired directory
+ * Create a new folder in the desired directory of your computer
  * Right click on the folder and click on _SVN Checkout_ in the dropdown menu, a _Checkout_ GUI will open
- * Here paste in _URL of repository_ the checkout address of the desired recording session (from the list above).  
+ * Paste the SVN checkout address of what you want to download under _URL of repository_.  
  * Click ok
- * The recording session is downloading
+
   
 
