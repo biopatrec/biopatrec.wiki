@@ -46,7 +46,7 @@ Most of the training phase is taking care by the function _OfflinePatRec_, which
 
 > NOTE: Only the _single classifier_ topology is available in [BioPatRec ETT](BioPatRec_Highlights#BioPatRec_ETT.md). The other options relate to simultaneous control which is available from [BioPatRec TVÅ](BioPatRec_Highlights#BioPatRec_TVA.md).
 
-  * **Training of the classifier.** The OfflinePatRec function calls OfflinePatRecTraining to proceed with the classifier(s) training. The function OfflinePatRec returns the [patRec](patRec.md) structure containing all information required for further utilization of the classifier(s).
+  * **Training of the classifier.** The OfflinePatRec function calls OfflinePatRecTraining to proceed with the classifier(s) training. The function OfflinePatRec returns the [patRec](patRecStruct.md) structure containing all information required for further utilization of the classifier(s).
 
   * **Testing of the classifier.** A common function to all classifiers is used to evaluate the accuracy of the selected pattern recognition strategy (Accuracy\_patRec). These function uses the testing sets with unseen feature vectors for the classifier(s). Therefore it requires independent functions for
     * Normalization of a single an unseen feature vector (NormalizeSet) with the parameters created during the normalization of the training set.
@@ -58,7 +58,7 @@ Automatic statistics can be generated using the menu _Statistics_, see [PatRec\_
 
 ## Real-time PatRec ##
 
-The Real-time pattern recognition requires a trained classifier in the structure [patRec](patRec.md). The classifier will be tested with continuously recorded data.
+The Real-time pattern recognition requires a trained classifier in the structure [patRec](patRecStruct.md). The classifier will be tested with continuously recorded data.
 
   * Real-time PatRec (button)
     * Calls RealtimePatRec
