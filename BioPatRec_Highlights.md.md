@@ -120,8 +120,8 @@ See the [Important\_coding\_changes](Important_coding_changes.md)
 ### BioPatRec TRE (coming soon) ###
 
   * **Recordings**
-    * Ramp
-    * New recording GUI for an unlimited amount of channels
+    * [Ramp](https://github.com/biopatrec/biopatrec/wiki/SigRecordings.md#ramp-recording-session)
+    * [New recording GUI](https://github.com/biopatrec/biopatrec/wiki/SigRecordings.md#recording-gui) for an unlimited amount of channels
 
   * **Signal Treatment**
     * Downsampling option
