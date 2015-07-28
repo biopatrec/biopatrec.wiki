@@ -2,6 +2,7 @@
   * [Highlights](BioPatRec_Highlights.md)
   * [Startup Guide](BioPatRec_StartupGuide.md)
   * [Requirements](BioPatRec_Requirements.md)
+  * [Wiki content](Wiki_content.md)
   * [Functions roadmap](BioPatRec_Roadmap.md)
     * [RoadMap\_TVA](RoadMap_TVA.md)
     * [RoadMap\_TRE](RoadMap_TRE.md)
