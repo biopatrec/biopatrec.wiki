@@ -7,11 +7,11 @@ BioPatRec has currently the following output options:
 
 In order to know which movements are being used, an object is created and initialized during the connection. This object is then used to retrieve the values for what is to be sent to different outputs (VRE or Motors) in order to perform that specific movement.
 
-New movements can always be defined simply by modifying the movement.def file. Please keep reading this page for further details on how to write the movements definition file.
+New movements can always be defined simply by modifying the movement.def file. Please keep reading this page for further details on the movements definition file.
 
 
 NOTES:
-  * If you want to use BioPatRec with different prosthetic hardware, follow this tutorial on [how to add prosthetic devices](how to add prosthetic devices.md).
+  * **If you want to use BioPatRec with different prosthetic hardware, follow this tutorial on [how to add prosthetic devices](how to add prosthetic devices.md).**
   * We are now using an object-oriented way to process the output movements. However, it is not absolutely necessary to use these objects and these can be bypassed. See notes at the bottom of this page.
 
 # Protocol #
@@ -20,8 +20,8 @@ The protocol which is used concurs with that of the [VRE\_Protocol](VRE_Protocol
 
 ## Movement Object ##
 
-As stated above, each movement has its own object with the needed values for each outputting device. 
-The movements are firstly initialized in the Load_patRec function by the callings InitMovements. 
+As stated above, each movement has its own object with the needed values for VRE and each motor involved. 
+The movements are firstly initialized in the Load_patRec function thanks to the InitMovements call. 
 
 They are retrieved from the movement.def file where each line represents a movement, the syntax is shown in the following
 
@@ -35,7 +35,7 @@ The last parameters are an identifier to state which motors are connected to the
 
 ## Motors Object ##
 
-The motors are firstly initialized in the _Load\_patRec_ function, before the movements. They are retrieved from _motors.def_ where each line represents a motor and its position or speed during activation (in percentage).
+The motors are firstly initialized in the _Load\_patRec_ function, before the movements. They are retrieved from _motors.def_ where each line represents a motor, the type of the motor and its position/speed during activation (in percentage).
 
 \#1 | \#2 | \#3
 --- | --- | --- 
@@ -62,4 +62,4 @@ When the movements and/or motors are changed, such as when position is updated, 
 
   * In order to use the object-oriented way the last parameter of the _Load\_patRec_ function must be set to 1. This will load the names of the created movements into any dropdown menu with a given id of 'pm\_m?', where ? is a value from 1 to 20, in the new GUI being loaded.
 
-  * There is another GUI for testing the real-time patrec which is not using neither the movements or motors objects (GUI\_TestPatRec\_Mov2MotDir). This relays in hard-coded relationships between the movements index and the assigned motor direction in the drop lists. Since we haven't used this GUI for a while, the real-time routines might need to be updated to the ones used in the GUI\_TestPatRec\_Mov2Mov.
+  * There is another GUI for testing the realtime patrec which is not using neither the movements or motors objects (GUI\_TestPatRec\_Mov2MotDir). This relays in hard-coded relationships between the movements index and the assigned motor direction in the drop lists. Since we haven't used this GUI for a while, the realtime routines might need to be updated to the ones used in the GUI\_TestPatRec\_Mov2Mov.
