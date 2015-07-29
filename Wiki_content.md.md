@@ -1,3 +1,4 @@
+# Table of contents 
   * [Home](https://github.com/biopatrec/biopatrec/wiki)
   * [Highlights](BioPatRec_Highlights.md)
   * [Startup Guide](BioPatRec_StartupGuide.md)
