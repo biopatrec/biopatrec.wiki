@@ -23,8 +23,8 @@ and then add the executing routine in:
 These two routines are called in the realtime patrec functions such as:
 
   * RealtimePatRec
-  * MotionTest
-  * [TACTest](TACTest.md)
+  * [MotionTest](Motion_Test.md)
+  * [TACTest](TAC_Test.md)
 
 
 # How to add a new control algorithm from BioPatRec\_TVÅ #
