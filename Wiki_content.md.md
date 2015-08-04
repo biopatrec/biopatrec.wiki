@@ -20,9 +20,9 @@
       * [Algorithms](https://github.com/biopatrec/biopatrec/wiki/patRec.md#algorithms)
            * [ICA Independent Component Analysis](ICA.md)
            * [PCA Principal Component Analysis](PCA.md)
-           * DA Discriminant Analysis
+           * [DA Discriminant Analysis](Discriminant_Analysis.md)
            * [KNN k-Nearest Neighbor Semi](KNN.md)
-           * MLP Multi-layers Perceptron
+           * [MLP Multi-layers Perceptron](MLP.md)
            * [RFN Regulatory Feedback Networks](RFN.md)
            * [SOM Self-Organizing Map](SOM.md)
            * [SSOM Supervised Self-Organizing Map](SSOM.md)
