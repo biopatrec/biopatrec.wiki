@@ -55,7 +55,7 @@ Now that the movements and channels have been selected you can
     * Before continue be sure that the _No. windows_ is the same as the _Total_ windows, otherwise you will get an error! (This is automatically done from TVÅ version)
   * Click _Treat_
 
-The structure [sigFeatures](sigFeatures.md) will be generated as a result, and it can be saved using the menu _Data_ then _Save Features_. This will avoid that you go through the whole signal processing process next time.
+The structure [sigFeatures](sigFeaturesStruct.md) will be generated as a result, and it can be saved using the menu _Data_ then _Save Features_. This will avoid that you go through the whole signal processing process next time.
 
 Demo on how to:
   * Setup the path to BioPatRec in Matlab (only has to be done once)
@@ -88,7 +88,7 @@ The structure [patRec](patRec.md) will be generated as a result, and it can be s
 
 # How to run Real-time Pattern Recognition? #
 
-In order to do this you need to have trained a classifier as in the previous step, or have the structure [patRec](patRec.md) available. You can load [patRec](patRec.md) from a file using the open menu.
+In order to do this you need to have trained a classifier as in the previous step, or have the structure [patRec](patRecStruct.md) available. You can load [patRec](patRecStruct.md) from a file using the open menu.
 
 A simple real-time test:
 
@@ -106,7 +106,7 @@ See PatRec for further details.
 
 # How to control the Virtual Reality Environment? #
 
-In order to do this you need to have trained a classifier as in the previous step, or have the structure [patRec](patRec.md) available. You can load [patRec](patRec.md) from a file using the open menu.
+In order to do this you need to have trained a classifier as in the previous step, or have the structure [patRec](patRecStruct.md) available. You can load [patRec](patRecStruct.md) from a file using the open menu.
 
 The movements are loaded into a list upon start, thus changes will not take effect until the next run.
 
@@ -115,7 +115,7 @@ The movements are loaded into a list upon start, thus changes will not take effe
   * Select configurations for the environment in the _Ogre3D_ window. Click OK.
   * Click _Test Real-time PatRec_
 
-The VRE can also be controlled using the buttons next to each movement, this can be done without correct [patRec](patRec.md) structure.
+The VRE can also be controlled using the buttons next to each movement, this can be done without correct [patRec](patRecStruct.md) structure.
 
 **Note:** The corresponding movement in the dropdown-list next to the classified movement is sent to the VRE, if you want to change the movements, you can do so in the dropdown-list. The distance each movement is moved is also retrieved from the textboxes next to each movement.
 
