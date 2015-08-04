@@ -25,7 +25,7 @@ If you don't have the possibility to modify the embedded software of the prosthe
 
 NOTES:
  * Please note that the files must be named exactly as stated above. 
- * If your device is provided of sensors and you aim to interface with those, then you should have a look on [sensors protocol](sensors protocol.md.md) page.
+ * If your device is provided of sensors and you aim to interface with those, then you should have a look on [sensors protocol](sensors protocol.md) page.
 
 ## How to use the GUI for Realtime patRec ##
 
