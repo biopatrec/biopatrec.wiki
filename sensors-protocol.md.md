@@ -29,6 +29,7 @@ order | byte        | definition                                                
 2     | id          | an unique id used to identify the proper sensor on the firmware        |
 
 after these bytes BioPatRec waits for the asnwer from the hardware. The answer must be structured as follows:
+
 order | byte        | definition                                                             |
 ----- | ----------- | ---------------------------------------------------------------------- |
 1     | id          | the same id of the sensor requested to the hardware                    |
