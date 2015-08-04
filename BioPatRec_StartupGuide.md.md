@@ -70,7 +70,7 @@ Coming from the MATLAB command window
 
   * Type BioPatRec
   * Click _Pattern Recognition_
-  * Select _Get Sig. Features_ to load the file with the [sigFeatures](sigFeatures.md) structure. If you only have the [recSession](recSession.md) structure file, see "How to pre-process ...".
+  * Select _Get Sig. Features_ to load the file with the [sigFeatures](sigFeaturesStruct.md) structure. If you only have the [recSession](recSession.md) structure file, see "How to pre-process ...".
 
 Coming from the Signal Treatment GUI
 
@@ -84,7 +84,7 @@ Coming from the Signal Treatment GUI
   * Tick _Randomized sets_ if you want the training, validation and testing sets to be mixed randomly before training (normally checked)
   * Click _Run Off-line Training_
 
-The structure [patRec](patRec.md) will be generated as a result, and it can be saved using the menu _Data_ and then _Save PatRec_. For more details see PatRec.
+The structure [patRec](patRecStruct.md) will be generated as a result, and it can be saved using the menu _Data_ and then _Save PatRec_. For more details see PatRec.
 
 # How to run Real-time Pattern Recognition? #
 
