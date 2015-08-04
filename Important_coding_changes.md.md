@@ -21,5 +21,8 @@ In order to implement the ramp recording session was necessary to add several va
 ## Functions for other custom acquisition devices ##
 In BioPatRec\_TRE are available a new set of functions useful to implement your own custom acquisition device and use it during your PatRec sessions. Check out into the [COMM](COMM.md) section.
 
-## new recording GUI ##
+## New Recording GUI ##
 A new GUI is now available for your recording session. To do that, it has been necessary to make several little changes in functions such as DataShow, RecordingSession etc..
+
+## Prosthetic Devices Control-Framework  ##
+The compatibility of BioPatRec with any commercially available robotic hardware has been improved with the developing of a control-framework. Standard communication protocol and motor message are suggested in the TRE release and can be used as reference for hardware/firmware developing of a new robotic device. Otherwise, an easy way to import any other custom device has been introduced, more details in *[how to add prosthetic devices on BioPatRec_TRE](how to add prosthetic devices.md).*
