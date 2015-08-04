@@ -23,7 +23,9 @@ Then, the function wait for an echo coming from the device in order to assure th
 
 If you don't have the possibility to modify the embedded software of the prosthetic device you are aiming to use, then you need to write your custom SendMotorCommand function accordingly to the specific communication protocol used from that device, and place that function in the same folder of the motors and movements definition files. This will call the InitMotors and InitMovements functions.
 
-Please note that the files must be named exactly as stated above. 
+NOTES:
+ * Please note that the files must be named exactly as stated above. 
+ * If your device is provided of sensors and you aim to interface with those, then you should have a look on [sensors protocol](sensors protocol.md.md) page.
 
 ## How to use the GUI for Realtime patRec ##
 
