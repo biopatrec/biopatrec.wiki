@@ -1,14 +1,15 @@
 # How to add Prosthetic Devices #
 
-BioPatRec offers currently a standard configuration (movements/motors definition and control message) that can be used as a reference for controlling prosthetic devices. The idea is that if you are developing your robotic device and you need a communication protocol to control it from any external back-end you can follow our suggested Motor Message and this will give you total compatibility with BioPatRec Real-Time control. Otherwise you can always modify the motor-control message accordingly to the device you are interested in. 
+BioPatRec offers currently a standard configuration (movements/motors definition and control message) that can be used as a reference for controlling prosthetic devices. The idea is that if you are developing your robotic device and you need a communication protocol to control it from any external back-end you can follow our suggested Motor Message and this will give you total compatibility with BioPatRec realtime control. Otherwise you can always modify the motor-control message accordingly to the device you are interested in. 
 
 ## Files you need to change ##
 
 * motors.def
 * movements.def
 * SendMotorCommand
+* TestConnection
 
-About the motors.def and movements.def you can find some good information in the [Movements Protocol](Movements_Protocol.md) page, but to get more into the syntax of these files you can keep reading this tutorial and check out the example proposed in the bottom. The SendMotorCommand is the function called when a new motor activation is requested by BioPatRec. It basically follows this protocol:
+About the motors.def and movements.def you can find some good information in the [Movements Protocol](Movements_Protocol.md) page, but to get more into the syntax of these files you can keep reading this tutorial and check out the example proposed in the bottom. The TestCommunication function is meant to be an universal way to test that the connection between BioPatRec and the chosen prosthetic device is actually working. Check the code in the function to see the suggested test protocol but consider that you can always improve it or, in the case you aim to use BioPatRec with other particular devices, you might need to re-write it accordingly. The SendMotorCommand is the function called when a new motor activation is requested by BioPatRec. It basically follows this protocol:
 
 order | byte        | definition                                                             |
 ----- | ----------- | ---------------------------------------------------------------------- |
@@ -27,7 +28,7 @@ Please note that the files must be named exactly as stated above.
 ## How to use the GUI for Realtime patRec ##
 
 The "Prosthetic device" field in the GUI gives you the controls needed to connect the device and select the proper definition files.
-The first step is to connect BioPatRec with your robotic device. Serial and Wi-Fi possibilities are included currently in BioPatRec. If you need to use different definition files or your custom SendMotorCommand, you can just press on the "Select Folder" button and browse your folder that contains the needed files. Motors coupling can be switched on or off by simply checking/unchecking the "Motors coupling" box.
+The first step is to connect BioPatRec with your robotic device. Serial and Wi-Fi possibilities are included currently in BioPatRec. TestCommunication routine can be run to test the data transfer between the two points. If you need to use different definition files or your custom SendMotorCommand, you can just press on the "Select Folder" button and browse your folder that contains the needed files. Motors coupling can be switched on or off by simply checking/unchecking the "Motors coupling" box.
 
 ## Check out this example ##
 
