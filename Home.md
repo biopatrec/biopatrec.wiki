@@ -9,7 +9,7 @@ BioPatRec is a research platform (on MATLAB) that allows you to easily implement
 
 BioPatRec is a modular platform that allows you to focus in your particular interest and simply use the other modules as support for the evaluation of your algorithm. This includes a Virtual Reality Environment for a qualitative and quantitative performance evaluation.
 
-You can browse the [wiki](https://github.com/biopatrec/biopatrec/wiki) to find out more, and we recommend you to use the navigation menu on the right side. Additionally, you can visit the [Highlights](https://github.com/biopatrec/biopatrec/wiki/BioPatRec_Highlights.md) page to see more details on BioPatRec's features and some demos (videos). Finally, a complete list of the documentation available can be found [wiki content](Wiki_content.md) page.
+You can browse the [wiki](https://github.com/biopatrec/biopatrec/wiki) to find out more, and we recommend you to use the navigation menu on the right side: a complete list of the documentation available can be found on the [wiki content](Wiki_content.md) page. Additionally, you can visit the [Highlights](https://github.com/biopatrec/biopatrec/wiki/BioPatRec_Highlights.md) page to see more details on BioPatRec's features and some demos (videos). 
 
 Please read the [source code](https://github.com/biopatrec/biopatrec/wiki/SourceCode.md) page for instructions on how to access the code and data repository.
 
