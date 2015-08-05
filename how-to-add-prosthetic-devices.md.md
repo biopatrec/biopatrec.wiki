@@ -21,7 +21,7 @@ order | byte        | definition                                                
 
 Then, the function wait for an echo coming from the device in order to assure that the communication worked properly. This echo message must be a byte containing the "id" sent in the motor-control message. When a new movement is requested the SendMotorCommand is called (by MotorsOn function) for every motor defined in the movement.def at the line of that specific movement. It means that if a specific movement is based on two different motors, the activation of those will require two motor-control messages, thus two SendMotorCommand callings. This can be surely optimized for faster performances by modifying directly the MotorsOn and MotorsOff functions placed into "Comm" folder.
 
-If you don't have the possibility to modify the embedded software of the prosthetic device you are aiming to use, then you need to write your custom SendMotorCommand function accordingly to the specific communication protocol used from that device, and place that function in the same folder of the motors and movements definition files. This will call the InitMotors and InitMovements functions.
+If you don't have the possibility to modify the embedded software of the prosthetic device you are aiming to use, then you need to write your custom SendMotorCommand function accordingly to the specific communication protocol used from that device, and place that function in the same folder of the motors and movements definition files. 
 
 NOTES:
  * Please note that the files must be named exactly as stated above. 
@@ -30,11 +30,11 @@ NOTES:
 ## How to use the GUI for Realtime patRec ##
 
 The "Prosthetic device" field in the GUI gives you the controls needed to connect the device and select the proper definition files.
-The first step is to connect BioPatRec with your robotic device. Serial and Wi-Fi possibilities are included currently in BioPatRec. TestCommunication routine can be run to test the data transfer between the two points. If you need to use different definition files or your custom SendMotorCommand, you can just press on the "Select Folder" button and browse your folder that contains the needed files. Motors coupling can be switched on or off by simply checking/unchecking the "Motors coupling" box.
+The first step is to connect BioPatRec with your robotic device. Serial and Wi-Fi possibilities are included currently in BioPatRec. TestCommunication routine can be run to test the data transfer between the two points. If you need to use different definition files or your custom SendMotorCommand, you can just press on the "Select Folder" button and browse your folder that contains the needed files. This will call the InitMotors and InitMovements functions. Motors coupling can be switched on or off by simply checking/unchecking the "Motors coupling" box.
 
 ## Check out this example ##
 
-In this example is shown how to modify the definition files in order to control a generic robotic hand with one DC motor for every finger flexion/extension and two servo motors for managing the wrist rotation and flexion/extension. The example device follows our motor-control message protocol defined above. 
+In this example is shown how to modify the definition files in order to control a generic robotic hand with a DC motor for every finger flexion/extension and two servo motors for managing the wrist rotation and flexion/extension. The example device follows our motor-control message protocol defined above. 
 
 ### motors.def ###
 A,0,50
@@ -98,6 +98,5 @@ G,1,50
 15,Little Ext, 1, 1, 5 1
 
 16,Little Flex,1, 0, 5 0
-
 
 Again, this file must be placed in the same folder. This folder must be selected after pressing on "Select Folder" button in way that the new object can be created accordingly to the indicated definition files.
