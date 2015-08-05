@@ -22,4 +22,4 @@
   * confMat (confusion matrix)
   * date
 
-According to the algorithm used (see [PatRec\_Algorithms](PatRec_Algorithms.md)), additional variables in patRecTrained contain the required information for applying the trained classifier. Same applies for the information saved in featureReduction.
+According to the algorithm used (see [PatRec](\PatRec.md)), additional variables in patRecTrained contain the required information for applying the trained classifier. Same applies for the information saved in featureReduction.
