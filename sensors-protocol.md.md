@@ -9,9 +9,9 @@ NOTES:
 
 The protocol is based on the sensor object that is created by the pressing of the "Sensor Check" button. The object is fulfilled accordingly to the values written in the Sensors.def file, in a similar way of the Movements and Motors definition files.
 
-## Sensor Object ## 
+## Sensor Object 
 
-The sensors information are directly read from the definition file where each line represents a sensor, the syntax is shown in the following
+The sensors information are directly read from the definition file where each line represents a sensor, the syntax is shown in the following:
 
 \#1 | \#2 | 
 --- | --- | 
@@ -19,9 +19,9 @@ id  | name |
 
 Each sensor is then created using the sensor class (Sensor.m).
 
-## GUI_Sensors ## 
+## GUI_Sensors
 
-Every sensor defined in the .def file will appear in the GUI_Sensors where, after pressing "Start" command it should be able to see the waveforms. The output of the different sensors will be shifted along the vertical axis in way to see them in the same plot in realtime. If the definition file is not found within the included path the Start and Stop commands are disabled. The GUI in the opening initializes the sensors by calling the InitSensors function, then configures a timer (by default set on 0.05 seconds) to periodically call the SensorRequest function, in charge of getting the values and plotting. The hearth of SensorRequest is then the ReadSensors function. The proposed communication protocol for sensors interfacing is in the following table:
+Every sensor defined in the .def file will appear in the GUI_Sensors where, after pressing "Start" command it should be able to see the waveforms. The output of the different sensors will be shifted along the vertical axis in way to see them in the same plot in realtime. If the definition file is not found within the included path the Start and Stop commands are disabled. Once opened, the GUI initializes the sensors by calling the InitSensors function, then configures a timer (by default set on 0.05 seconds) to periodically call the SensorRequest function, in charge of getting the values and plotting. The hearth of SensorRequest is then the ReadSensors function. The proposed communication protocol for sensors interfacing is in the following table:
 
 order | byte        | definition                                                             |
 ----- | ----------- | ---------------------------------------------------------------------- |
