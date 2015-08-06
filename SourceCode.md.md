@@ -1,10 +1,13 @@
-You can browse the source code using the "[<>](https://github.com/biopatrec/biopatrec/)" link on the right side of this page (source code). The source code is available by cloning the entire repository or the released versions under "tags". You can also use an SVN client such as [Tortoise SVN](http://tortoisesvn.tigris.org/) and use the checkout addresses listed below (recommended option, see step-by-step instructions below).
+You can browse the source code using the "[<>](https://github.com/biopatrec/biopatrec/)" link on the right side of this page (source code). The source code is available by cloning the entire repository (not recommended) or the released versions under "tags". You can also use an SVN client such as [Tortoise SVN](http://tortoisesvn.tigris.org/) with the checkout addresses listed below (recommended option, see step-by-step instructions below).
 
 Each release of BioPatRec is available in a distinct tag, and the data repository is available separably in the branch [Data_Repository](https://github.com/biopatrec/biopatrec/tree/Data_Repository).
 
 # BioPatRec Source Code #
 
 The description of each release is available in [BioPatRec Highlights](BioPatRec_Highlights.md)
+
+ * [BioPatRec TRE](https://github.com/biopatrec/biopatrec/tree/v3.0/BioPatRec_TRE) (v3.0), [ZIP/TAR](https://github.com/biopatrec/biopatrec/releases/tag/v3.0).
+  * SVN checkout address: https://github.com/biopatrec/biopatrec/tags/v3.0/BioPatRec_TRE
 
  * [BioPatRec TVÅ](https://github.com/biopatrec/biopatrec/tree/v2.0/BioPatRec_TVA) (v2.0), [ZIP/TAR](https://github.com/biopatrec/biopatrec/releases/tag/v2.0), and [reference article](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=6744619).
   * SVN checkout address: https://github.com/biopatrec/biopatrec/tags/v2.0/BioPatRec_TVA
