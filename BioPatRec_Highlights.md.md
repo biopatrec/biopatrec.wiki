@@ -117,7 +117,7 @@ The TVÅ version contains all features of BioPatRec ETT, plus:
 
 See the [Important\_coding\_changes](Important_coding_changes.md)
 
-### BioPatRec TRE (coming soon) ###
+### BioPatRec TRE ###
 
   * **Recordings**
     * [Ramp](https://github.com/biopatrec/biopatrec/wiki/SigRecordings.md#ramp-recording-session)
