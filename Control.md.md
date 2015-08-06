@@ -1,8 +1,18 @@
-# Device Control and Control Algorithms #
+# Control Framework and Control Algorithms #
 
-In the **control** folder routines for device/[VRE](VRE.md) control following the [Movements\_Protocol](Movements_Protocol.md) are provided, as well as control algorithms to be executed during realtime pattern recognition.
+In the **Control** folder routines for [Device](how to add prosthetic devices.md)/[VRE](VRE.md) control (namely the _control framework_) as well as control algorithms to be executed during real time pattern recognition are provided.
 
 The control algorithms can be selected in the [GUI\_TestPatRec\_Mov2Mov](GUI_TestPatRec_Mov2Mov.md)
+
+## Control Framework ##
+In BioPatRec TRE the compatibility of the platform with any commercially available robotic hardware has been improved by developing the control framework. With respect to the previous version of BioPatRec (which allowed to send driving commands only), a bi-directional communication protocol has been implemented in the TRE release which allows to both drive motors and receive information from eventual sensors available in the controlled device.
+Such protocol can be used as a reference for newly developed (i.e. custom) robotic devices where access to firmware is available. Additionally, devices for which only access to the communication protocol is available (e.g. commercial device) can still be controlled through BioPatRec, provided that a few additional steps are followed. In particular:
+
+  * the [Movements\_Protocol](Movements_Protocol.md) is used to send commands to both external devices and the VRE
+  * the [Sensors\_Protocol](sensors protocol.md) is used to collect readouts from sensors available in the controlled device
+
+Please also check the [Device](how to add prosthetic devices.md) and the [VRE](VRE.md) pages for more information on how to control external devices and how to use the Virtual Reality Environment, respectively.
+
 
 ## Control algorithms ##
 
@@ -10,7 +20,7 @@ The control algorithms can be selected in the [GUI\_TestPatRec\_Mov2Mov](GUI_Tes
   * Buffer output
 
 
-# How to add a new control algorithm in BioPatRec\_Ett #
+### How to add a new control algorithm in BioPatRec\_Ett ###
 
 To add a control algorithm you have to initialize it in:
 
@@ -27,7 +37,7 @@ These two routines are called in the realtime patrec functions such as:
   * [TACTest](TAC_Test.md)
 
 
-# How to add a new control algorithm from BioPatRec\_TVÅ #
+### How to add a new control algorithm from BioPatRec\_TVÅ ###
 
 Future releases of BioPatRec will load control algorithms differently from the _BioPatRec ETT_ release. The new loading system will keep the GUI up to date with all available algorithms and also offer a quick way to change algorithm parameters.
 
@@ -35,7 +45,7 @@ The new loading system is managed with a text file, /Control/ValidControlAlgs.tx
 
 The control algorithms are loaded with InitControl.m that appends an inputted patRec structure with an associated controlAlg structure. If a patRec has an associated controlAlg structure it can be reached by the command patRec.controlAlg.
 
-## Steps to implement new control algorithms ##
+#### Steps to implement new control algorithms ####
 
 The following steps have to be made in order to be able to use a new control algorithm with BioPatRec.
 
@@ -43,7 +53,7 @@ The following steps have to be made in order to be able to use a new control alg
   * Name the routine file same as stated in ValidControlAlgs.txt
   * (Optional) Create an initialization file called Init'YourControlAlg'.m
 
-## Initialization of control algorithms ##
+#### Initialization of control algorithms ####
 
 When a control algorithm is initialized, a controlAlg struct is created. This structure contains by default the fields,
 
@@ -68,7 +78,7 @@ The output buffer can be used by the control algorithms as they wish, and are by
 
 If the bufferSize is a parameter, it should be set with a default value in ValidControlAlgs.txt. If the bufferSize is an internal property, it should be set in an initialization file named Init'YourControlAlg'.m that takes a !patRec struct as input and gives it back as an output. If neither a parameter nor a property named bufferSize exists the output buffer is initialized with only one row.
 
-## Control Algorithms Implemented in Future Releases ##
+### Control Algorithms Implemented in Future Releases ###
 
   * [MajorityVote](MajorityVote.md)
   * [MajorityVoteSimultaneous](MajorityVoteSimultaneous.md)
