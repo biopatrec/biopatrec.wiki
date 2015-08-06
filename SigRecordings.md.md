@@ -14,7 +14,7 @@ For tips on how to record surface EMG see [sEMG](sEMG.md)
 
 The recording session is facilitated by a GUI showing the user which motions need to be executed. In "BioPatRec ETT", this is done by displaying images and a progress bar that decreases according to the time left for either contraction or relaxation. In "BioPatRec Två", since simultaneous motions were also included, a virtual limb can also be selected to display the requested motions. In "BioPatRec TRE", a new recording GUI is available and it has been added the possibility to do ramp recording sessions.
 
-The following illustration is an example of the recording session GUI in the [BioPatRec paper](http://www.scfbm.org/content/8/1/11) experiment. An overview about the hand and wrist movements is given in [here](Hand-and-wrist-movements-in-BioPatRec.md).
+The following illustration is an example of the recording session GUI in the [BioPatRec paper](http://www.scfbm.org/content/8/1/11) experiment. An overview about the hand and wrist movements is given in [here](\Hand-and-wrist-movements-in-BioPatRec.md).
 
 ![https://github.com/biopatrec/biopatrec/blob/wiki/img/BioPatRec_TRE/Biopatrec_TRE_recordingsession.png](https://github.com/biopatrec/biopatrec/blob/wiki/img/BioPatRec_TRE/Biopatrec_TRE_recordingsession.png)
 > _[Fig. 6 from BioPatRec paper](http://www.scfbm.org/content/8/1/11)_
