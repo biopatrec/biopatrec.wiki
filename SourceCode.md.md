@@ -6,8 +6,8 @@ Each release of BioPatRec is available in a distinct tag, and the data repositor
 
 The description of each release is available in [BioPatRec Highlights](BioPatRec_Highlights.md)
 
- * [BioPatRec TRE](https://github.com/biopatrec/biopatrec/tree/v3.0/BioPatRec_TRE) (v3.0), [ZIP/TAR](https://github.com/biopatrec/biopatrec/releases/tag/v3.0).
-  * SVN checkout address: https://github.com/biopatrec/biopatrec/tags/v3.0/BioPatRec_TRE
+ * [BioPatRec TRE](https://github.com/biopatrec/biopatrec/tree/v3.0) (v3.0), [ZIP/TAR](https://github.com/biopatrec/biopatrec/releases/tag/v3.0).
+  * SVN checkout address: https://github.com/biopatrec/biopatrec/tags/v3.0
 
  * [BioPatRec TVÅ](https://github.com/biopatrec/biopatrec/tree/v2.0/BioPatRec_TVA) (v2.0), [ZIP/TAR](https://github.com/biopatrec/biopatrec/releases/tag/v2.0), and [reference article](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=6744619).
   * SVN checkout address: https://github.com/biopatrec/biopatrec/tags/v2.0/BioPatRec_TVA
