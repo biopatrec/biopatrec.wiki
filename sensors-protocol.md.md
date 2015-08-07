@@ -1,4 +1,4 @@
-# BioPatRec and Sensors #
+# Sensors_Protocol #
 
 By introducing the control framework in BioPatRec TRE it is now possible to read sensors from a controlled device (such as fingertip force sensors, or motors current sensors). 
 
