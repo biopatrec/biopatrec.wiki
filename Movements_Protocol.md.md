@@ -101,12 +101,22 @@ depending on the environment from which the command is issued.
     16,Little Flex,1, 0, 5 0
 
 # Functions roadmap #
-
+**GUI_TestPatRec_Mov2Mov**
   * Load\_patRec
     * InitMotors
       * motor
     * InitMovements
       * movements
+    * InitSensors
+      * sensors
+  * pb_selectctrlfolder_Callback (when pressing the "Select Folder" button)
+    * InitMotors
+      * motor
+    * InitMovements
+      * movements
+  * pb_sensors_Callback (when pressing the "Sensors check" button)
+   * InitSensors (GUI_Sensors opening)
+     * sensors
 
 # Notes #
 
