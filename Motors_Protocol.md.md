@@ -32,23 +32,12 @@ The echo message that the device is expected to return is a single-byte message 
 If you cannot modify the embedded software of the device you are aiming to use (or if you don't like the suggested protocol), you will need to write (among others) your custom SendMotorCommand and TestConnection functions accordingly to the specific communication protocol used by that device. For a comprehensive guide on how to do that, please check the tutorial on [how to add a prosthetic device to BioPatRec](how to add prosthetic devices.md).
 
 NOTES:
- * Please note that all files and functions must be named exactly as stated above.
  * If your device is provided of sensors and you aim to interface with those, then you should have a look on [sensors protocol](sensors protocol.md) page as well.
 
 
 # Functions Roadmap #
-
-### Object-oriented ###
-  * MotorsOn / MotorsOff
-    * Update2PWMusingSCI (DC motors)
-    * UpdatePWMusingSCI\_PanTilt (Servo motors)
-
-### Hard-coded ###
-  * ActivateMotors
-    * Update2PWMusingSCI (DC motors)
-    * Not working for servo motors
-
-# Testing GUIs #
-  * [GUI\_TestPWMs](GUI_TestPWMs.md)
-  * [GUI\_Test\_Hand](GUI_Test_Hand.md)
-  * [GUI\_Test\_PanTilt](GUI_Test_PanTilt.md)
+  * MotorsOn 
+    * SendMotorCommand (called for every motor associated to the requested movement)
+  * MotorsOff
+    * if motor_type = DC -> SendMotorCommand (with ctrl_val = 0)
+    * if motor_type = servo -> nothing
