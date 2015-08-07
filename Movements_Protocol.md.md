@@ -33,7 +33,7 @@ Each movement is then created using the movement class (movement.m).
 
 The last parameters are an identifier to state which motors are connected to the movement and the directions towards which every motor should be moved in order to execute that specific movement. They are then activated when the requested movement is performed. It can be represented as a space-delimited list for multiple motors. In particular, the motorObjectIndex is the line number of the motors.def file in which said motor is defined, while the motorObjectDirection is, as said before, the direction of the movement.
 
-Please check the example below.
+Please check the example file below.
 
 ## Motors Object ##
 
@@ -52,14 +52,14 @@ In the GUI for testing Pattern Recognition Mov2Mov, when a button is pressed, th
 
 When the movements and/or motors are changed, such as when position is updated, it is important to overwrite the instance of that movement and/or motor in the handles.
 
-Please check the example below.
+Please check the example file below.
 
 ## Example ##
 
-In this example is shown how to modify the definition files in order to control a generic robotic hand with a DC motor for every finger flexion/extension and two servo motors for managing the wrist rotation and flexion/extension. The example device follows our motor-control message protocol defined above. 
+In this example is shown how to modify the movements.def and motors.def definition files in order to control a generic robotic hand with one DC motor per finger (flexion/extension) and two servo motors for managing the wrist rotation and flexion/extension.
 
 ### motors.def ###
-The following motors.def file defines 7 motors labeled with alphabet letters, five of which are of type 0, while two are of type 1.
+The following motors.def file defines 7 motors labeled with alphabet letters, five of which are DC motors (control type is `0`, i.e. speed/PWM), while two are servo motors (control type is `1`, i.e. position).
 
     A,0,50
     B,0,50
@@ -70,9 +70,9 @@ The following motors.def file defines 7 motors labeled with alphabet letters, fi
     G,1,50
 
 ### movements.def ###
-A long list of movements is defined in the following movements.def file. For example, the movement #2 is labeled as "Close Hand" and, when issued, can either
+A long list of movements is defined in the following movements.def file. As an example, the movement #2 is labeled as "Close Hand" and, when issued, can either
  * move the #9 VRE degree of freedom towards direction 0, or
- * activate (according to the previous motors.def file) motors from A to E, all of them in the same direction
+ * activate (according to the previous motors.def file) motors from A to E (i.e. all the fingers), all of them in the same direction (i.e. closing)
 
 depending on the environment from which the command is issued.
 
