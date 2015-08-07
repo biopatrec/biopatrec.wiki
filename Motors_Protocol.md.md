@@ -1,59 +1,27 @@
 # Motors communication protocol #
+By introducing the control framework in BioPatRec TRE the communication protocol used to drive motors was changed in order to have a more standardized and flexible communication.
+It is actually based on a single 5-bytes command, called motor command, and structured as follows:
 
-There are two ways to control the output to the motors.
+order | byte        | definition                                                             |
+----- | ----------- | ---------------------------------------------------------------------- |
+1     |  M (0x4d)   | header used to identify the motor control message in the firmware      |
+2     | type        | used to identify the control type                                      |
+3     | id          | the unique id used to identify the motor                               |
+4     | direction   | used to specify the direction of movement of the motor                 |
+5     | position/speed | the control value (position or PWM depending on the control type)   |
 
-  * Using the objects for movements and motors ([GUI\_TestPatRec\_Mov2Mov](GUI_TestPatRec_Mov2Mov.md)), see [Movements\_Protocol](Movements_Protocol.md).
-    * The [GUI\_TestPatRec\_Mov2Mov](GUI_TestPatRec_Mov2Mov.md) will be loaded using the Load\_patRec function including "1" as the last parameter.
+Currently, only two control types are supported in BioPatRec: PWM/speed control (`type=0`, suitable for DC motors) and position control (`type=1`, suitable for servo motors). Thus, depending on the control type, the last byte of the motor command represents either the desired PWM or desired position.
 
-  * Hard-coded relationships ([GUI\_TestPatRec\_Mov2MotDir](GUI_TestPatRec_Mov2MotDir.md))
-    * It uses the selected values of the pop-lists to make the protocol correlations.
+The protocol expects that a single-byte echo is sent back from the device ensuring that the communication worked properly. The echo message consists of the id sent as the third byte of the motor control message.
 
-The activation of the motors in either way, is performed inside the RealTimePatRec routine. In order to reduced the data transfer and allow real-time control, the activation or deactivation of the motors is only performed when the related movements is turned on or off.
+The above protocol is implemented in the SendMotorCommand function. In particular, when a new movement is requested, SendMotorCommand is called (by the MotorsOn function) for every motor taking part in that movement (as defined in the movement.def file). E.g., if a specific movement is based on two motors (this could be a bidigital grasp), the activation of those motors will require two motor control messages, and indeed the SendMotorCommand is called twice. This can be surely optimized for faster performances by modifying directly the MotorsOn and MotorsOff functions placed in the "Control" folder.
 
-## Protocol ##
+If you cannot modify the embedded software of the prosthetic device you are aiming to use, you need to write your custom SendMotorCommand function accordingly to the specific communication protocol used from that device. For a comprehensive guide on how to do that, please check the tutorial on [how to add a prosthetic device to BioPatRec](how to add prosthetic devices.md).
 
-| ID Character | Controller PWM | Values | Notes |
-|:-------------|:---------------|:-------|:------|
-| A            | PWM1A          | 1 to 100 |Configured in MCU for DC motors |
-| B            | PWM1B          | 1 to 100 |Configured in MCU for DC motors |
-| C            | PWM2A          | 1 to 100 |Configured in MCU for DC motors |
-| D            | PWM2B          | 1 to 100 |Configured in MCU for DC motors |
-| E            | PWM3A          | 1 to 100 |Configured in MCU for DC motors |
-| F            | PWM3B          | 1 to 100 |Configured in MCU for DC motors |
-| G            | PWM4A          | 1 to 100 |Configured in MCU for DC motors |
-| H            | PWM4B          | 1 to 100 |Configured in MCU for DC motors |
-| I            | PWM5A          | 1 to 100 |Configured in MCU for DC motors |
-| J            | PWM5B          | 1 to 100 |Configured in MCU for DC motors |
-| K            | PWM6A          | 1 to 100 |Configured in MCU for Servo motors|
-| L            | PWM6B          | 1 to 100 |Configured in MCU for Servo motors|
+NOTES:
+ * Please note that the files must be named exactly as stated above. 
+ * If your device is provided of sensors and you aim to interface with those, then you should have a look on [sensors protocol](sensors protocol.md) page.
 
-
-### DC motors ###
-
-1) Send 'D'
-
-2) Send PWM ID character
-
-3) Send Duty cycle PWM1
-
-4) Send Duty cycle PWM2
-
-5) Read '1' as the acknowledgement for the successful communication.
-
-Note: The motor driver used for the DC motors requires two PWMs, therefore two duty cycles are send when activation/deactivation of the DC motors is require. If you were to change the motor driver, and the new one only requires one PWM, then you can send "S" instead of "D", see below.
-
-### Servo motors ###
-
-1) Send  'S'
-
-2) Send PWM ID,
-
-3) Send Duty cycle
-
-4) Read '1' as the acknowledgement for the successful communication.
-
-
-NOTE: When sending 'S' any PWM could be updated using the PWM ID, not only the 'K' and 'L' reserved for the servo motors.
 
 # Functions Roadmap #
 
