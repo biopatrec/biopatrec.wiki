@@ -1,102 +1,67 @@
 # How to add Prosthetic Devices #
 
-BioPatRec offers currently a standard configuration (movements/motors definition and control message) that can be used as a reference for controlling prosthetic devices. The idea is that if you are developing your robotic device and you need a communication protocol to control it from any external back-end you can follow our suggested Motor Message and this will give you total compatibility with BioPatRec realtime control. Otherwise you can always modify the motor-control message accordingly to the device you are interested in. 
+BioPatRec offers currently a standard configuration (movements/motors/sensors definitions and control/acquisition messages) that can be used as a reference communication protocol for controlling prosthetic devices. The idea is that if you are developing your robotic device and you are thus free to decide the communication protocol to use you can follow our suggested protocol and this will give you full compatibility with BioPatRec. In this case, you will only need to create the movements.def, motors.def, and sensors.def files as described in the following pages:
 
-## Files you need to change ##
+ * movements.def and motors.def: [BioPatRec and Movements](Movements_Protocol.md) page
+ * sensors.def: [BioPatRec and Sensors](sensors protocol.md) page
 
-* motors.def
-* movements.def
-* SendMotorCommand
-* TestConnection
+and put all files in the same folder (referred here as "MyDevice") somewhere in your PC.
 
-About the motors.def and movements.def you can find some good information in the [Movements Protocol](Movements_Protocol.md) page, but to get more into the syntax of these files you can keep reading this tutorial and check out the example proposed in the bottom. The TestCommunication function is meant to be an universal way to test that the connection between BioPatRec and the chosen prosthetic device is actually working. Check the code in the function to see the suggested test protocol but consider that you can always improve it or, in the case you aim to use BioPatRec with other particular devices, you might need to re-write it accordingly. The SendMotorCommand is the function called when a new motor activation is requested by BioPatRec. It basically follows this protocol:
+You are now ready to control your device through the GUI_TestPatRec_Mov2Mov GUI. In this GUI, the "Prosthetic device" area contains the controls needed to communicate with your device. The first step is to select the right folder (we called it MyDevice) where your .def files are stored by pressing the "Select Folder" button. The folder can be anywhere in your PC as BioPatRec will include it (temporarily, i.e. for the current session only) in the Matlab path. Then you can connect BioPatRec with your device. Serial and Wi-Fi connections are currently supported in BioPatRec. The Test button (calling the TestConnection routine) can be used to test if the bidirectional communication actually works. You also want to set the motors coupling flag to actually activate the movements.
 
-order | byte        | definition                                                             |
------ | ----------- | ---------------------------------------------------------------------- |
-1     |  M (0x4d)   | character used to identify the motor-control message in the firmware   |
-2     | type        | used to identify the motor type, DC = 0, Servo = 1, others...          |
-3     | id          | an unique id used to identify the proper PWM on the firmware           |
-4     | direction   | used to specify the needed direction of activation of the motor        |
-5     | position/speed | the percentage of activation of the PWM                             |
 
-Then, the function wait for an echo coming from the device in order to assure that the communication worked properly. This echo message must be a byte containing the "id" sent in the motor-control message. When a new movement is requested the SendMotorCommand is called (by MotorsOn function) for every motor defined in the movement.def at the line of that specific movement. It means that if a specific movement is based on two different motors, the activation of those will require two motor-control messages, thus two SendMotorCommand callings. This can be surely optimized for faster performances by modifying directly the MotorsOn and MotorsOff functions placed into "Comm" folder.
+## Additional steps for commercially available devices ##
+In case you have no access to the device firmware and thus are not able to stick with the proposed protocol, then a few more steps are needed in order to be able to communicate with your device. In particular, you will have to create the functions needed to translate the information provided by BioPatRec to commands that are meaningful for your device. Those functions are
 
-If you don't have the possibility to modify the embedded software of the prosthetic device you are aiming to use, then you need to write your custom SendMotorCommand function accordingly to the specific communication protocol used from that device, and place that function in the same folder of the motors and movements definition files. 
+ * SendMotorCommand.m
+ * ReadSensors.m
+ * TestConnection.m
+
+Similarly to the definition files, all of the functions will have to be saved in the MyDevice folder so that BioPatRec can retrieve them when you select this folder from GUI_TestPatRec_Mov2Mov. Please note that you can take the standard functions as a starting point to build your customized version.
+
+### SendMotorCommand.m ###
+When one movement request is issued, the SendMotorCommand function is called by the MotorsOn function as shown below:
+
+    if ~SendMotorCommand(com, ctrl_type, motor_index, mov_dir, ctrl_val);
+        disp('Failed'); % CHECK
+        fclose(com);
+    end
+
+where
+ * `com` is the communication object created when the connection is created
+ * `ctrl_type` is the type of control to be used for that movement. It is either 0 (PWM control) or 1 (position control)
+ * `motor_index` is the id of the motor to be moved, as defined in the motors.def file
+ * `mov_dir` is the movement direction required for that movement and motor, as defined in the movements.def file. It can be either 0 or 1.
+ * `ctrl_val` is the control variable. Depending on the control type this can be either a position or a PWM, but it will always range from 0 to 100 (it is normalized).
+
+The SendMotorCommand function is also supposed to return 1 if the communication was successful, or 0 if it was not.
 
 NOTES:
- * Please note that the files must be named exactly as stated above. 
- * If your device is provided of sensors and you aim to interface with those, then you should have a look on [sensors protocol](sensors protocol.md) page.
+ * the SendMotorCommand function is also called by the MotorsOff function when the movement needs to be stopped. In this case, `ctrl_val` is set to 0.
 
-## How to use the GUI for Realtime patRec ##
+### ReadSensors.m ###
+When the Start button in the GUI_Sensors is pressed, a timer is started and the ReadSensors.m is called at each timer tick. The syntax is the following
 
-The "Prosthetic device" field in the GUI gives you the controls needed to connect the device and select the proper definition files.
-The first step is to connect BioPatRec with your robotic device. Serial and Wi-Fi possibilities are included currently in BioPatRec. TestCommunication routine can be run to test the data transfer between the two points. If you need to use different definition files or your custom SendMotorCommand, you can just press on the "Select Folder" button and browse your folder that contains the needed files. This will call the InitMotors and InitMovements functions. Motors coupling can be switched on or off by simply checking/unchecking the "Motors coupling" box.
+    data(t,:)   = ReadSensors(obj, handles.sensors, handles.nrSensors);
 
-## Check out this example ##
+where
 
-In this example is shown how to modify the definition files in order to control a generic robotic hand with a DC motor for every finger flexion/extension and two servo motors for managing the wrist rotation and flexion/extension. The example device follows our motor-control message protocol defined above. 
+ * `obj` is the communication object created when the connection is created (the same as `com` in SendMotorCommand)
+ * `handles.sensors` is a structure containing the IDs of all the sensors to be read. The id of the sensor `n` is stored in the `handles.sensors(n).id` variable and is by default a **char** type. Thus you might want to transform it to double before using it in the communication.
+ * `handles.nrSensors` containing the total number of sensors to be read.
 
-### motors.def ###
-A,0,50
+The function returns a row array (sized 1xhandles.nrSensors) containing the readout from all sensors. This array is then stored in the `data`, used to plot the sensors readings.
 
-B,0,50
+### TestConnection.m ###
+We kept the easy part for the last, so that you can relax! The TestConnection function is called when the Test button is pressed in the GUI_TestPatRec_Mov2Mov, as shown below:
 
-C,0,50
+    if TestConnection(handles.Control_obj)
+        set(handles.t_msg,'String','Connection OK');
+    else
+        set(handles.t_msg,'String','Wrong connection');
+        fclose(handles.Control_obj);
+    end
 
-D,0,50
+as you can see, the function takes only one input argument (`handles.Control_obj`), which is the communication object created when the connection is created (remember the `com` argument in SendMotorCommand? same thing) and gives one output argument, which is `1` if the communication was successful and `0` if it was not. You are then completely free to test the communication as is more convenient for you. Usually, this is done by sending a command that requires the hardware to answer, and then check if the answer is received.
 
-E,0,50
-
-F,1,70
-
-G,1,50
-
-
-### movements.def ###
-0,       Rest, 0, 0, 0 0
-
-1,  Open Hand, 9, 1, 1 1 2 1 3 1 4 1 5 1
-
-2, Close Hand, 9, 0, 1 0 2 0 3 0 4 0 5 0
-
-3,  Flex Hand, 7, 0, 7 0
-
-4,   Ext Hand, 7, 1, 7 1
-
-5,  Pronation, 8, 0, 6 0
-
-6, Supination, 8, 1, 6 1
-
-9,  Index Ext, 4, 1, 2 1
-
-10,Index Flex, 4, 0, 2 0
-
-22,     Agree, 0, 0, 1 1 2 0 3 0 4 0 5 0
-
-17,     Point,10, 0, 1 0 2 1 3 0 4 0 5 0
-
-18, Thumb Yaw Flex, 6, 0, 0 0
-
-19,  Thumb Yaw Ext, 6, 1, 0 0
-
-7,  Thumb Ext, 5, 1, 1 1 
-
-8, Thumb Flex, 5, 0, 1 0
-
-20,Flex Elbow,15, 1, 0 0
-
-21, Ext Elbow,15, 0, 0 0
-
-11,Middle Ext, 3, 1, 3 1
-
-12,Middle Flex,3, 0, 3 0
-
-13,  Ring Ext, 2, 1, 4 1
-
-14, Ring Flex, 2, 0, 4 0
-
-15,Little Ext, 1, 1, 5 1
-
-16,Little Flex,1, 0, 5 0
-
-Again, this file must be placed in the same folder. This folder must be selected after pressing on "Select Folder" button in way that the new object can be created accordingly to the indicated definition files.
+Now, as said before, you just need to put all of the three functions in the MyDevice folder, so that when you will select such folder from GUI_TestPatRec_Mov2Mov, those will be used in place of the standard ones.
