@@ -38,7 +38,7 @@ order | byte        | definition                                          |
 2     | value       | the requested sensor reading                        |
 
 NOTES:
-  * The suggested protocol is meant to be an easy example on how to implement sensor reading messages to interface BioPatRec and the used device. Keep reading for more details.
+  * The suggested protocol is meant to be an easy example on how to implement sensor reading messages to interface BioPatRec and the used device. Check the [Device](how to add prosthetic devices.md) page for more details.
 
 ## Example ##
 The following sensors.def file defines 4 sensors, with ascending ids (used during the communication with the device). The first two are analog inputs, while the others are digital switches. Remember that the label is only used for graphical purposes.
