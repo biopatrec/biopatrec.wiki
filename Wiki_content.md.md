@@ -59,5 +59,6 @@
   * [Who's in?](Collaborators.md)
     * Projects
       * [NTNU](NTNU.md)
+      * [SSSA/PrensiliaSRL](SSSA_PrensiliaSRL.md)
   * [Related projects](OS_projects.md)
   * [Popular Science](PopularScience.md)
