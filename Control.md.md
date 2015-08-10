@@ -1,10 +1,8 @@
 # Control Framework and Control Algorithms #
 
-In the **Control** folder routines for [Device](how to add prosthetic devices.md)/[VRE](VRE.md) control (namely the _control framework_) as well as control algorithms to be executed during real time pattern recognition are provided.
+The **Control** folder contains routines for [Device](how to add prosthetic devices.md)/[VRE](VRE.md) control (namely the _control framework_), as well as control algorithms to be executed during real-time pattern recognition. The control algorithms can be selected in the [GUI\_TestPatRec\_Mov2Mov](GUI_TestPatRec_Mov2Mov.md)
 
-The control algorithms can be selected in the [GUI\_TestPatRec\_Mov2Mov](GUI_TestPatRec_Mov2Mov.md)
-
-## Control Framework ##
+## Control Framework for Physical and Virtual Devices ##
 In BioPatRec TRE the compatibility of the platform with any commercially available robotic hardware has been improved by developing the control framework. With respect to the previous version of BioPatRec (which allowed to send driving commands only), a bi-directional communication protocol has been implemented in the TRE release which allows to both drive motors and receive information from eventual sensors available in the controlled device.
 Such protocol can be used as a reference for newly developed (i.e. custom) robotic devices where access to firmware is available. Additionally, devices for which only access to the communication protocol is available (e.g. commercial device) can still be controlled through BioPatRec, provided that a few additional steps are followed. In particular:
 
@@ -13,29 +11,22 @@ Such protocol can be used as a reference for newly developed (i.e. custom) robot
 
 Please also check the [Device](how to add prosthetic devices.md) and the [VRE](VRE.md) pages for more information on how to control external devices and how to use the Virtual Reality Environment, respectively.
 
-
 ## Control algorithms ##
 
   * Majority vote
   * Buffer output
+  * Velocity ramp
 
+### Control Algorithms Implemented in Future Releases ###
 
-### How to add a new control algorithm in BioPatRec\_Ett ###
+  * [MajorityVote](MajorityVote.md)
+  * [MajorityVoteSimultaneous](MajorityVoteSimultaneous.md)
+  * [BayesianFusion](BayesianFusion.md)
+  * [Ramp](Ramp.md)
+  * [RampModified](RampModified.md)
+  * [CombinedControl](CombinedControl.md)
 
-To add a control algorithm you have to initialize it in:
-
-  * InitControl
-
-and then add the executing routine in:
-
-  * ApplyControl
-
-These two routines are called in the realtime patrec functions such as:
-
-  * RealtimePatRec
-  * [MotionTest](Motion_Test.md)
-  * [TACTest](TAC_Test.md)
-
+A run down of the concept behind these algorithms is given in [ControlAlgorithmsExample](ControlAlgorithmsExample.md).
 
 ### How to add a new control algorithm from BioPatRec\_TVÅ ###
 
@@ -78,13 +69,19 @@ The output buffer can be used by the control algorithms as they wish, and are by
 
 If the bufferSize is a parameter, it should be set with a default value in ValidControlAlgs.txt. If the bufferSize is an internal property, it should be set in an initialization file named Init'YourControlAlg'.m that takes a !patRec struct as input and gives it back as an output. If neither a parameter nor a property named bufferSize exists the output buffer is initialized with only one row.
 
-### Control Algorithms Implemented in Future Releases ###
+### How to add a new control algorithm in BioPatRec\_Ett ###
 
-  * [MajorityVote](MajorityVote.md)
-  * [MajorityVoteSimultaneous](MajorityVoteSimultaneous.md)
-  * [BayesianFusion](BayesianFusion.md)
-  * [Ramp](Ramp.md)
-  * [RampModified](RampModified.md)
-  * [CombinedControl](CombinedControl.md)
+To add a control algorithm you have to initialize it in:
 
-A run down of the concept behind these algorithm is given in [ControlAlgorithmsExample](ControlAlgorithmsExample.md).
+  * InitControl
+
+and then add the executing routine in:
+
+  * ApplyControl
+
+These two routines are called in the realtime patrec functions such as:
+
+  * RealtimePatRec
+  * [MotionTest](Motion_Test.md)
+  * [TACTest](TAC_Test.md)
+
