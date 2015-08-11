@@ -25,7 +25,7 @@ Each of the three first parts, are representing the steps in the model from the 
 
 # Source code #
 
-  * [BioPatRec ETT NTNU](https://drive.google.com/file/d/0B7walwEpPjq3MnFxem5WaWxFSTQ/edit?usp=sharing) (Will either be merged or get it's own branch in the future)
+  * [BioPatRec ETT NTNU](https://github.com/biopatrec/biopatrec/tree/contributions/BioPatRec_ETT_NTNU0) with SVN checkout address: https://github.com/biopatrec/biopatrec/branches/contributions/BioPatRec_ETT_NTNU0
 
 # References #
   1. Fougner, Anders. Robust, Coordinated and Proportional Myoelectric Control of Upper-Limb Prostheses. Diss. Norwegian University of Science and Technology, 2013.
