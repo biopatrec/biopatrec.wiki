@@ -1,13 +1,13 @@
 **NOTE: We are just moving from Google Code!!! so there might be few problems in the wiki, mostly related to images and descriptions.**
 
-BioPatRec is a research platform (on MATLAB) that allows you to easily implement algorithms to be tested in a real-life and challenging problem: The control of artificial limbs via the decoding (or pattern recognition) of bioelectric signals. Algorithms in the following areas apply:
+BioPatRec is a research platform (on MATLAB) that allows you to easily implement algorithms to be tested in a real-life and challenging problem: **The control of artificial limbs via decoding (or pattern recognition) of bioelectric signals**. Algorithms in the following areas apply:
 
 * Signal processing
 * Features extraction and selection
 * Pattern recognition (machine learning) or model-based decoders
 * Real-time control
 
-BioPatRec is a modular platform that allows you to focus in your particular interest and simply use the other modules as support for the evaluation of your algorithm. This includes a Virtual Reality Environment for a qualitative and quantitative performance evaluation.
+BioPatRec is a modular platform that allows you to focus in your particular interest and simply use the other modules as support for the evaluation of your algorithm. This includes a [Virtual Reality Environments](https://github.com/biopatrec/biopatrec/wiki/VRE.md) for a qualitative and quantitative performance evaluation.
 
 You can browse the [wiki](https://github.com/biopatrec/biopatrec/wiki) to find out more, and we recommend you to use the navigation menu on the right side: a complete list of the documentation available can be found on the [wiki content](Wiki_content.md) page. Additionally, you can visit the [Highlights](https://github.com/biopatrec/biopatrec/wiki/BioPatRec_Highlights.md) page to see more details on BioPatRec's features and some demos (videos). 
 
