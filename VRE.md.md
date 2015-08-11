@@ -1,7 +1,8 @@
 # Introduction #
 
-The Virtual Reality Environment has been developed to provide an output for the BioPatRec. It visualises a hand on a black background, that can be moved using the predicted movement output from the BioPatRec.
+Virtual Reality Environments have been developed to provide a visual output for the classification of movements, and these are integrated into the BioPatRec chain. The main VRE shows a **hand or arm** on a black background, that can be moved using the predicted movements output from BioPatRec.
 
+A VRE with a virtual leg is also available at [UALR](UALR.md) project. This was implemented in BioPatRec TVA and follows conventions below.
 
 # Details #
 
