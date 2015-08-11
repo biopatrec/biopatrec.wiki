@@ -1,7 +1,9 @@
 
 Dr. Afzal contributed with a virtual leg into BioPatRec TVÅ during this doctoral work at University of Arkansas at Little Rock (UALR).
 
-The source code is available "as received" from Dr. Afzal at , together with the documentation below.
+The source code is available "as received" from Dr. Afzal at [BioPatRec_TVA_UALR_VirtualLeg0](https://github.com/biopatrec/biopatrec/tree/contributions/BioPatRec_TVA_UALR_VirtualLeg0), together with the documentation below.
+
+SVN checkout address: https://github.com/biopatrec/biopatrec/branches/contributions/BioPatRec_TVA_UALR_VirtualLeg0
 
 ## Introduction
 
