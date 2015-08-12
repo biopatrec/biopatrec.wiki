@@ -1,5 +1,7 @@
 **NOTE: This is ongoing work and therefore the documentation found in this page is not 100% accurate until this notice has disappeared.**
 
+Pictures are not working at the moment, please check [Google Code](https://code.google.com/p/biopatrec/wiki/ControlAlgorithmsExample) until this is fixed.
+
 This page gives a run down of the different control algorithms using an example with four simultaneous movements.
 
 This was implemented and published in:
