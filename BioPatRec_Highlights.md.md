@@ -21,8 +21,6 @@ We demonstrate BioPatRec with the real-time control of a virtual hand and multif
 ## Features per release and module ##
 
 ### BioPatRec ETT ###
-Available online in the "Downloads" tab.
-
   * **Recordings**
     * Dedicated GUI for customization of the recording sessions:
       * Recording device, channels and sampling frequency
@@ -81,9 +79,6 @@ Available online in the "Downloads" tab.
     * A virtual lower arm with 7 degrees of freedom
 
 ### BioPatRec TVA ###
-
-Pre-release available upon request.
-
 The TVÅ version contains all features of BioPatRec ETT, plus:
 
   * **Recordings**
@@ -118,10 +113,11 @@ The TVÅ version contains all features of BioPatRec ETT, plus:
 See the [Important\_coding\_changes](Important_coding_changes.md)
 
 ### BioPatRec TRE ###
+The TRE version contains all features of BioPatRec TVÅ, plus:
 
   * **Recordings**
-    * [Ramp](https://github.com/biopatrec/biopatrec/wiki/SigRecordings.md#ramp-recording-session)
     * [New recording GUI](https://github.com/biopatrec/biopatrec/wiki/SigRecordings.md#recording-gui) for an unlimited amount of channels
+    * [Ramp](https://github.com/biopatrec/biopatrec/wiki/SigRecordings.md#ramp-recording-session)
 
   * **Signal Treatment**
     * Downsampling option
@@ -136,6 +132,7 @@ See the [Important\_coding\_changes](Important_coding_changes.md)
 See the [Important\_coding\_changes](Important_coding_changes.md)
 
 ### BioPatRec FRA (coming later) ###
+The FRA version contains all features of BioPatRec TRE, plus:
 
   * **Recordings**
     * Proportional
@@ -145,6 +142,7 @@ See the [Important\_coding\_changes](Important_coding_changes.md)
 
   * **Pattern Recognition**
     * New algorithms
+      * NetLab
       * [KNN](KNN.md)
       * [SVM](SVM.md)
 
