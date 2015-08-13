@@ -1,7 +1,5 @@
 
-Dr. Afzal contributed with a virtual leg into BioPatRec TVÅ during this doctoral work at University of Arkansas at Little Rock (UALR).
-
-The source code is available "as received" from Dr. Afzal at [BioPatRec_TVA_UALR_VirtualLeg0](https://github.com/biopatrec/biopatrec/tree/contributions/BioPatRec_TVA_UALR_VirtualLeg0), together with the documentation below.
+Dr. Afzal contributed with a virtual leg implemented in BioPatRec TVÅ during his doctoral work at University of Arkansas at Little Rock (UALR). The source code is available "as received" from Dr. Afzal at [BioPatRec_TVA_UALR_VirtualLeg0](https://github.com/biopatrec/biopatrec/tree/contributions/BioPatRec_TVA_UALR_VirtualLeg0), together with the documentation below. For information on this development you can mail taimoorafzal@gmail.com
 
 SVN checkout address: https://github.com/biopatrec/biopatrec/branches/contributions/BioPatRec_TVA_UALR_VirtualLeg0
 
@@ -26,5 +24,5 @@ The model is composed of four bones. Each bone is capable of contributing one de
 ## Range of motion (ROM)
 The ROM of each of the joints is comparable to the human’s biological joint ROM. However since the purpose of the simulated leg is to measure the effectiveness of control algorithms based on EMG signal processing which can be measured if each movement takes the same degrees to complete. So if the leg is at rest and the knee is extended, the algorithm has to classify 40 correct movements to get the knee to the extended position even though the knee angle in extended form is 70 degrees, thus knee extends 70/40 degrees on every decision. Similarly ankle dorsiflexion is only 15 degrees, but since the classification algorithm is required to identify 40 correct decisions to get the ankle dorsiflexed, the ankle dorsiflexes only 15/40 degrees for every correct decision.
 
-# Reference
+## Reference
 Afzal T. Novel methodologies for locomotion mode identification in lower limb prosthesis. Doctoral Thesis at the Department of Systems Engineering, University of Arkansas at Little Rock. May 2015. 
