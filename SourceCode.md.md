@@ -1,6 +1,8 @@
-You can browse the source code using the "[<>](https://github.com/biopatrec/biopatrec/)" link on the right side of this page (source code). The source code is available by cloning the entire repository (not recommended) or the released versions under "tags". You can also use an SVN client such as [Tortoise SVN](http://tortoisesvn.tigris.org/) with the checkout addresses listed below (recommended option, see step-by-step instructions below).
+You can browse the source code using the "[<>](https://github.com/biopatrec/biopatrec/)" link on the right side of this page (source code). The source code is available by cloning the entire repository (not recommended) or the released versions under "tags" (recommended). You can also use an SVN client such as [Tortoise SVN](http://tortoisesvn.tigris.org/) with the checkout addresses listed below (highly recommended option, see step-by-step instructions below).
 
-Each release of BioPatRec is available in a distinct tag, and the data repository is available separably in the branch [Data_Repository](https://github.com/biopatrec/biopatrec/tree/Data_Repository).
+Each release of BioPatRec is available in a distinct tag, and the data repository is available separably in the branch [Data_Repository](https://github.com/biopatrec/biopatrec/tree/Data_Repository). This was done in order to keep a decent size for each release.
+
+Please be aware that we do not use GitHub in the conventional way (tracking changes), but mostly to provide the released/tags of the code and documentation.
 
 # BioPatRec Source Code #
 
