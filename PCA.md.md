@@ -3,7 +3,7 @@ NOTE: This is an ongoing development and therefore the documentation is not yet 
 # Introduction #
 > Principal Component Analysis (PCA) is a widely used "dimensionality reduction" technique. In Pattern Recognition, dimensionality reduction can be categorized as feature selection or feature projection. PCA is an unsupervised feature reduction or feature projection technique which does not require any information about the class labels. The central idea of PCA is to reduce the dimensionality of large data sets in to a low dimensional space while preserving as much as possible variation present in the data.
 
-> PCA is a linear transformation also called as karhunenloeve tranform (KLT). It transforms number of correlated variables into small number    of uncorrelated variables called as Principal Components (PCs). The first PCs account for most of the variability in the data.
+> PCA is a linear transformation also called as Karhunen–Loève theorem ([KLT](https://en.wikipedia.org/wiki/Karhunen%E2%80%93Lo%C3%A8ve_theorem)). It transforms a number of correlated variables into small number of uncorrelated variables called as Principal Components (PCs). The first PCs account for most of the variability in the data.
 
 
 # Algorithm #
@@ -14,15 +14,15 @@ PCA Algorithm is summarized as follows
 
   * **Step-2**: Compute sample Covariance matrix.
 
-  * **Step-3**: Compute Eigen vectors and Eigen values.
+  * **Step-3**: Compute eigenvectors and eigenvalues.
 
-  * **Step-4**: Sort Eigen values in descending order.
+  * **Step-4**: Sort eigenvalues in descending order.
 
-  * **Step-7**: Arrange the Eigen vectors with their corresponding  eigen values in descending order.
+  * **Step-7**: Arrange the eigenvectors with their corresponding  eigen values in descending order.
 
-  * **Step-8**: Choose first k largest eigen vectors.
+  * **Step-8**: Choose first k largest eigenvectors.
 
-  * **Step-9**: Project the data on to k eigen vectors.
+  * **Step-9**: Project the data on to k eigenvectors.
 
 ### How to Chose k ###
 > To choose k following criterion is used.
