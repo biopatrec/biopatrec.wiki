@@ -41,7 +41,10 @@ These are some of the available signal features
 | fpmd      | Peaks median (Top 5)  | Frequency  |
 | fpstd     | Peaks std (Top 5)     | Frequency  |
 
-The [GUI\_PatRec](GUI_PatRec.md) includes sets of the top features, or more commonly used, for their easy selection before PatRec.
+The [GUI\_PatRec](GUI_PatRec.md) includes sets of the top features, or more commonly used, for their easy selection before PatRec, see also the following listing:
+* **Top 2**: tstd (Standart deviation), twl (Waveform length)
+* **Top 3**: twl (Waveform length), tmabn (Mean absolute value), tzc (Zero-crossing)
+* **Top 4**: Top 3 + tslpch2 (Slope changes (diff) )
 
 ## Implementation ##
 
