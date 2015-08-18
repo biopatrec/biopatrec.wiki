@@ -27,7 +27,7 @@ PCA Algorithm is summarized as follows
 ### How to Chose k ###
 > To choose k following criterion is used.
 > Consider Eigenvalue is Lamda.
-> ∑ <sup>𝛌</sup>i / ∑<sup>𝛌</sup>j > Thershold(eg.0.9999) where i = 1,2,....k and j = 1,2,....N
+> ∑ <sup>𝛌</sup>i / ∑<sup>𝛌</sup>j > Thershold (eg.0.9999) where i = 1,2,....k and j = 1,2,....N
 
 
 ## Implementation ##
