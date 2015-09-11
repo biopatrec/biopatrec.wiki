@@ -22,6 +22,7 @@ For quick user instructions see [BioPatRec\_StartupGuide](BioPatRec_StartupGuide
     * [RFN](RFN.md) Regulatory Feedback Networks
     * [SOM](SOM.md) Self-Organizing Map
     * [SSOM](SSOM.md) Supervised Self-Organizing Map
+    * [SVM](SVM.md) Support Vector Machine
 
   * [Netlab](Netlab.md)
     * [GLM\_NL](GLM_NL.md) General Linear Model
