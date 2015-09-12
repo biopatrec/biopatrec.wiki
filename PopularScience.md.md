@@ -98,6 +98,7 @@ Keep in mind that presenters would mostly focused on their group's work, and of 
   * [A helping hand with prosthetics](https://www.youtube.com/watch?v=jaRNbgRK8k4) by Joel Gibbard at TEDx Exeter, Apr 2013.
   * [The sore problem of prosthetic limbs](http://www.ted.com/talks/david_sengeh_the_sore_problem_of_prosthetic_limbs) by David Sengeh at TED, Mar 2014.
   * [The $80 prosthetic knee that's changing lives](http://www.ted.com/talks/krista_donaldson_the_80_prosthetic_knee_that_s_changing_lives) by Krista Donaldson at TED Women, Dec 2013.
+  * [Beautiful artificial limbs](https://youtu.be/fir5HI0Gwrc) by Scott Summit at TED, 2011.
   * [New prosthetic arm for veterans](http://www.youtube.com/watch?v=RiJzJ771vDw) by Dean Kamen at TED, Mar 2007.
 
 #### Inspirational ####
