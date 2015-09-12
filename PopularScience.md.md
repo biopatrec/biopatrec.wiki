@@ -89,12 +89,14 @@ Keep in mind that presenters would mostly focused on their group's work, and of 
   * [Bionic limbs integrated to bone, nerves, and muscles](http://youtu.be/V4UQU4392wM) by Max Ortiz Catalan at TEDx Göteborg, Nov 2014.
   * [Targeted Muscle Reinnervation](https://www.youtube.com/watch?v=6J_I9NlkHJc) by Pedro Irazoqui at nanoHUB.org, Apr 2014.
   * [The new bionics that let us run, climb and dance](http://www.ted.com/talks/hugh_herr_the_new_bionics_that_let_us_run_climb_and_dance#t-534507) by Hugh Herr at TED,  Mar 2014.
+  * [Evolving prosthetics](https://youtu.be/B44gP70tJ7w) by Kevin Englehart at TEDx UNB, Sep 2013.
   * [A prosthetic arm that "feels"](http://www.youtube.com/watch?v=MLvwTlbj1Y8) by Todd Kuiken at TED, Jul 2011.
   * [Bionic Being: The New Prosthetics](http://youtu.be/3dGgSuaQg1s) by Shawn Kelly at Carnegie Mellon University, Jun 2011.
   * [Robotics: New Possibilities in Prosthetic Limbs](http://www.youtube.com/watch?v=y_NGycsdW5o) by Michael Goldfarb at Vanderbilt University, 2010.
 
 #### Hardware ####
   * [Developing world's lightest ever prosthetic hand](https://youtu.be/75wpABkscHU) by Gerwin Smit at TEDx Delft, Dec 2013.
+  * [Unconventional prostheses](https://youtu.be/_4j_KmXN2Ss) by Össur Kristinsson at TEDx Reykjavik, Jul 2013. 
   * [A helping hand with prosthetics](https://www.youtube.com/watch?v=jaRNbgRK8k4) by Joel Gibbard at TEDx Exeter, Apr 2013.
   * [The sore problem of prosthetic limbs](http://www.ted.com/talks/david_sengeh_the_sore_problem_of_prosthetic_limbs) by David Sengeh at TED, Mar 2014.
   * [The $80 prosthetic knee that's changing lives](http://www.ted.com/talks/krista_donaldson_the_80_prosthetic_knee_that_s_changing_lives) by Krista Donaldson at TED Women, Dec 2013.
