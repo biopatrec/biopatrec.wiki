@@ -83,7 +83,7 @@ It is probably not a surprise for anybody the fact that the media tend to exagge
 
 ## Talks and Academic Lectures ##
 
-Keep in mind that presenters would mostly focused on their group's work, and of course their own approach to the different problems.
+Keep in mind that presenters would mostly focused on their group's work, and of course, their own approach to the different problems.
 
 #### Control ####
   * [Bionic limbs integrated to bone, nerves, and muscles](http://youtu.be/V4UQU4392wM) by Max Ortiz Catalan at TEDx Göteborg, Nov 2014.
@@ -95,13 +95,18 @@ Keep in mind that presenters would mostly focused on their group's work, and of 
   * [Robotics: New Possibilities in Prosthetic Limbs](http://www.youtube.com/watch?v=y_NGycsdW5o) by Michael Goldfarb at Vanderbilt University, 2010.
 
 #### Hardware ####
+  * [Without a leg to stand on - 3D printing prosthetics](https://youtu.be/LNohxpJntZo) by Matt Ratto at TEDx UofT, Mar 2014.
+  * [Life enhancing prosthetics - 3D printed and open sourced](https://youtu.be/peoZJRtnPiA) by Ivan Owen at TEDx Rainier, Jan 2014.
   * [Developing world's lightest ever prosthetic hand](https://youtu.be/75wpABkscHU) by Gerwin Smit at TEDx Delft, Dec 2013.
   * [Unconventional prostheses](https://youtu.be/_4j_KmXN2Ss) by Össur Kristinsson at TEDx Reykjavik, Jul 2013. 
   * [A helping hand with prosthetics](https://www.youtube.com/watch?v=jaRNbgRK8k4) by Joel Gibbard at TEDx Exeter, Apr 2013.
   * [The sore problem of prosthetic limbs](http://www.ted.com/talks/david_sengeh_the_sore_problem_of_prosthetic_limbs) by David Sengeh at TED, Mar 2014.
   * [The $80 prosthetic knee that's changing lives](http://www.ted.com/talks/krista_donaldson_the_80_prosthetic_knee_that_s_changing_lives) by Krista Donaldson at TED Women, Dec 2013.
-  * [Beautiful artificial limbs](https://youtu.be/fir5HI0Gwrc) by Scott Summit at TED, 2011.
   * [New prosthetic arm for veterans](http://www.youtube.com/watch?v=RiJzJ771vDw) by Dean Kamen at TED, Mar 2007.
+
+#### Design ####
+  * [Prosthetic limbs as surrealist art](https://youtu.be/RLwCrMKfouo) by Sophie de Oliveira Barata at TEDx Brixton, Oct 2013. 
+  * [Beautiful artificial limbs](https://youtu.be/fir5HI0Gwrc) by Scott Summit at TED, 2011.
 
 #### Inspirational ####
   * [Baby charlotte Grows](http://attitudelive.com/documentary/baby-charlotte-grows) by AttitudeLive, 2015.
