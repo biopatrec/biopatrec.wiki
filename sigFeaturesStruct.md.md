@@ -5,12 +5,17 @@
   * tW (time window)
   * nCh (number of channels)
   * mov (movements)
+  * scaled
+  * noise
   * dev (device used for recordings)
+  * comm
   * fFilter (frequency filter)
   * sFilter (spatial filter)
   * trSets (training sets, number)
   * vSets (validation sets, number)
   * tSets (testing sets, number)
+  * sigSeperation 
+  * wOverlap (window overlap) 
   * trFeatures (training features), see [xFeatures](xFeatures.md)
   * vFeatures (validation features), see [xFeatures](xFeatures.md)
   * tFeatures (test features), see [xFeatures](xFeatures.md)
