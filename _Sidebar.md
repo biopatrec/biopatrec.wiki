@@ -9,13 +9,14 @@
     * [RoadMap\_TVA](RoadMap_TVA.md)
     * [RoadMap\_TRE](RoadMap_TRE.md)
   * [BioPatRec](BioPatRec.md)
+  * Modules
     * [Comm](Comm.md)
     * [SigRecordings](SigRecordings.md)
     * [SigTreatment](SigTreatment.md)
     * [SigFeatures](SigFeatures.md)
     * [PatRec](PatRec.md)
     * [Control](Control.md)
-  * Structures:
+  * Data structures:
     * [recSession](recSession.md)
     * [sigTreated](sigTreated.md)
     * [sigFeatures](sigFeaturesStruct.md)
