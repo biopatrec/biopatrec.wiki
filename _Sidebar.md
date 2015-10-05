@@ -9,7 +9,7 @@
     * [RoadMap\_TVA](RoadMap_TVA.md)
     * [RoadMap\_TRE](RoadMap_TRE.md)
   * [BioPatRec](BioPatRec.md)
-  * Modules
+  * Modules:
     * [Comm](Comm.md)
     * [SigRecordings](SigRecordings.md)
     * [SigTreatment](SigTreatment.md)
