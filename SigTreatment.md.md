@@ -1,9 +1,9 @@
 NOTE: we are currently on the documentation process
 
 # Signal Treatment #
-![https://github.com/biopatrec/biopatrec/blob/wiki/img/BioPatRec_TRE/BioPatRec_TRE_SigTreatmentGUI.png]
-(https://github.com/biopatrec/biopatrec/blob/wiki/img/BioPatRec_TRE/BioPatRec_TRE_SigTreatmentGUI.png)
-> _GUI_SigTreatment_
+![https://github.com/biopatrec/biopatrec/blob/wiki/img/BioPatRec_TRE/BioPatRec_TRE_PatRecGUI.PNG]
+(https://github.com/biopatrec/biopatrec/blob/wiki/img/BioPatRec_TRE/BioPatRec_TRE_PatRecGUI.PNG)
+> _GUI_PatRec_
 
 
 Signal treatment and feature extraction operations are embedded in the same GUI (GUI_SigTreatment), which is loaded by the Load_patRec function and it requires data with recSession structure.  However, since an intermediate structure (sigTreated) is created before proceeding with SigFeatures, these two processes can be easily split into different GUIs (if required). We haven't seen the need for that though.
