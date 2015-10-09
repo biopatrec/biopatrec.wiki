@@ -2,7 +2,7 @@ NOTE: we are currently on the documentation process
 
 # Signal Treatment #
 ![https://github.com/biopatrec/biopatrec/blob/wiki/img/BioPatRec_TRE/BioPatRec_TRE_SigTreatmentGUI.png]
-(ttps://github.com/biopatrec/biopatrec/blob/wiki/img/BioPatRec_TRE/BioPatRec_TRE_SigTreatmentGUI.png)
+(https://github.com/biopatrec/biopatrec/blob/wiki/img/BioPatRec_TRE/BioPatRec_TRE_SigTreatmentGUI.png)
 > _GUI_SigTreatment_
 
 
