@@ -1,5 +1,8 @@
+# GUI PatRec #
+![https://github.com/biopatrec/biopatrec/blob/wiki/img/BioPatRec_TRE/BioPatRec_TRE_PatRecGUI.PNG]
+(https://github.com/biopatrec/biopatrec/blob/wiki/img/BioPatRec_TRE/BioPatRec_TRE_PatRecGUI.PNG)
+> _GUI_PatRec_
 For quick instructions for use see [BioPatRec\_StartupGuide](BioPatRec_StartupGuide.md).
-
 # Getting the data #
 
 You first need to load data through the "Get Sig Features" botton. Doing this, there will be a window, which allows you to select the `*.mat` file of your interest. You can either load a previous recording session ([recSession](recSession.md)) or saved signal features ([sigFeatures](sigFeatures.md)). If you load some other kind of data the message _That was not a valid training matrix_ will be displayed.
