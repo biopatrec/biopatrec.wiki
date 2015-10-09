@@ -2,6 +2,7 @@
 ![https://github.com/biopatrec/biopatrec/blob/wiki/img/BioPatRec_TRE/BioPatRec_TRE_PatRecGUI.PNG]
 (https://github.com/biopatrec/biopatrec/blob/wiki/img/BioPatRec_TRE/BioPatRec_TRE_PatRecGUI.PNG)
 > _GUI_PatRec_
+
 For quick instructions for use see [BioPatRec\_StartupGuide](BioPatRec_StartupGuide.md).
 # Getting the data #
 
