@@ -62,6 +62,7 @@ This is a quick and general overview of the most relevant functions used in BioP
       * GetData (returns sets of raw signal trData, vData and tData)
         * Time window cutting (Non-overlapped, Overlapped cons, etc..)
       * ApplySignalSeparation
+        * ICAPreprocess
 
   * Signal features extraction proceeds (see below)
 
