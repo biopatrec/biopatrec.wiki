@@ -34,6 +34,9 @@
     * Overlapped Cons (consecutive)
     * Overlapped Rand (random)
 
+  * sigSeparation.Alg (signal separation algorithm)
+    * ICA
+
   * trData (Training data (samples x Ch x Mov x time window number)
   * vData (Validation data (samples x Ch x Mov x time window number)
   * tData (Test data (samples x Ch x Mov x time window number)
