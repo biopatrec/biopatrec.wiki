@@ -36,6 +36,7 @@
 
   * sigSeparation.Alg (signal separation algorithm)
     * ICA
+  * sigSeperation.ICAUnmixMat (ICA unmixing matrix)
 
   * trData (Training data (samples x Ch x Mov x time window number)
   * vData (Validation data (samples x Ch x Mov x time window number)
