@@ -14,7 +14,7 @@
   * trSets (training sets, number)
   * vSets (validation sets, number)
   * tSets (testing sets, number)
-  * sigSeperation 
+  * sigSeparation 
   * wOverlap (window overlap) 
   * trFeatures (training features), see [xFeatures](xFeatures.md)
   * vFeatures (validation features), see [xFeatures](xFeatures.md)
