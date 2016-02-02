@@ -129,9 +129,30 @@ The TRE version contains all features of BioPatRec TVÅ, plus:
       * [ICA](ICA.md)
     * Computation of sensitivity, precision, specificity, NPV, F1
 
+  * **Control**
+    * Standardized control framework
+
 See the [Important\_coding\_changes](Important_coding_changes.md)
 
 ### BioPatRec FRA (coming later) ###
+The FRA version contains all features of BioPatRec TRE, plus:
+
+  * **Recordings**
+    * Check and repeat feature
+    * Lower limb movements
+    * Compatible with open source acquisition hardware: [ADS_BP](https://github.com/biopatrec/ADS_BP)
+
+  * **Pattern Recognition**
+    * New algorithms
+      * NetLab
+      * [SVM](SVM.md)
+
+  * **VRE**
+   * Virtual Leg
+
+See the [Important\_coding\_changes](Important_coding_changes.md)
+
+### BioPatRec FEM (coming later) ###
 The FRA version contains all features of BioPatRec TRE, plus:
 
   * **Recordings**
@@ -142,11 +163,9 @@ The FRA version contains all features of BioPatRec TRE, plus:
 
   * **Pattern Recognition**
     * New algorithms
-      * NetLab
-      * [KNN](KNN.md)
-      * [SVM](SVM.md)
 
 See the [Important\_coding\_changes](Important_coding_changes.md)
+
 
 # Demonstrations #
 Note: If the following videos are not displayed, be sure that you are allowing your browser to run scripts. You will find a little "shield" icon on the top-right of your browser if you are using Chrome. Click it, and allow the scripts.
