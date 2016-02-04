@@ -8,14 +8,14 @@ The protocol consists of four bytes being transferred each time. The different s
 
 |`[Byte]` - Operation|Value #1|Value #2|Value #3|
 |:-------------------|:-------|:-------|:-------|
-|`[1]` - Movement of hand|Indicating which DoF|Indicating which direction to move|Indicating distance to move in given direction|
+|`[1]` - Movement of the limb|Indicating which DoF|Indicating which direction to move|Indicating distance to move in given direction|
 |`[2]` - Movement of TAC|Indicating which DoF|Indicating which direction to move|Indicating distance to move in given direction|
 |`[c]` - Configuration|See below|for more|information.|
 |`[r]` - Reset position|If set to `[t]`, resets position of TAC. Otherwise the normal hand.|Not specified.|Not specified.|
 
 An example of the protocol is given:
 ```
-'1215' - The normal hands 2nd DoF is extended 5 steps.
+'1215' - The normal hands(or leg 2nd DoF is extended 5 steps.
 '2303' - The TAC hands 3rd DoF is flexed 3 steps.
 'rt00' - The position of the TAC hand is reset.
 ```
@@ -35,18 +35,72 @@ In order to edit any information you must first send c as the Operation Byte. (s
 |3       |Allowance|(not used)|Set the allowed distance that the user can be from the TAC test in order for it to still be classified as completed.|
 |4       |Camera  |(not used)|Set which camera to look through.|
 
-## DoF Map ##
 
+##movements.def##
+The movements are defined in the movements.def file. The first number in each row is byte that specify the movement labelled as the following string. The two numbers that follows are value #2 and value #3 of the VRE protocol. For more information about the movement list see [movements.def](Protocol.md#movementsdef) 
+```
+0,Rest,0,0,0 0
+1,Open Hand,9,1,1 1
+2,Close Hand,9,0,1 0
+3,Flex Hand,7,0,0 1
+4,Ext Hand,7,1,0 0
+5,Pronation,8,0,2 0
+6,Supination,8,1,2 1
+24,Side Grip,13,1,0 0
+23,Fine Grip,12,1,0 0
+22,Agree,11,1,0 0
+17,Point,10,1,0 0
+7,Thumb Ext,5,1,0 0
+8,Thumb Flex,5,0,0 0
+19,Thumb Yaw Ext,6,1,0 0
+18,Thumb Yaw Flex,6,0,0 0
+20,Flex Elbow,15,1,3 0
+21,Ext Elbow,15,0,3 1
+9,Index Ext,4,1,0 0
+10,Index Flex,4,0,0 0
+11,Middle Ext,3,1,0 0
+12,Middle Flex,3,0,0 0
+13,Ring Ext,2,1,0 0
+14,Ring Flex,2,0,0 0
+15,Little Ext,1,1,0 0
+16,Little Flex,1,0,0 0
+31, Flex Knee,8,1,0 0
+32, Extend Knee,8,0,0 0
+28, Ankle Dorsilflexion,6,1,0 0
+27, Ankle Plantarflexion,6,0,0 0
+33, Tibial Rotation in,9,0,0 0 
+34, Tibial Rotation out,9,1,0 0
+35, Femoral Rotation in,10,1,0 0
+36, Femoral Rotation out,10,0,0 0
+29, Ankle Inversion,7,0,0 0
+30, Ankle Eversion,7,1,0 0
+37, Curl Toes,11,0,0 0
+38, Stretch Toes,11,1,0 0
+9,Index Ext,4,0,0 0
+10,Index Flex,4,1,0 0
+11,Middle Ext,3,0,0 0
+12,Middle Flex,3,1,0 0
+13,Ring Ext,2,0,0 0
+14,Ring Flex,2,1,0 0
+15,Little Ext,1,0,0 0
+16,Little Flex,1,1,0 0
+25, Big Flex,5,0,0 0
+26, Big Ext,5,1,0 0
+```
+## DoF Map ##
+Degrees of freedom for the hand and of the leg defined with the same number. This is possible since two different VREs are used.
 Information regarding which DoF corresponds to which movements can be found in the table below.
 
-|DoF|Movement|
-|:--|:-------|
-|1  |Pinky - Pitch|
-|2  |Ring - Pitch|
-|3  |Long - Pitch|
-|4  |Index - Pitch|
-|5  |Thumb - Pitch|
-|6  |Thumb - Yaw|
-|7  |Palm - Pitch|
-|8  |Palm - Roll|
-|9  |Open/Close Hand|
+|DoF|Hand movement|Leg/Foot movement
+|:--|:-------|:-------|
+|1  |Pinky - Pitch|Little Ext/Flex|
+|2  |Ring - Pitch|Ring Toe Extend/Flex|
+|3  |Long - Pitch|Middle Toe Ext/Flex|
+|4  |Index - Pitch|Index Toe Ext/Flex|
+|5  |Thumb - Pitch| Big Toe Ext/Flex|
+|6  |Thumb - Yaw|Ankle Plantarflexion/Dorsiflexion|
+|7  |Palm - Pitch|Ankle Inversion/Eversion|
+|8  |Palm - Roll|Extend/Flex Knee|
+|9  |Open/Close Hand|Tibial Rotation In/Out|
+|10 |Point|Femoral Rotation In/Out|
+|11 |Agree|Curl Toes|
