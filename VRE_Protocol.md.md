@@ -37,7 +37,7 @@ In order to edit any information you must first send c as the Operation Byte. (s
 
 
 ##movements.def##
-The movements are defined in the movements.def file. The first number in each row is byte that specify the movement labelled as the following string. The two numbers that follows are value #2 and value #3 of the VRE protocol. For more information about the movement list see [movements.def](Protocol.md#movementsdef) 
+The movements are defined in the movements.def file. The first number in each row is byte that specify the movement labelled as the following string. The two numbers that follows are value #2 and value #3 of the VRE protocol. For more information about the movement list see [movements.def](Protocol.md) 
 ```
 0,Rest,0,0,0 0
 1,Open Hand,9,1,1 1
