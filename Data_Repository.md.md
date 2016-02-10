@@ -61,7 +61,7 @@ Remember that even if you are using the same data to compare different algorithm
     * Galvanic isolation rated to 1,500 Vrms
   * Signals were digitized at 2 kHz with a 16-bits resolution.
 
-##[10mov4chUF_AFEs (Untargeted Forearm, AFEs study)](https://github.com/biopatrec/biopatrec/tree/Data_Repository/10mov4chUF_AFEs)##
+##[10mov4chUF_AFEs (Untargeted Forearm, AFEs study)](https://github.com/biopatrec/biopatrec/tree/Data_Repository/10mov4chFU_AFEs)##
  * ([published study](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=7318805))
   * 8 subjects execute 10 movements with 3 different configurations: 
     * TI ADS1299 
