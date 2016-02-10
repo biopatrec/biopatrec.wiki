@@ -6,17 +6,17 @@ To limit the amount of data being sent each transfer, each DoF is set up within 
 ## Protocol ##
 The protocol consists of four bytes being transferred each time. The different setups are shown, and explained, in the table below:
 
-|`[Byte]` - Operation|Value #1|Value #2|Value #3|
-|:-------------------|:-------|:-------|:-------|
-|`[1]` - Movement of the limb|Indicating which DoF|Indicating which direction to move|Indicating distance to move in given direction|
-|`[2]` - Movement of TAC|Indicating which DoF|Indicating which direction to move|Indicating distance to move in given direction|
-|`[c]` - Configuration|See below|for more|information.|
-|`[r]` - Reset position|If set to `[t]`, resets position of TAC. Otherwise the normal hand.|Not specified.|Not specified.|
+|`[Byte]` - Operation|Value #1|Value #2|Value #3|Value #4|
+|:-------------------|:-------|:-------|:-------|:-------|
+|`[1]` - Movement of the limb|Indicating which DoF|Indicating which direction to move|Indicating distance to move in given direction|Indicating the fraction|
+|`[2]` - Movement of TAC|Indicating which DoF|Indicating which direction to move|Indicating distance to move in given direction|Indicating the fraction|
+|`[c]` - Configuration|See below|for more|information.|Not specified.|
+|`[r]` - Reset position|If set to `[t]`, resets position of TAC. Otherwise the normal hand.|Not specified.|Not specified.|Not specified.|
 
 An example of the protocol is given:
 ```
-'1215' - The normal hands(or leg 2nd DoF is extended 5 steps.
-'2303' - The TAC hands 3rd DoF is flexed 3 steps.
+'12150' - The normal hands(or leg) 2nd DoF is extended 5 steps (fraction 0 -> 1).
+'23032' - The TAC hands(or leg) 3rd DoF is flexed 3/2 steps.
 'rt00' - The position of the TAC hand is reset.
 ```
 
@@ -26,14 +26,15 @@ If anything needs to be configured in the Virtual Reality Environment, a configu
 
 Below are all the codes with a short explanation of how to use it.
 
-In order to edit any information you must first send c as the Operation Byte. (see above) Once that is set the three possible values can be used, as shown in the table below, to edit the values of the VRE.
+In order to edit any information you must first send c as the Operation Byte. (see above) Once that is set the four possible values can be used, as shown in the table below, to edit the values of the VRE.
 
-|Value #1|Value #2|Value #3|Description|
-|:-------|:-------|:-------|:----------|
-|1       |relativeDistance|(not used)|Changing this will change the distance each movement step will move.|
-|2       |Perform TAC|1/0     |Set the value #3 to 1/0 depending on if you want to perform the TAC test.|
-|3       |Allowance|(not used)|Set the allowed distance that the user can be from the TAC test in order for it to still be classified as completed.|
-|4       |Camera  |(not used)|Set which camera to look through.|
+|Value #1|Value #2|Value #3|Value #4|Description|
+|:-------|:-------|:-------|:-------|:----------|
+|1       |value|(not used)|(not used)|Changing this will change the speed in which the environment is running. RelativeSpeedVariable = (value/100)|
+|2       |(not used)|(not used)|(not used)|Switch TAC test on/off.|
+|3       |value|(not used)|(not used)|Set the allowed distance that the user can be from the TAC test in order for it to still be classified as completed.  allowance = (value/100)|
+|4       |Camera  |(not used)|(not used)|Set which camera to look through.|
+|5       |(not used)|(not used)|(not used)|Switch between right and left limb|
 
 
 ##movements.def##
@@ -93,14 +94,14 @@ Information regarding which DoF corresponds to which movements can be found in t
 
 |DoF|Hand movement|Leg/Foot movement
 |:--|:-------|:-------|
-|1  |Pinky - Pitch|Little Ext/Flex|
-|2  |Ring - Pitch|Ring Toe Extend/Flex|
-|3  |Long - Pitch|Middle Toe Ext/Flex|
-|4  |Index - Pitch|Index Toe Ext/Flex|
+|1  |Pinky/Little - Pitch|Little Ext/Flex|
+|2  |Ring Finger - Pitch|Ring Toe Extend/Flex|
+|3  |Middle Finger- Pitch|Middle Toe Ext/Flex|
+|4  |Index Finger - Pitch|Index Toe Ext/Flex|
 |5  |Thumb - Pitch| Big Toe Ext/Flex|
 |6  |Thumb - Yaw|Ankle Plantarflexion/Dorsiflexion|
 |7  |Palm - Pitch|Ankle Inversion/Eversion|
 |8  |Palm - Roll|Extend/Flex Knee|
 |9  |Open/Close Hand|Tibial Rotation In/Out|
 |10 |Point|Femoral Rotation In/Out|
-|11 |Agree|Curl Toes|
+|11 |Agree|Toes Curl/Stretch|
