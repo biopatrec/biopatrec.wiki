@@ -63,7 +63,10 @@ Remember that even if you are using the same data to compare different algorithm
 
 ##[10mov4chUF_AFEs (Untargeted Forearm, AFEs study)](https://github.com/biopatrec/biopatrec/tree/Data_Repository/10mov4chUF_AFEs)##
  * ([published study](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=7318805))
-  * 8 subjects execute 10 movements with 3 different configurations: ADS1299, ADS1299_bias, RHA2216
+  * 8 subjects execute 10 movements with 3 different configurations: 
+    * TI ADS1299 
+    * TI ADS1299 with bias-driver enabled 
+    * Intan RHA2216
   * 10 Individual hand and wrist motions
     * Hand Open/Close
     * Wrist Flex/Extend
