@@ -60,3 +60,24 @@ Remember that even if you are using the same data to compare different algorithm
       * Notch ﬁlter at 50 Hz.
     * Galvanic isolation rated to 1,500 Vrms
   * Signals were digitized at 2 kHz with a 16-bits resolution.
+
+##[10mov4chUF_AFEs (Untargeted Forearm, AFEs study)](https://github.com/biopatrec/biopatrec/tree/Data_Repository/10mov4chUF_AFEs)##
+ * ([published study](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=7318805))
+  * 8 subjects execute 10 movements with 3 different configurations: ADS1299, ADS1299_bias, RHA2216
+  * 10 Individual hand and wrist motions
+    * Hand Open/Close
+    * Wrist Flex/Extend
+    * Pro/Supination
+    * Side Grip
+    * Fine Grip
+    * Agree
+    * Pointer
+  * 3 seconds contraction time with 3 seconds for relaxation between each repetition
+  * 3 repetitions of each motion
+  * 4 bipolar electrodes (Disposable Ag/AgCl)
+  * 1 cm electrode diameter
+  * 2 cm inter-electrode distance for the bipole
+  * Electrodes were equally spaced around the most proximal third of the forearm.
+  * The first channel was always placed along the extensor carpi ulnaris
+  * The proximal electrode of each bipole was always connected to the positive terminal of the acquisition device.
+  * For more info on amplifiers setup see the linked article.
