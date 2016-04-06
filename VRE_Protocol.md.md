@@ -30,11 +30,15 @@ In order to edit any information you must first send c as the Operation Byte. (s
 
 |Value #1|Value #2|Value #3|Value #4|Description|
 |:-------|:-------|:-------|:-------|:----------|
-|1       |value|(not used)|(not used)|Changing this will change the speed in which the environment is running. RelativeSpeedVariable = (value/100)|
+|1       |value|(not used)|(not used)|if value is 1 do upper limb, if value is 2 do lower limb |
 |2       |(not used)|(not used)|(not used)|Switch TAC test on/off.|
 |3       |value|(not used)|(not used)|Set the allowed distance that the user can be from the TAC test in order for it to still be classified as completed.  allowance = (value/100)|
 |4       |Camera  |(not used)|(not used)|Set which camera to look through.|
-|5       |(not used)|(not used)|(not used)|Switch between right and left limb|
+|5       |(not used)|(not used)|(not used)|Switch between right and left limb.|
+|6       |(not used)|(not used)|(not used)|Switch between above elbow/knee and beneath elbow/knee.|
+|7       |(not used)|(not used)|(not used)|Switch sending ACK messages on and off.|
+|8       |value     |(not used)|(not used)|Switch sTAC on (value >0) or off.|
+
 
 
 ##movements.def##
