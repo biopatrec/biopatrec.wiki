@@ -1,6 +1,6 @@
 # Introduction #
 
-Virtual Reality Environments have been developed to provide a visual output for the classification of movements. These are integrated into the BioPatRec chain and use the predicted movement output by BioPatRec to move an artificial limb. There are two main VREs: one shows a **hand or arm** on a black background and the other show a **leg**; it is possible to choose right or left limb. Both VREs share the same protocol. 
+The Virtual Reality Environment has been developed to provide a visual output for the classification of movements. This  is integrated into the BioPatRec chain and use the predicted movement output by BioPatRec to move an artificial limb. The VRE gives the option to choose between upper and lower limb. Choosing the upper limb one can visualize a **hand or arm** on a black background. Choosing the lower limb, a **leg** is shown. In either case, it is possible to choose right or left limb. Both limbs share the same protocol. 
 
 Additionally, a VRE leg developed at the University of Arkansas at Little Rock (UALR) is also available at [UALR](UALR.md) project. This was implemented in BioPatRec TVA and follows conventions below.
 
