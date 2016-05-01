@@ -24,7 +24,8 @@ It is probably not a surprise for anybody the fact that the media tend to exagge
   * Although the previous points are rather pessimistic, there are a lot of intelligent and dedicated people trying to improve robotic prostheses, so we'll get there!
 
 ## Media on artificial limbs ##
-**Control**
+**Control and Sensory Feedback**
+  * [Creating a Prosthetic Hand That Can Feel](http://spectrum.ieee.org/biomedical/bionics/creating-a-prosthetic-hand-that-can-feel) by IEEE Spectrum, Apr 2016.
   * [Behind the secret life of materials - Bionic Bodies](https://youtu.be/6v6S5wZAAig?list=PLmQdDYjAqXUnAELE2EPNcDtuUA1lK-QVI) by Materials Future, Sep 2015.
   * [Bionic Limbs](https://youtu.be/JvzF-2QyuDY) by Materials Future, Jul 2015.
   * [An artificial leg which can feel and reduce pain](http://www.euronews.com/2015/06/11/an-artificial-leg-which-can-feel-and-reduce-pain/) by Euronews, Jun 2015.
