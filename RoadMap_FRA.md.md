@@ -92,9 +92,8 @@ This is a quick and general overview of the most relevant functions used in BioP
       * ComputeSigSep (creates unmixing matrix sigSeparation.W)
       * GetData (returns sets of raw signal trData, vData and tData)
         * Time window cutting (Non-overlapped, Overlapped cons, etc..)
-      * ApplyFiltersEpochs (applies filtering on each window)
+      * ApplyFiltersEpochs (applies frequential and spatial filtering on each window)
         * ApplyFilters
-        * [Filters](Filters.md)
       * MotionFilt (applies wavelet based artifact reduction)
       * ApplySignalDenoising (wavelet de-noising)
         * WaveletSignalDenoising
