@@ -25,7 +25,7 @@ The **signal treatment** routines operate on the data structure recSession allow
       * Single differential (SDF)
       * Double differential (DDF)
       * Absolute double differential (DDF Abs)
-     * Artifact Reduction
+     * [Artifact Reduction](/biopatrec/blob/wiki/Artifact_Reduction_Algorithm.pdf)
       * SWT based algorithm (SWT)
       * SWT based algorithm (SWT) + Signal Separation
 
