@@ -7,4 +7,24 @@ This algorithm handles the problem of signal recovery from noisy data using wave
 * Signal reconstruction (msWaveletRec.m)
 
 ## Parameter Selection GUI
+All necessary parameters can be selected easily via the "GUI_Denoising":
+
 ![Wavelet_GUI](wavelet_GUI)
+
+**Wavelet transform:**
+* Type of wavelet transform (stationary/discrete)
+* Wavelet basis function (db, sym, coif...)
+  (Filter coefficients are calculated by MATLAB Wavelet Toolbox function _wfilters_)
+* Level decompostion depth
+* Window extension (can be used to reduce border distortion effects)
+* Circle spinning (circular shifting of the signal and subsequent averaging)
+ 
+**Thresholding**
+* Shrinking types:
+![Shrinking Type](Shrinking)
+* Thresholding selection rule
+* Rescaling methods
+* Set Factor to manually correct threshold values by multiplication
+* keep Approximation (if unselected, approximation coefficients are also shrinked by threshholding)
+* Wiener Correction (performs simplified wavelet wiener filtering)
+![wwf](wwf)
