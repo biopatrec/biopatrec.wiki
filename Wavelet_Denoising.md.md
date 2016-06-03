@@ -10,7 +10,7 @@ This algorithm handles the problem of signal recovery from noisy data using wave
 * Signal reconstruction (msWaveletRec.m)
 
 ## Parameter Selection GUI
-All necessary parameters can be selected easily via the "GUI_Denoising":
+All necessary parameters can be selected easily via the "GUI_Denoising", which can be accessed via the GUI_Recordings and GUI_SignalTreatment.
 
 ![](/biopatrec/biopatrec/blob/wiki/img/GUI_Denoising.PNG)
 
