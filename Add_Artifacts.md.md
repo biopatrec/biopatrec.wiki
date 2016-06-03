@@ -1,6 +1,8 @@
 # Adding Artifacts
 
-With this option, artifacts can be inserted into the trimmed EMG data in the pre-processing step. If the "Add Artifact" is selected, the following input dialog will be displayed:
+With this option, artifacts can be inserted into the trimmed EMG data in the pre-processing step. This option can be found in both the _GUI_SigTreatment_ for offline usage and in the _GUI_TestPatRec_Mov2Mov_ ("_insert artifacts?_")for real-time applications during a motion test.
+
+If the "Add Artifact" is selected, the following input dialog will be displayed:
 
 ![](/biopatrec/biopatrec/blob/wiki/img/AddArtifact.PNG)
 
