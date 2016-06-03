@@ -42,6 +42,6 @@ New features from release FRA:
   * Wavelet de-noising (open GUI to select parameters)
   * Motion filter
 * New Menu category: "Tools"
-  * Select Artifact for DB
+  * [Select Artifact for DB](/biopatrec/biopatrec/wiki/Add_Artifacts.md#artifact-database)
   * Add Noise (uses MATLAB function _awgn_ to add noise to the displayed signal)
   * Plot extern (shows current single channel data in extern plot)
