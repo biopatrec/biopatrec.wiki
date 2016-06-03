@@ -39,9 +39,9 @@ Regardless to the type of recording you are doing, single or complete session, y
 New features from release FRA:
 * Implementation of different signal separation techniques such as PCA, ICA, NNMF, CCA
 * New Menu category: "Advanced Processing"
-  * Wavelet de-noising (open GUI to select parameters)
+  * [Wavelet de-noising](Wavelet Denoising.md) (opens GUI to select parameters)
   * Motion filter
 * New Menu category: "Tools"
-  * [Select Artifact for DB](/biopatrec/biopatrec/wiki/Add_Artifacts.md#artifact-database)
+  * [Select Artifact for DB](Add_Artifacts.md#artifact-database)
   * Add Noise (uses MATLAB function _awgn_ to add noise to the displayed signal)
   * Plot extern (shows current single channel data in extern plot)
