@@ -1,0 +1,1 @@
+Wavelet based Artifact Reduction Algorithm
