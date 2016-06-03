@@ -43,13 +43,12 @@
   * vData (Validation data (samples x Ch x Mov x time window number)
   * tData (Test data (samples x Ch x Mov x time window number)
 
-New fields available from release "FRA":
-  * [sigDenoising](Wavelet_Denoising.md) (contains all wavelet de-noising parameters)
-  * mFilter (Artifact reduction algorithm parameters)
-
-
 This structure is comming from [recSession](recSession.md), which has tData instead of trData. tData is the raw recorded data whereas trData is the treated data. This structure is created initially in RemoveTrasient\_cTp which adds cTp and the corresponding data from tData to trData (see [BioPatRec\_Roadmap](BioPatRec_Roadmap.md))
 
 Once the time window segmentation method is defined, trData (samples x channels x movements) is substituted by trData (samples x channels x movements x windows), and the equivalent of validation and test are created (vData and tData)
 
 This structure is send to the GetAllSigFeatures in order to obtaine the signal features which are store in the structure [sigFeatures](sigFeatures.md).
+
+New fields available from release "FRA":
+  * [sigDenoising](Wavelet_Denoising.md) (contains all wavelet de-noising parameters)
+  * mFilter (Artifact reduction algorithm parameters)
