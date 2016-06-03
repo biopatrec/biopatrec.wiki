@@ -1,4 +1,4 @@
-# Function Roadmap BioPatRec TRE #
+# Function Roadmap BioPatRec FRA #
 
 This is a quick and general overview of the most relevant functions used in BioPatRec. These are functions or GUIs names.
 
@@ -79,10 +79,20 @@ This is a quick and general overview of the most relevant functions used in BioP
 
   * pb\_treat (in GUI\_SigTreatment, and uses [sigTreated](sigTreated.md))
     * TreatData
-      * ApplyFilters
-        * [Filters](Filters.md)
+      * ComputeSigSep (creates unmixing matrix sigSeparation.W)
       * GetData (returns sets of raw signal trData, vData and tData)
         * Time window cutting (Non-overlapped, Overlapped cons, etc..)
+      * ApplyFiltersEpochs (applies filtering on each window)
+        * ApplyFilters
+        * [Filters](Filters.md)
+      * MotionFilt (applies wavelet based artifact reduction)
+      * ApplySignalDenoising (wavelet de-noising)
+        * WaveletSignalDenoising
+          * msWaveletDec
+          * msWaveletThr
+          * msWaveletShrink
+          * msWaveletRec
+      * ICAPreprocess (projecting ICA unmixing matrix W to training,testing and validation data)
 
   * Signal features extraction proceeds (see below)
 
@@ -120,6 +130,12 @@ This is a quick and general overview of the most relevant functions used in BioP
     * InitSBI\_NI
     * [SignalProcessing\_RealtimePatRec](SignalProcessing_RealtimePatRec.md)
       * ApplyFilters
+      * MotionFilt
+      * WaveletSignalDenoising
+          * msWaveletDec
+          * msWaveletThr
+          * msWaveletShrink
+          * msWaveletRec
       * GetSigFeatures
       * NormalizeSet
     * OneShotPatRecClassifier
