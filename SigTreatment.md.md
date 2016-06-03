@@ -39,7 +39,7 @@ The **signal treatment** routines operate on the data structure recSession allow
              * Infomax
          * Non-negative Matrix Factorization (NNMF)
          * Canonical Correlation Analysis (CCA)
-       * Wavelet De-noising
+       * [Wavelet de-noising](Wavelet de-noising.md)
 
 ![https://github.com/biopatrec/biopatrec/blob/wiki/img/Biopatrec_paper/Biopatrec_siganlprocessing_timewindow.png](https://github.com/biopatrec/biopatrec/blob/wiki/img/Biopatrec_paper/Biopatrec_siganlprocessing_timewindow.png)
 > _[Fig. 3 from BioPatRec paper](http://www.scfbm.org/content/8/1/11)_
