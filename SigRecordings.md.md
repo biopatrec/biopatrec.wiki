@@ -35,3 +35,13 @@ The result after a dynamic recording session should be, more or less, like the i
 Regardless to the type of recording you are doing, single or complete session, you will see your acquired signals in the same GUI. The GUI\_Recording has been optimized and included into BioPatRec TRE release. It allows the user to see more then 4 input channels in the same time. The new GUI has been done with special regard to the efficiency, trying to reduce the plotting latency, and so, the Matlab interference with the acquisition process. The signals plot is divided into two windows, one dedicated to the time and one dedicated to the frequency. The different channels are shifted along the vertical axe and indicated by the channel index on the left side of the windows. When the recording is complete you can see the previous acquisition set displayed in the two figures. Only at this point the GUI let the user access the process tools available on the right side of the plots. Using the channel plot tool the user can select only one channel and see it with more detail, or he can choose to come back to the previous "all togheter plot" by pressing on "Plot All". It is possible to apply filters or features extraction using the respective tools, and it is always possible to restore the signals by pressing "Plot All" button. With the button "Load" the user can check a previous recording or a recording session, in the second case the "Show Recording Session" GUI will help the user to select which movement to plot, giving also all the details about the selected recording session. All these tools are briefly summarized in the following figure.
 
 ![https://github.com/biopatrec/biopatrec/blob/wiki/img/BioPatRec_TRE/BioPatRec_TRE_RecordingGUI.png](https://github.com/biopatrec/biopatrec/blob/wiki/img/BioPatRec_TRE/BioPatRec_TRE_RecordingGUI.png)
+
+New features from release FRA:
+* Implementation of different signal separation techniques such as PCA, ICA, NNMF, CCA
+* New Menu category: "Advanced Processing"
+  * Wavelet de-noising (open GUI to select parameters)
+  * Motion filter
+* New Menu category: "Tools"
+  * Select Artifact for DB
+  * Add Noise (uses MATLAB function _awgn_ to add noise to the displayed signal)
+  * Plot extern (shows current single channel data in extern plot)
