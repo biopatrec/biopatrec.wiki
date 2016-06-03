@@ -44,8 +44,8 @@
   * tData (Test data (samples x Ch x Mov x time window number)
 
 New fields available from release "FRA":
-  * sigDenoising (contains all wavelet de-noising parameters)
-  * mFilter (Artifact reduction algorithm parameters)
+  * [sigDenoising](wavlet_denoising.md) (contains all wavelet de-noising parameters)
+  * [mFilter](artifact_reduction.md) (Artifact reduction algorithm parameters)
 
 
 This structure is comming from [recSession](recSession.md), which has tData instead of trData. tData is the raw recorded data whereas trData is the treated data. This structure is created initially in RemoveTrasient\_cTp which adds cTp and the corresponding data from tData to trData (see [BioPatRec\_Roadmap](BioPatRec_Roadmap.md))
