@@ -1,4 +1,4 @@
-Wavelet De-noising
+# Wavelet De-noising
 
 This algorithm handles the problem of signal recovery from noisy data using wavelet analysis. The general concept of wavelet de-noising involves the four main steps:
 * Wavelet decompostion (msWaveletDec.m)
