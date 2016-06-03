@@ -13,9 +13,6 @@ This is a quick and general overview of the most relevant functions used in BioP
   * [pb\_ApplyButter](pb_ApplyButter.md) (Apply Butter)
     * ApplyButterFilter
 
-  * pb\_cropSig 
-    * crops signal permantly to selected time intervall
-
   * pb\_ApplySepAlg (Performs Signal Separation)
     * ComputeSigSep
 
