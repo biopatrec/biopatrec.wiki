@@ -30,15 +30,15 @@ The **signal treatment** routines operate on the data structure recSession allow
       * SWT based algorithm (SWT) + Signal Separation
 
    * Advanced Processing
-       * Signal separation
+       * Signal separation (sources are linked)
          * Principle Component Analysis (PCA)
          * Indipendent Component Analysis (ICA)
-             * FastICA
-             * TDSEP
-             * JADE
-             * Infomax
-         * Non-negative Matrix Factorization (NNMF)
-         * Canonical Correlation Analysis (CCA)
+             * [FastICA](http://research.ics.aalto.fi/ica/fastica/)
+             * [TDSEP](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.33.3067)
+             * [JADE](http://perso.telecom-paristech.fr/~cardoso/guidesepsou.html)
+             * [Infomax](http://cogsys.imm.dtu.dk/toolbox/ica/)
+         * Non-negative Matrix Factorization [(NNMF)](https://github.com/andrewssobral/lrslibrary/tree/master/algorithms/nmf/NMF-DTU-Toolbox)
+         * Canonical Correlation Analysis [(CCA)](http://www.mathworks.com/matlabcentral/fileexchange/47496-l1mccaforssvep-demo-zip/content/L1MCCAforSSVEP_Demo/cca.m)
        * [Wavelet de-noising](Wavelet de-noising.md)
 
 ![https://github.com/biopatrec/biopatrec/blob/wiki/img/Biopatrec_paper/Biopatrec_siganlprocessing_timewindow.png](https://github.com/biopatrec/biopatrec/blob/wiki/img/Biopatrec_paper/Biopatrec_siganlprocessing_timewindow.png)
