@@ -5,4 +5,6 @@ This algorithm handles the problem of signal recovery from noisy data using wave
 * Thresholding selection (msWaveletThr.m)
 * Coeeficient shrinking (msWaveletShrink.m)
 * Signal reconstruction (msWaveletRec.m)
+
+## Parameter Selection GUI
 ![Wavelet_GUI](wavelet_GUI)
