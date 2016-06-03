@@ -7,7 +7,7 @@ If the "Add Artifact" is selected, the following input dialog will be displayed:
 ![](/biopatrec/biopatrec/blob/wiki/img/AddArtifact.PNG)
 
 **Mean time gap [s]:** 
-If only 1 number is set, the artifacts are randomly inserted throughout all thress data sets (training, validation and testing). Input of the time intervalls in the following form: "t_tr, t_v, t_z" yields insertation of the artifacts with time gaps in the trData, vData and tData sets accordingly to three different time intervalls. If a time intervall is set to 0 no artifacts are included in the accoring Data sets.
+If only 1 number is set, the artifacts are randomly inserted throughout all data sets (training, validation and testing). Input of the time intervalls in the following form: "t_tr, t_v, t_z" yields insertation of the artifacts with average time gaps within the trData, vData and tData sets accordingly to the three different time intervalls. If a time intervall is set to 0 no artifacts are included in the according data set.
 
 **Number of Channels:**
 The artifacts are inserted in 1 up to the defined number of channels at the randomly specified time instances. 
