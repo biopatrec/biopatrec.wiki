@@ -21,6 +21,11 @@
     * minData (data of the Minimum Voluntary Contraction session, Samples x Channels)
     * maxData (data of the Maximum Voluntary Contraction session, Samples x Channels x Movements)
 
+New fields available from release "FRA":
+  * sigDenoising (contains all wavelet de-noising parameters)
+  * mFilter (Artifact reduction algorithm)
+  * sigSeparation (selected signal separation technique)
+
 Previously due to the heritage of the [EMG\_AQ](EMG_AQ.md) the following fields were included
 
   * cTp (contraction time percentage)
