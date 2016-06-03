@@ -25,6 +25,21 @@ The **signal treatment** routines operate on the data structure recSession allow
       * Single differential (SDF)
       * Double differential (DDF)
       * Absolute double differential (DDF Abs)
+     * Artifact Reduction
+      * SWT based algorithm (SWT)
+      * SWT based algorithm (SWT) + Signal Separation
+
+   * Advanced Processing
+       * Signal separation
+         * Principle Component Analysis (PCA)
+         * Indipendent Component Analysis (ICA)
+             * FastICA
+             * TDSEP
+             * JADE
+             * Infomax
+         * Non-negative Matrix Factorization (NNMF)
+         * Canonical Correlation Analysis (CCA)
+       * Wavelet De-noising
 
 ![https://github.com/biopatrec/biopatrec/blob/wiki/img/Biopatrec_paper/Biopatrec_siganlprocessing_timewindow.png](https://github.com/biopatrec/biopatrec/blob/wiki/img/Biopatrec_paper/Biopatrec_siganlprocessing_timewindow.png)
 > _[Fig. 3 from BioPatRec paper](http://www.scfbm.org/content/8/1/11)_
@@ -35,8 +50,6 @@ The **signal treatment** routines operate on the data structure recSession allow
       * Time window length
       * Overlap (if required)
       * Number of time windows per set (training, validation and testing)
-
-   * Apply Independent Component Analysis (ICA) for signal separation
 
 Eventually the structure sigFeatures is returned and this can be used by _offlinePatRec_. 
 Please note that it is possible to treat all the files contained in a folder by choosing the 'Treat Folder' option: it necessary to select first the folder containing the recording recessions to be treated and successively the folder where the treated data will be saved. In order for this to work correctly the recSession files must named with consecutive numbers starting from 1 (1.mat, 2.mat, etc). The treated data will be saved under the names 1t.mat, 2t.mat and so on.
