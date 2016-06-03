@@ -13,6 +13,12 @@ This is a quick and general overview of the most relevant functions used in BioP
   * [pb\_ApplyButter](pb_ApplyButter.md) (Apply Butter)
     * ApplyButterFilter
 
+  * pb\_cropSig 
+    * crops signal permantly to selected time intervall
+
+  * pb\_ApplySepAlg (Performs Signal Separation)
+    * ComputeSigSep
+
   * [pb\_Extract](pb_Extract.md) (Extract Signal Features)
     * ExtractSigFeature
       * GetSigFeatures
@@ -34,6 +40,13 @@ This is a quick and general overview of the most relevant functions used in BioP
         * SDF
         * DDF
         * DDF Abs
+    * Advanced Processing
+      * Wavelet de-noise
+      * Motion filter
+    * Tools
+      * Select artifact for DB
+      * Add Noise
+      * Plot figure
 
 ## GUI\_Recording Session ##
 
