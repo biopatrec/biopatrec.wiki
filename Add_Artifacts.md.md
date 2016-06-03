@@ -13,4 +13,5 @@ The artifacts are inserted in 1 up to the defined number of channels at the rand
 **Maximum Amplitude:**
 The artifacts maximum amplitude is defined relative to the absolute mean value of the current time windows.
 
+### Artifact Database
 After the parameters have been set, the user is asked to choose an MATLAB struct (artifact database). If no file is selected, a default DB is used (\SigTreatment\Motion Filters\databases\default_artDB.mat). Creating an artifact database, can be done in the "GUI_Recordings" via _Select artifact to DB_ (Tools Menu). The selected artifacts are normalized (-1 to 1). They can be grouped into different categories: Rapid movement, cable movement and contact artifact and are finally saved in a MATLAB struct (xxx_artDB.mat) in current folder.
