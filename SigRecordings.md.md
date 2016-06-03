@@ -39,8 +39,8 @@ Regardless to the type of recording you are doing, single or complete session, y
 New features from release FRA:
 * Implementation of different signal separation techniques such as PCA, ICA, NNMF, CCA
 * New Menu category: "Advanced Processing"
-  * [Wavelet de-noising](Wavelet Denoising.md) (opens GUI to select parameters)
-  * Motion filter
+  * [Wavelet de-noising](Wavelet_Denoising.md) (opens GUI to select parameters)
+  * [Motion filter](Artifact_Reduction.md)
 * New Menu category: "Tools"
   * [Select Artifact for DB](Add_Artifacts.md#artifact-database)
   * Add Noise (uses MATLAB function _awgn_ to add noise to the displayed signal)
