@@ -5,9 +5,9 @@ BioPatRec offers currently a standard configuration (movements/motors/sensors de
  * movements.def and motors.def: [BioPatRec and Movements](Movements_Protocol.md) page
  * sensors.def: [BioPatRec and Sensors](sensors protocol.md) page
 
-and put all files in the same folder (referred here as "MyDevice") somewhere in your PC.
+and put all files in the same folder (referred here as "MyDevice") somewhere in your PC. Please note that you have to use exactly the suggested names for the definition files. Including (or not including) the new definition files in your Matlab working path has no influence. On the contrary, the "VRE" folder (located into "Control" folder) must always be included in the path because motors_VRE and movements_VRE represent the default definition files.
 
-You are now ready to control your device through the GUI_TestPatRec_Mov2Mov GUI. In this GUI, the "Prosthetic device" area contains the controls needed to communicate with your device. The first step is to select the right folder (we called it MyDevice) where your .def files are stored by pressing the "Select Folder" button. The folder can be anywhere in your PC as BioPatRec will include it (temporarily, i.e. for the current session only) in the Matlab path. Then you can connect BioPatRec with your device. Serial and Wi-Fi connections are currently supported in BioPatRec. The Test button (calling the TestConnection routine) can be used to test if the bidirectional communication actually works. You also want to set the motors coupling flag to actually activate the movements.
+You are now ready to control your device through the GUI_TestPatRec_Mov2Mov GUI. In this GUI, the "Prosthetic device" area contains the controls needed to communicate with your device. The first step is to select the right folder (we called it MyDevice) where your .def files are stored by pressing the "Select Folder" button. Then you can connect BioPatRec with your device. Serial and Wi-Fi connections are currently supported in BioPatRec. The Test button (calling the TestConnection routine) can be used to test if the bidirectional communication actually works. You also want to set the motors coupling flag to actually activate the movements.
 
 
 ## Additional steps for commercially available devices ##
