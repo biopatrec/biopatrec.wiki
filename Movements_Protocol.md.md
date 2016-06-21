@@ -76,29 +76,28 @@ A long list of movements is defined in the following movements.def file. As an e
 
 depending on the environment from which the command is issued.
 
-    0,       Rest, 0, 0, 0 0
-    1,  Open Hand, 9, 1, 1 1 2 1 3 1 4 1 5 1
+    0, Rest, 0, 0, 0 0
+    1, Open Hand, 9, 1, 1 1 2 1 3 1 4 1 5 1
     2, Close Hand, 9, 0, 1 0 2 0 3 0 4 0 5 0
-    3,  Flex Hand, 7, 0, 7 0
-    4,   Ext Hand, 7, 1, 7 1
-    5,  Pronation, 8, 0, 6 0
+    3, Flex Hand, 7, 0, 7 0
+    4, Extend Hand, 7, 1, 7 1
+    5, Pronation, 8, 0, 6 0
     6, Supination, 8, 1, 6 1
-    9,  Index Ext, 4, 1, 2 1
-    10,Index Flex, 4, 0, 2 0
-    22,     Agree, 0, 0, 1 1 2 0 3 0 4 0 5 0
-    17,     Point,10, 0, 1 0 2 1 3 0 4 0 5 0
-    18, Thumb Yaw Flex, 6, 0, 0 0
-    19,  Thumb Yaw Ext, 6, 1, 0 0
-    7,  Thumb Ext, 5, 1, 1 1 
+    7, Thumb Extend, 5, 1, 1 1 
     8, Thumb Flex, 5, 0, 1 0
-    20,Flex Elbow,15, 1, 0 0
-    21, Ext Elbow,15, 0, 0 0
-    11,Middle Ext, 3, 1, 3 1
-    12,Middle Flex,3, 0, 3 0
-    13,  Ring Ext, 2, 1, 4 1
+    9, Index Extend, 4, 1, 2 1
+    10, Index Flex, 4, 0, 2 0
+    11, Middle Extend, 3, 1, 3 1
+    12, Middle Flex, 3, 0, 3 0
+    13, Ring Extend, 2, 1, 4 1
     14, Ring Flex, 2, 0, 4 0
-    15,Little Ext, 1, 1, 5 1
-    16,Little Flex,1, 0, 5 0
+    15, Little Extend, 1, 1, 5 1
+    16, Little Flex, 1, 0, 5 0
+    17, Point,10, 0, 1 0 2 1 3 0 4 0 5 0
+    18, Thumb Yaw Flex, 6, 0, 0 0
+    19, Thumb Yaw Extend, 6, 1, 0 0
+    20, Agree, 0, 0, 1 1 2 0 3 0 4 0 5 0
+    
 
 # Functions roadmap #
 **GUI_TestPatRec_Mov2Mov**
