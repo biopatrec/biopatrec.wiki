@@ -6,7 +6,7 @@ This is a quick and general overview of the most relevant functions used in BioP
 
 ## GUI\_Recordings ##
 
-  * [pb\_StartRecording](pb_StartRecording.md) (Start Recording)
+  * [pb\_Start_Callback](pb_Start_Callback.md) (Start Recording)
     * [DAQShow\_SBI](DAQShow_SBI.md)
       * [InitSBI\_NI](InitSBI_NI.md)
 
