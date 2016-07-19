@@ -8,7 +8,6 @@ This is a quick and general overview of the most relevant functions used in BioP
 
   * [pb\_Start_Callback](pb_Start_Callback.md) (Start Recording)
     * [GUI_AFEselection](GUI_AFEselection.md)
-      * [InitSBI\_NI](InitSBI_NI.md)
 
   * [pb\_ApplyButter](pb_ApplyButter.md) (Apply Butter)
     * [ApplyButterFilter](ApplyButterFilter.md)
