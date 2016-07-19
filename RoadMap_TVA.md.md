@@ -32,7 +32,7 @@ This is a quick and general overview of the most relevant functions used in BioP
   * pb\_Record_Callback
     * calls GUI\_Recordings
     * calls GUI\_AFEselection
-      * pb\_record (GUI\_AFEselection)
+      * pb\_Record_Callback (GUI\_AFEselection)
         * RecordingSession
           * for SBI - NI
             * InitSBI\_NI
