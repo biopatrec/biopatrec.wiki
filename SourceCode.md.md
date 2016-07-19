@@ -8,6 +8,9 @@ Please be aware that we do not use GitHub in the conventional way (tracking chan
 
 The description of each release is available in [BioPatRec Highlights](BioPatRec_Highlights.md)
 
+ * [BioPatRec FRA](https://github.com/biopatrec/biopatrec/tree/v4.0) (v4.0), [ZIP/TAR](https://github.com/biopatrec/biopatrec/releases/tag/v4.0).
+  * SVN checkout address: https://github.com/biopatrec/biopatrec/tags/v4.0
+
  * [BioPatRec TRE](https://github.com/biopatrec/biopatrec/tree/v3.0) (v3.0), [ZIP/TAR](https://github.com/biopatrec/biopatrec/releases/tag/v3.0).
   * SVN checkout address: https://github.com/biopatrec/biopatrec/tags/v3.0
 
