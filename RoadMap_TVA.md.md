@@ -20,7 +20,7 @@ This is a quick and general overview of the most relevant functions used in BioP
         * Compatibility\_recSession (if necessary)
     * Recordings
       * One-shot
-        * pb\_StartRecording
+        * pb\_Start_Callback
       * Recording Session
         * GUI\_RecordingSession
     * Filters
@@ -29,7 +29,7 @@ This is a quick and general overview of the most relevant functions used in BioP
 
 ## GUI\_Recording Session ##
 
-  * pb\_Record
+  * pb\_Record_Callback
     * calls GUI\_Recordings
     * calls GUI\_AFEselection
       * pb\_record (GUI\_AFEselection)
