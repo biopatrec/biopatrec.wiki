@@ -11,6 +11,7 @@ This is a quick and general overview of the most relevant functions used in BioP
 
   * [pb\_ApplyButter_Callback](pb_ApplyButter_Callback.md) (Apply Butter)
     * [ApplyButterFilter](ApplyButterFilter.md)
+        * DataShow
 
   * Menus
     * File
@@ -40,7 +41,7 @@ This is a quick and general overview of the most relevant functions used in BioP
 
 ## GUI\_RecordingSessionShow ##
 
-  * pb\_Load
+  * pb\_Load_Callback
     * DataShow
 
 # Signal Treatment (SigTreatment) #
