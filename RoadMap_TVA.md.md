@@ -45,15 +45,16 @@ This is a quick and general overview of the most relevant functions used in BioP
     * DataShow
 
 # Signal Treatment (SigTreatment) #
+## GUI\_Signal Treatment ##
 
-  * pb\_preProcessing (in GUI\_SigTreatment, and uses [recSession](recSession.md))
+  * pb\_preProcessing_Callback (in GUI\_SigTreatment, and uses [recSession](recSession.md))
     * PreProcessing
       * Split\_recSession\_Mov
       * Split\_recSession\_Ch
       * RemoveTransient\_cTp (returns [sigTreated](sigTreated.md))
       * AddRestAsMovement (uses [recSession](recSession.md) and complements [sigTreated](sigTreated.md))
 
-  * pb\_treat (in GUI\_SigTreatment, and uses [sigTreated](sigTreated.md))
+  * pb\_treat_Callback (in GUI\_SigTreatment, and uses [sigTreated](sigTreated.md))
     * TreatData
       * ApplyFilters
         * [Filters](Filters.md)
@@ -66,7 +67,7 @@ This is a quick and general overview of the most relevant functions used in BioP
 
   * Signal features extraction proceeds (see below)
 
-  * pb\_treatFolder
+  * pb\_treatFolder_Callback
     * Same than pb\_treat but for a set of files located in a specific folder. The files must be named: 1, 2, 3,...
 
 # Signal Features (SigFeatures) #
