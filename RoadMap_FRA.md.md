@@ -6,17 +6,17 @@ This is a quick and general overview of the most relevant functions used in BioP
 
 ## GUI\_Recordings ##
 
-  * [pb\_StartRecording](pb_StartRecording.md) (Start Recording)
+  * [pb\_Start_Callback](pb_Start_Callback.md) (Start Recording)
     * [DAQShow\_SBI](DAQShow_SBI.md)
       * [InitSBI\_NI](InitSBI_NI.md)
 
-  * [pb\_ApplyButter](pb_ApplyButter.md) (Apply Butter)
+  * [pb\_ApplyButter_Callback](pb_ApplyButter_Callback.md) (Apply Butter)
     * ApplyButterFilter
-
-  * pb\_ApplySepAlg (Performs Signal Separation)
+      * Data Show
+  * pb\_ApplySepAlg_Callback (Performs Signal Separation)
     * ComputeSigSep
 
-  * [pb\_Extract](pb_Extract.md) (Extract Signal Features)
+  * [pb\_Extract_Callback](pb_Extract_Callback.md) (Extract Signal Features)
     * ExtractSigFeature
       * GetSigFeatures
 
