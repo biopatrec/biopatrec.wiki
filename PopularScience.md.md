@@ -111,6 +111,9 @@ Keep in mind that presenters would mostly focused on their group's work, and of 
   * [Prosthetic limbs as surrealist art](https://youtu.be/RLwCrMKfouo) by Sophie de Oliveira Barata at TEDx Brixton, Oct 2013. 
   * [Beautiful artificial limbs](https://youtu.be/fir5HI0Gwrc) by Scott Summit at TED, 2011.
 
+#### Neural Engineering ####
+  * [Neural Interfaces and Neural Dust](https://youtu.be/SNuNz451NSM) by Michel Maharbiz at U California, Aug 2016. 
+
 #### Inspirational ####
   * [Baby charlotte Grows](http://attitudelive.com/documentary/baby-charlotte-grows) by AttitudeLive, 2015.
   * [The aesthetics of prosthetics](https://youtu.be/uCZAmTAveII) by Kevin Connolly at TEDxBozeman, Apr 2012.
