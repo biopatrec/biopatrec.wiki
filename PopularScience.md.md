@@ -113,6 +113,9 @@ Keep in mind that presenters would mostly focused on their group's work, and of 
 
 #### Neural Engineering ####
   * [Neural Interfaces and Neural Dust](https://youtu.be/SNuNz451NSM) by Michel Maharbiz at U California, Aug 2016. 
+  * [Brain Control of Prosthetic Devices](https://youtu.be/NSU_MTA62Bc) by J. Carmena and M. Maharbiz at The Road AHead, Jan 2015.
+  * [Neural prosthetics](https://youtu.be/ZuATvhlcUU4) by Krishna Shenoy at TEDxStanford, Jun 2013.
+
 
 #### Inspirational ####
   * [Baby charlotte Grows](http://attitudelive.com/documentary/baby-charlotte-grows) by AttitudeLive, 2015.
