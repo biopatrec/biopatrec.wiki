@@ -16,10 +16,10 @@ If you are interested on developing further using this platform, or simple under
 BioPatRec is structured in different modules, and their related routines can be found inside the folders named after each module.
 
   * [Comm](Comm.md)
-  * SigRecordings
-  * SigTreatment
-  * SigFeatures
-  * PatRec
+  * [SigRecordings](SigRecordings.md)
+  * [SigTreatment](SigTreatment.md)
+  * [SigFeatures](SigFeatures.md)
+  * [PatRec](PatRec.md)
   * [Control](Control.md)
 
 See [BioPatRec\_Roadmap](BioPatRec_Roadmap.md) for quick overview of the relevant functions in each module.
