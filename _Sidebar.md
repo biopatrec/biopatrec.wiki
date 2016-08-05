@@ -10,7 +10,6 @@
     * [RoadMap\_TRE](RoadMap_TRE.md)
     * [RoadMap\_FRA](RoadMap_FRA.md)
   * [BioPatRec](BioPatRec.md)
-  * Modules:
     * [Comm](Comm.md)
     * [SigRecordings](SigRecordings.md)
     * [SigTreatment](SigTreatment.md)
