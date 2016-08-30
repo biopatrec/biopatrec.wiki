@@ -188,7 +188,7 @@ Note: If the following videos are not displayed, be sure that you are allowing y
 
 <a href='http://www.youtube.com/watch?feature=player_embedded&v=nxPToKzuXF4' target='_blank'><img src='http://img.youtube.com/vi/nxPToKzuXF4/0.jpg' width='425' height=344 /></a>
 
-## Initial testing of the Virtual Reality Enviroment ##
+## Initial testing of the Virtual Reality Environment ##
 
 <a href='http://www.youtube.com/watch?feature=player_embedded&v=nBixj_vEOQo' target='_blank'><img src='http://img.youtube.com/vi/nBixj_vEOQo/0.jpg' width='425' height=344 /></a>
 
