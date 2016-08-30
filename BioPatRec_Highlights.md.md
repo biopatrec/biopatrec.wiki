@@ -14,9 +14,9 @@ BioPatRec itself includes all the necessary routines for prosthetic control base
 We demonstrate BioPatRec with the real-time control of a virtual hand and multifunctional prosthetic devices (see the videos below).
 
 ## General features ##
-  * **Modular.** As long as the data structures for information transfer are respected, any module could be substituted.
+  * **Modular.** As long as the data structures for information transfer are respected, any module can be substituted.
   * **Customizable.** As a result of the modular design, BioPatRec can be adapted to different experimental settings.
-  * **User friendly.** The use of graphical user interfaces (GUIs) facilitates BioPatRec utilization. Moreover, a considerable amount of documentation is available in this wiki for its operation.
+  * **User friendly.** Intuitive graphical user interfaces (GUIs) make BioPatRec easy to use. Moreover, a considerable amount of documentation is available in this wiki for its operation.
 
 ## Features per release and module ##
 
@@ -28,7 +28,7 @@ We demonstrate BioPatRec with the real-time control of a virtual hand and multif
       * Contraction time (cT) and resting time (rT)
     * Recording sessions with visual cues (images and progress bars)
     * Dedicated GUI to load and display recording sessions
-    * Signals displayed in time and frequency domains.
+    * Signals displayed in time and frequency domains
     * Graphical navigation tools available (time and frequency range selection, zoom, pan, etc..)
     * Frequency and spatial filters available
 
@@ -42,7 +42,7 @@ We demonstrate BioPatRec with the real-time control of a virtual hand and multif
       * Constant overlap with selectable _Time Window_ and _overlap_
     * Customizable construction of the training, validation and testing sets
     * Over 21 time and frequency signal features available
-    * Signal treatment and features extraction per single recording sessions, or a group.
+    * Signal treatment and feature extraction per single recording sessions, or a group.
 
   * **Pattern Recognition**
     * Easy selection of signal features
@@ -134,7 +134,7 @@ The TRE version contains all features of BioPatRec TVÅ, plus:
 
 See the [Important\_coding\_changes](Important_coding_changes.md)
 
-### BioPatRec FRA (coming later) ###
+### BioPatRec FRA ###
 The FRA version contains all features of BioPatRec TRE, plus:
 
   * **Recordings**
