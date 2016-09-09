@@ -1,4 +1,4 @@
-The recording session described below can be download from the [data repository](https://github.com/biopatrec/biopatrec/tree/Data_Repository) branch. We recommend to place the folders containing these files into a folder called "Data repository" within the BioPatRec root folder.
+The recording session described below can be downloaded from the [data repository](https://github.com/biopatrec/biopatrec/tree/Data_Repository) branch. We recommend placing the folders containing these files into a folder called "Data repository" within the BioPatRec root folder.
 
 This is a repository of myoelectric recording sessions ([recSession](recSession.md)) useful for development, as well as for algorithms benchmarking on common data sets.
 
