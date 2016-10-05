@@ -1,6 +1,6 @@
 # Introduction #
 
-The conding standard used in this development is based in the proposed MATLAB coding standard by [Sandberg and Wahde at Chalmers University of Technology](http://www.me.chalmers.se/~mwahde/courses/aa/2012/MatlabCodingStandard.pdf)
+The coding standard used in this development is based in the proposed MATLAB coding standard by [Sandberg and Wahde at Chalmers University of Technology](http://www.me.chalmers.se/~mwahde/courses/aa/2012/MatlabCodingStandard.pdf)
 
 ## Header ##
 
@@ -22,20 +22,20 @@ Variables which lack direct meaning, such as temporary variables inside iteratio
 
 ### Global variables and constants ###
 
-Any global variable or constant shall be named using only upper case letters. If the name includes multiple words, each word shall be seperated with 
+Any global variable or constant shall be named using only upper case letters. If the name includes multiple words, each word shall be separated with 
 
 > e.g.: _'''A\_GLOBAL\_VARIABLE'''_
 
 
-### Iteration varibles ###
+### Iteration variables ###
 
 For iterations; i, j and k shall be used. If needed, a more descriptive name should be used with i,j or k as a prefix.
 
 > e.g. _iPatterns_
 
-### Abbrevations in variables ###
+### Abbreviations in variables ###
 
-If an abbrevation is to be used in a variable name, it shall be placed first in the name and be entirely in lower case.
+If an abbreviation is to be used in a variable name, it shall be placed first in the name and be entirely in lower case.
 
 > e.g. _emgSignal_
 
@@ -45,7 +45,7 @@ Use of suitable prefixes is required.
 
 For iterations, use i,j and k.
 
-For quantaties, use n.
+For quantities, use n.
 
 If dealing with weight or height, use w or h respectively.
 
@@ -61,13 +61,13 @@ See: [CamelCase](http://en.wikipedia.org/wiki/CamelCase)
 
 Names of GUIs must start with "GUI_"_
 
-> _e.g.: GUI\_ThisIsAFuction_
+> _e.g.: GUI\_ThisIsAFunction_
 
 Components inside the GUI are consider as a variables so they follow the same criteria as variables with the addition of to letters that identifies it type of component.
 
 > _e.g. A checkbox component would be named "cb\_variable"_
 
-> _e.g. A pushbottom compoenet would be named "pb\_pushbottom"_
+> _e.g. A pushbutton component would be named "pb\_pushbutton"_
 
 
 ## Code layout ##
