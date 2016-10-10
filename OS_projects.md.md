@@ -18,6 +18,7 @@ These are few links to other open source projects related to limb prosthetics
   * [Wrist Quick Disconnect](https://www.dropbox.com/sh/hwy7ayc3t47g6i7/AADvk3FDkp9xKv0K514O5eHda?dl=0)
   * [The Prosthetic Device Communication Protocol (PDCP)](http://www.unb.ca/research/institutes/biomedical/pdcp.html)
   * [Prosthetics for Kids as a Creative and Social Tool](https://youtu.be/e0ne-XfXtnQ)
+  * [PSYONIC: advanced open source 3D printed hand](http://www.psyonic.co/#home-psyonic)
 
 # Data #
 
