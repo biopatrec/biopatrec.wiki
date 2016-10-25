@@ -77,6 +77,8 @@ The following tests of prediction and control performance can be used:
 
   * [Target Achievement Control (TAC) Test](TAC_Test.md)
 
+  * [Fitts' Law Test] (Fitts_Law_Test.md)
+
 NOTE: To do any real-time testing you must have configured your DAQ card, see [BioPatRec\_StartupGuide](BioPatRec_StartupGuide.md).
 
 # Simultaneous Pattern Recognition #
