@@ -56,6 +56,7 @@ It is probably not a surprise that the media tend to exaggerate and raise false 
   * [Cutting edge prosthetic arms](http://www.youtube.com/watch?v=T6R5bm6qx2E) by Pentagon Channel sometime before May 2008.
 
 **Hardware**
+  * [The Pentagon's Luke Skywalker-inspired bionic arm is FINALLY ready](http://www.dailymail.co.uk/sciencetech/article-4069290/The-Pentagon-s-Luke-Skywalker-inspired-bionic-arm-FINALLY-ready-DARPA-begins-fitting-veterans-prosthetic-limb-powered-muscle-twitches.html) by Mail online, Dec 2016.
   * [Amputee Makes History with APL’s Modular Prosthetic Limb](https://www.youtube.com/watch?v=9NOncx2jU0Q) by JHU, Dec 2014.
   * [Darpa's super-dexterous robot arm gets FDA approval](http://www.wired.co.uk/news/archive/2014-05/12/darpa-robotic-limb-fda-approval) by Wired UK, May 2014.
   * [How its Made Artificial Limbs (socket attachment)](https://www.youtube.com/watch?v=y1T9sS4A7To) by How Its Made, 21 Jan 2014.
