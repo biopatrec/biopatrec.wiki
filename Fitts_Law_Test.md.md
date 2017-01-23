@@ -1,7 +1,7 @@
 # Introduction #
 
 
-The Fitts’ Law Test is a relatively simple tool used to assess the performance of a given control scheme by moving a cursor on a screen using up to three degrees-of-freedom (DOFs). Originally proposed by Fitts in 1954, the Fitts’ Law test has become an international standard (ISO9341-9) for the validation of practically any type of human-computer interface (HCI) including mice, joysticks, touchpads, or even eye-trackers (Zhang & MacKenzie, 2007). 
+The Fitts' Law Test (FLT) is a tool that can be used to evaluate the real-time performance of EMG pattern recognition schemes by moving a cursor on a screen in up to three degrees-of-freedom (DOFs). Originally proposed by Fitts in 1954, the Fitts’ Law test has become an international standard (ISO9341-9) for the validation of practically any type of human-computer interface (HCI) including mice, joysticks, touchpads, or even eye-trackers (Zhang & MacKenzie, 2007). 
 
 Although the Fitts’ Law test is most commonly applied to two-dimensional tasks, our test is modeled after the pseudo 3-D Fitts’ Law task proposed by Scheme and Englehart (2013), where a third DOF is incorporated by allowing control of the size of the cursor.
 
@@ -22,16 +22,7 @@ where _D_ is the distance to the target and _W_ is the target width.
 
 In our Fitts’ Law test, two circles appear on the screen. The first, a medium-sized circular cursor at the center of the screen, and the second, a “target” that is located at a pre-defined “distance” from the first circle and has a pre-defined “width”. The subject is then instructed to move the cursor (up, down, right, left, expand circle, shrink circle) in order to match the location and size of the target circle. The cursor must remain within the target width for a certain period of time, which is defined by the Dwell Time parameter visible on the start screen.
 
-Each “repetition” is composed of 6 target acquisition tasks. Each task corresponds with one of six IDs (See Scheme & Englehart, 2013), which are selected randomly from the sets of parameters below.
-
-* D = 50, W = 10, ID = 2.59
-* D = 50, W = 15, ID = 2.12
-* D = 50, W = 25, ID = 1.59
-* D = 100, W = 10, ID = 3.46
-* D = 100, W = 15, ID = 2.94
-* D = 100, W = 25, ID = 2.32
-
-where _D_ is the target distance and _W_ is the target width.
+Each "trial" is comprised of a series of target acquisition tasks, which are determined by the chosen target parameters (Target Distances, Target Widths, Distance Type, and Target DOF) and are presented in a random order.
 
 Data and metrics from each test are processed and organized via FittsTestMetrics.m and finally stored in the structure fittsTest. Once the test is complete, important metrics such as completion rate, path efficiency, overshoot, stopping distance, and throughput and a graph plotting completion time vs index of difficulty can be displayed by pressing “View Results” in the Fitts’ Law Test GUI. 
 
@@ -43,13 +34,22 @@ Before starting the test there are a number of variables that can be altered. Th
 The parameters are:
 * Trials - The amount of trials to do during the test.
 * Time out (s) - The total time to complete each movement.
-* Repetitions - The amount of repetitions to do for each trial.
-* Speed (pts/s) - The speed of which the cursor can be moved
+* Repetitions - The amount of repetitions to do for each target acquisition task. (Note: when Distance Type: Per DOF is selected, this field will become uneditable and instead show the number of distinct target positions available as determined by the DOFs given to the cursor (Extend Hand, Flex Hand, Open Hand, etc.), and the DOFs given to the target ('Target DOF').)
 * Dwell time (s)- The required time the subject must stay within the width of the target to complete a task.
+* Target Distances (deg) - Array of target distances. Must match length of Target Widths. Separate with commas.
+* Target Widths (deg) - Array of target distances. Must match length of Target Widths. Separate with commas.
+* Distance Type - "Per DOF" or "Euclidean" distance
+ * Euclidean - The locations of the targets in the trial will be chosen randomly from the set of coordinates whose Euclidean distance from the origin equals the input distance value. That is, in the case of a cursor with 3 DOFs
+ Distance = sqrt((x_distance)^2+(y_distance)^2+(r_distance)^2)
+E.g. If distance = 60, a possible set of coordinates in 3 dimensions would be (49.95,-23,24). Or in 2 dimensions a possible set of coordinates would be (-36,0,48). The number of tasks using each index of difficulty will be equal to the number of repetitions multiplied by the number of trials.
+ * Per DOF - Rather than Euclidean distance, input distance values will apply to each DOF allowed. E.g. If distance = 60, a possible set of coordinates when Target DOF = 3 would be (60,60,-60). If Target DOF = 1, a possible set of coordinates would be (0,60,0). Furthermore, in this setting care is taken to treat target direction as a significant parameter, with the total number of target directions being represented by the "Repetitions" input. Here, the number of tasks using each distinct combination of index of difficulty and target direction will equal the number of trials.
+
   
 In addition, the direction controls for the cursor (Expand Circle, Shrink, Circle, Right, Left, Up, and Down) can be customized to accommodate Fitts’ Law tests of 1, 2, or 3 degrees of freedom using any movement input (Open Hand, Close Hand, Flex Hand, Pronation, etc.) that exists within the PatRec structure. 
 
 **Note:** in order to work, each direction that is assigned an input movement must have its reciprocal direction selected too (Expand and Shrink, Right and Left, Up and Down), or else neither direction will be included in the test.
+
+The speed (deg/s) of cursor movement can be set in the Real-Time PatRec GUI prior to opening the Fitts' Law Test GUI.
 
 # Recommendations #
 The following values are recommended for a test with 3-DOF:
