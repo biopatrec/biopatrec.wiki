@@ -51,7 +51,7 @@ In addition, the direction controls for the cursor (Expand Circle, Shrink, Circl
 The speed (deg/s) of cursor movement can be set in the Real-Time PatRec GUI prior to opening the Fitts' Law Test GUI.
 
 # Recommendations #
-The following values are recommended for a test with six movements:
+The following test parameters are recommended for a test with six movements:
 * Trials: at least 1
 * Time out: 15 seconds
 * Repetitions: 6
