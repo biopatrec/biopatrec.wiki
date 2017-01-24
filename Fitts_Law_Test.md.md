@@ -32,17 +32,17 @@ Additionally, if data from a previous Fitts’ Law Test wants to be viewed, it c
 
 Before starting the test there are a number of variables that can be altered. These can be changed to alter the length, repetition and difficulty of the test.
 The parameters are:
-* Trials - The amount of trials to do during the test.
-* Time out (s) - The total time to allowed to reach the target
-* Repetitions - The amount of repetitions to do for each target acquisition task. (Note: when 'Distance Type: Per DOF' is selected, this field will become uneditable and instead show the number of distinct target positions available as determined by the DOFs given to the cursor (Extend Hand, Flex Hand, Open Hand, etc.), and the DOFs given to the target ('Target DOF').)
-* Dwell time (s)- The required time the subject must stay within the width of the target to complete a task.
-* Target Distances (deg) - Array of target distances. Must match length of Target Widths. Separate with commas.
-* Target Widths (deg) - Array of target distances. Must match length of Target Widths. Separate with commas.
-* Distance Type - "Per DOF" or "Euclidean" distance
- * Euclidean - The locations of the targets in the trial will be chosen randomly from the set of coordinates whose Euclidean distance from the origin equals the input distance value. That is, in the case of a cursor with 3 DOFs
+* **Trials** - The amount of trials to do during the test.
+* **Time out (s)** - The total time to allowed to reach the target
+* **Repetitions** - The amount of repetitions to do for each target acquisition task. (Note: when 'Distance Type: Per DOF' is selected, this field will become uneditable and instead show the number of distinct target positions available as determined by the DOFs given to the cursor (Extend Hand, Flex Hand, Open Hand, etc.), and the DOFs given to the target ('Target DOF').)
+* **Dwell time (s)**- The required time the subject must stay within the width of the target to complete a task.
+* **Target Distances (deg)** - Array of target distances. Must match length of Target Widths. Separate with commas.
+* **Target Widths (deg)** - Array of target distances. Must match length of Target Widths. Separate with commas.
+* **Distance Type** - "Per DOF" or "Euclidean" distance
+ * _Euclidean_ - The locations of the targets in the trial will be chosen randomly from the set of coordinates whose Euclidean distance from the origin equals the input distance value. That is, in the case of a cursor with 3 DOFs
  Distance = sqrt((x_distance)^2+(y_distance)^2+(r_distance)^2)
 E.g. If distance = 60, a possible set of coordinates in 3 dimensions would be (49.95,-23,24). Or in 2 dimensions a possible set of coordinates would be (-36,0,48). The number of tasks using each index of difficulty will be equal to the number of repetitions multiplied by the number of trials.
- * Per DOF - Rather than Euclidean distance, input distance values will apply to each DOF allowed. E.g. If distance = 60, a possible set of coordinates when Target DOF = 3 would be (60,60,-60). If Target DOF = 1, a possible set of coordinates would be (0,60,0). Furthermore, in this setting care is taken to treat target direction as a significant parameter, with the total number of target directions being represented by the "Repetitions" input. Here, the number of tasks using each distinct combination of index of difficulty and target direction will equal the number of trials.
+ * _Per DOF_ - Rather than Euclidean distance, input distance values will apply to each DOF allowed. E.g. If distance = 60, a possible set of coordinates when Target DOF = 3 would be (60,60,-60). If Target DOF = 1, a possible set of coordinates would be (0,60,0). Furthermore, in this setting care is taken to treat target direction as a significant parameter, with the total number of target directions being represented by the "Repetitions" input. Here, the number of tasks using each distinct combination of index of difficulty and target direction will equal the number of trials.
   
 In addition, the direction controls for the cursor (Expand Circle, Shrink, Circle, Right, Left, Up, and Down) can be customized to accommodate Fitts’ Law tests of 1, 2, or 3 degrees of freedom using any movement input (Open Hand, Close Hand, Flex Hand, Pronation, etc.) that exists within the PatRec structure. 
 
