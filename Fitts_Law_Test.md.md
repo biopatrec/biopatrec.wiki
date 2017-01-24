@@ -54,20 +54,20 @@ The speed (deg/s) of cursor movement can be set in the Real-Time PatRec GUI prio
 The following values are recommended for a test with six movements:
 * Trials: at least 1
 * Time out: 15 seconds
-* Repetitions: at least 3
+* Repetitions: 6
 * Dwell Time: 1 second
 * Target Distances: 30,30,60,60
 * Target Widths: 13,18,13,18
-* Distance Type: Euclidean
+* Distance Type: Per DOF
 * Target DOF: 3
 * Speed: 2 deg/s
 
 **Cursor Controls**
-Right: Extend Hand (Flex Hand if using left arm)
-Left: Flex Hand (Extend Hand if using right arm)
-Up: Supination
-Down: Pronation
-Expand Circle: Open Hand
-Shrink Circle: Close Hand
+Right: Extend Hand (Flex Hand if using left arm)  
+Left: Flex Hand (Extend Hand if using right arm)  
+Up: Supination  
+Down: Pronation  
+Expand Circle: Open Hand  
+Shrink Circle: Close Hand  
 
 
