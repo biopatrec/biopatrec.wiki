@@ -63,11 +63,11 @@ The following values are recommended for a test with six movements:
 * Speed: 2 deg/s
 
 **Cursor Controls**
-Right: Extend Hand (Flex Hand if using left arm)  
-Left: Flex Hand (Extend Hand if using right arm)  
-Up: Supination  
-Down: Pronation  
-Expand Circle: Open Hand  
-Shrink Circle: Close Hand  
+* Right: Extend Hand (Flex Hand if using left arm)  
+* Left: Flex Hand (Extend Hand if using right arm)  
+* Up: Supination  
+* Down: Pronation  
+* Expand Circle: Open Hand  
+* Shrink Circle: Close Hand  
 
 
