@@ -16,6 +16,7 @@
     * [SigFeatures](SigFeatures.md)
     * [PatRec](PatRec.md)
     * [Control](Control.md)
+    * [DataAnalysis](DataAnalysis.md)
   * Data structures:
     * [recSession](recSession.md)
     * [sigTreated](sigTreated.md)
