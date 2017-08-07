@@ -84,3 +84,18 @@ Remember that even if you are using the same data to compare different algorithm
   * The first channel was always placed along the extensor carpi ulnaris
   * The proximal electrode of each bipole was always connected to the positive terminal of the acquisition device.
   * For more info on amplifiers setup see the linked article.
+
+##[8mov16chLowerLimb (Lower Limb recordings, study on electrode configurations)](link)##
+  * recordings on 2 separate groups of 8 participants each
+    * Targeted Monopolar Configuration (TMC) vs. Targeted Bipolar Configuration (TBC) 8 channels each
+    * Untargeted Monopolar Configuration (UMC) with 16 channels
+  * for each group 8 subjects execute 8 movements  
+    * knee flexion/extension, 
+    * ankle plantarflexion/dorsiflexion, 
+    * hip rotation medial/lateral, 
+    * tibial rotation medial/lateral
+  * 4 seconds contraction time with 4 seconds for relaxation between each repetition
+  * 3 repetitions of each motion
+  * 2000 Hz sampling rate
+  * acquisition system with 16 channels
+  * for more info the electrode configurations, acquisition system and recording session see the linked article.
