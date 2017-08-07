@@ -85,7 +85,7 @@ Remember that even if you are using the same data to compare different algorithm
   * The proximal electrode of each bipole was always connected to the positive terminal of the acquisition device.
   * For more info on amplifiers setup see the linked article.
 
-##[8mov16chLowerLimb (Lower Limb recordings, study on electrode configurations)](link)##
+##[8mov16chLowerLimb (Lower Limb recordings, study on electrode configurations)](https://github.com/biopatrec/biopatrec/tree/Data_Repository/8mov16chLowerLimb)##
   * recordings on 2 separate groups of 8 participants each
     * Targeted Monopolar Configuration (TMC) vs. Targeted Bipolar Configuration (TBC) 8 channels each
     * Untargeted Monopolar Configuration (UMC) with 16 channels
