@@ -1,6 +1,6 @@
 # Popular “Science” on Artificial Limbs / Bionic Limbs / Robotic Prostheses #
 
-If you are looking at this page as an introduction to the field, or just for curiosity, please be aware that the content of these articles has not been scientifically reviewed, and therefore any information provided must be taken with caution and not as the absolute truth. Of course, we cannot generalize completely, as few of them can be accurate (but really just few).
+If you are looking at this page as an introduction to the field, or just for curiosity, please be aware that the content of these articles has not been scientifically reviewed, and therefore all information provided by the authors must be taken with caution and not as the absolute truth. Of course, we cannot generalize completely, as few of them are accurate (not the majority though).
 
 It is probably not a surprise that the media tend to exaggerate and raise false expectations on what science and technology can currently offer. At the same time, there is no doubt that the amount and quality of the work done by the scientists and engineers featured in these videos deserves recognition and respect. Unfortunately, their work is often misinterpreted by some “journalist” that feel that without exaggerated promises of futuristic achievements, it is not interesting enough to be published. With that being said, it is our responsibility as a community of professionals to share and comment on these articles, so please feel free to do so! 
 
@@ -9,7 +9,7 @@ It is probably not a surprise that the media tend to exaggerate and raise false 
 
   * We don’t really have the technology today to fully replace the functionality of a biological limb, thus we are not really close to create a “Robocop”, and definitely there is no need to worry about the threat of “Terminator” anytime soon.
 
-  * The term "bionic" is often misused and therefore now ambiguous. There was a time when it meant an augmentation to the biological capabilities (stronger, faster, more accurate, etc...). Although originally was more on the side of biologically inspired mechatronics. Anyway, the fact is that if we cannot fully replace the biological limbs, we can hardly augmented them, as an exoskeleton would do for instance.
+  * The term "bionic" is often misused and therefore now ambiguous. There was a time when it meant an augmentation to the biological capabilities (stronger, faster, more accurate, etc...). Although originally was more on the side of biologically inspired mechatronics. Anyway, the fact is that if we cannot fully replace the biological limbs, we can hardly augmented them, as an exoskeleton could do for instance.
 
   * The media often use the phrase "mind controlled" or "thought controlled". This is at some extend true, but only because the brain basically controls everything we do! However, this might give the false impression that the prosthesis is controlled by simple "imagining" or "thinking", without any other muscular response, whereas in reality these signals are often recorded from muscles or the motor cortex rather than in any other area of the brain where "imagination" can take place (e.g. prefrontal cortex).
 
@@ -17,7 +17,7 @@ It is probably not a surprise that the media tend to exaggerate and raise false 
 
   * Lower limb prosthetics currently do a better job restoring functionality than upper limb prosthetics.
 
-  * We have progressed tremendously on the hardware and software of robotic arms; we are now struggling on how to control them. As today, we CANNOT really do it naturally and intuitively OUTSIDE of controlled environments. We can do it with limited degrees of freedom within the lab and in short periods of time. Sadly, most of the media uses this to insinuate that patients are doing it in their daily activities as well.
+  * We have progressed tremendously on the hardware and software of robotic arms; we are now struggling on how to control them. As today, we CANNOT really do it fully in a way that is natural and intuitive OUTSIDE of controlled environments. We can do it with limited degrees of freedom within the lab and in short periods of time. Sadly, most of the media uses this to insinuate that patients are doing it in their daily activities as well, which is innacuarate.
 
   * We have rather advanced prosthetic devices since at least a decade, and yet, most of the patients do not use robotic/powered prostheses at all! That is probably the greatest indicator that most of the sophisticated prosthetics we see in the media, can only be used in the lab.
 
@@ -70,6 +70,7 @@ It is probably not a surprise that the media tend to exaggerate and raise false 
   * [Inexpensive home-brewed prostheses created using 3D printers](http://www.gizmag.com/inexpensive-prostheses/26009/) by Gizmag in Jan 2013.
 
 **Alternatives**
+  * [Luke Skywalker’s bionic hand made possible by ultrasound technology](http://www.news.gatech.edu/2017/12/11/force-strong-amputee-controls-individual-prosthetic-fingers) by Gorgia Tech, Dec 2017
   * [7 Finger Robot](http://youtu.be/FTJW5YSRZhw) by MIT July 2014.
 
 ## Media on commercially available prostheses ##
