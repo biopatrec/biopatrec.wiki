@@ -10,6 +10,8 @@ These are few links to other open source projects related to limb prosthetics
 
 # Hardware #
 
+  * [The Handi Hand - Blinc](https://blincdev.ca/the-handi-hand/overview/)
+  * [The Bento Arm - Blinc](https://blincdev.ca/the-bento-arm/overview/)
   * [The Open Hand Project](http://www.openhandproject.org)
   * [e-NABLE](http://enablingthefuture.org)
   * [Open Bionics (COM)](http://www.openbionics.com)
