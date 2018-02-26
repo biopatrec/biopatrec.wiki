@@ -25,6 +25,8 @@ See [Troubleshooting](Troubleshooting.md) for issues.
 In BioPatRec\_TRE, it has been added a new set of functions really useful in the case the user would like to use (or add) new custom acquisition devices. The use of new device will be totally transparent to the other BioPatRec functions like the recording session, feature extraction or pattern recognition and so on. To do this, the user must be able to write his own routines for the new device and properly place them in the correct files into the COMM/AFE folder.
 Here few tips..
 
+**Note:** In versions BioPatRec\_FRA and earlier, new devices are added to the drop-down list in GUI_AFEselection.fig using GUIDE. After BioPatRec\_FEM, new devices are instead added to the `deviceNames` variable in GUI_AFEselection.m.
+
 All the acquisition process must be divided into these .m files
 
 ![https://github.com/biopatrec/biopatrec/blob/wiki/img/BioPatRec_TRE/BioPatRec_TRE_OCDfunctions.png](https://github.com/biopatrec/biopatrec/blob/wiki/img/BioPatRec_TRE/BioPatRec_TRE_OCDfunctions.png)
