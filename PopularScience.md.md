@@ -94,6 +94,7 @@ It is probably not a surprise that the media tend to exaggerate and raise false 
 Keep in mind that presenters would mostly focused on their group's work, and of course, their own approach to the different problems.
 
 #### Control ####
+  * [Biomechatronic limbs and neurorehabilitation](https://youtu.be/b4zQCSnAi1w) by Max Ortiz Catalan at Monash University, Sep 2017.
   * [Bionic limbs integrated to bone, nerves, and muscles](http://youtu.be/V4UQU4392wM) by Max Ortiz Catalan at TEDx Göteborg, Nov 2014.
   * [Targeted Muscle Reinnervation](https://www.youtube.com/watch?v=6J_I9NlkHJc) by Pedro Irazoqui at nanoHUB.org, Apr 2014.
   * [The new bionics that let us run, climb and dance](http://www.ted.com/talks/hugh_herr_the_new_bionics_that_let_us_run_climb_and_dance#t-534507) by Hugh Herr at TED,  Mar 2014.
