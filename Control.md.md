@@ -1,6 +1,6 @@
 # Control Framework and Control Algorithms #
 
-The **Control** folder contains routines for [Device](how to add prosthetic devices.md)/[VRE](VRE.md) control (namely the _control framework_), as well as control algorithms to be executed during real-time pattern recognition. The control algorithms can be selected in the [GUI\_TestPatRec\_Mov2Mov](GUI_TestPatRec_Mov2Mov.md)
+The **Control** folder contains routines for [Device](how-to-add-prosthetic-devices.md)/[VRE](VRE.md) control (namely the _control framework_), as well as control algorithms to be executed during real-time pattern recognition. The control algorithms can be selected in the [GUI\_TestPatRec\_Mov2Mov](GUI_TestPatRec_Mov2Mov.md)
 
 ## Control Framework for Physical and Virtual Devices ##
 In BioPatRec TRE the compatibility of the platform with any commercially available robotic hardware has been improved by developing the control framework. With respect to the previous version of BioPatRec (which allowed to send driving commands only), a bi-directional communication protocol has been implemented in the TRE release which allows to both drive motors and receive information from eventual sensors available in the controlled device.
