@@ -7,7 +7,7 @@ In BioPatRec TRE the compatibility of the platform with any commercially availab
 Such protocol can be used as a reference for newly developed (i.e. custom) robotic devices where access to firmware is available. Additionally, devices for which only access to the communication protocol is available (e.g. commercial device) can still be controlled through BioPatRec, provided that a few additional steps are followed. In particular:
 
   * the [Movements\_Protocol](Movements_Protocol.md) is used to send commands to both external devices and the VRE
-  * the [Sensors\_Protocol](sensors protocol.md) is used to collect readouts from sensors available in the controlled device
+  * the [Sensors\_Protocol](sensors-protocol.md) is used to collect readouts from sensors available in the controlled device
 
 Please also check the [Device](how to add prosthetic devices.md) and the [VRE](VRE.md) pages for more information on how to control external devices and how to use the Virtual Reality Environment, respectively.
 
