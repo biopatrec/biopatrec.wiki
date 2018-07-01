@@ -25,6 +25,7 @@ It is probably not a surprise that the media tend to exaggerate and raise false 
 
 ## Media on artificial limbs ##
 **Control and Sensory Feedback**
+  * [Beyond bionics: how the future of prosthetics is redefining humanity](https://youtu.be/GgTwa3CPrIE) by The Guardian, Jun 2018 (Neural interfacing for prosthetic limb are mostly peripheral rather than central).
   * [This Mind-Controlled Bionic Arm Can Touch and Feel](https://youtu.be/F_brnKz_2tI) by Motherboard, Aug 2016 (the claims of "first" are not actually true).
   * [Bionic arm: A pioneering union between man and machine - The Cure](https://youtu.be/7_lvVgth_ec) by Aljazeera, Jul 2016.
   * [Creating a Prosthetic Hand That Can Feel](http://spectrum.ieee.org/biomedical/bionics/creating-a-prosthetic-hand-that-can-feel) by IEEE Spectrum, Apr 2016.
