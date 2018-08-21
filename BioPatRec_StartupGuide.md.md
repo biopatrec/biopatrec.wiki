@@ -174,3 +174,34 @@ The structure [recSession](recSession.md) will be generated as a result.
 NOTE: Leave the default options for _Active, COM/port, and Show_. Unless you have the required hardware and software.
 
 See [sEMG](sEMG.md) for tips on how to perform surface electromyography
+
+# How to use Thalmic MyoArmband #
+
+## Setup ##
+
+ * Download MyoConnect from https://developer.thalmic.com/downloads and set it up by following the given instructions
+ * If a NI-Device is connected to the PC, skip this point. If you don’t know if there is a NI-Device connected to your PC you can find out by typing ‘daq.getDevices()’ in Matlab’s prompt.
+   * Download NI-DAQmx 17.6.0 from http://www.ni.com/download/ni-daqmx-17.6/7169/en/
+   * Unpack the Zip-file, invoke setup.exe and restart the system afterwards
+   * Open the software 'NI Max'
+   * Add a new device by a right click on 'Devices & Interfaces'
+   * Choose a NI USB-6009 for instance as the simulated device
+   * Restart Matlab and type 'daq.getDevices()' in prompt. If no device is found, you may follow the steps at http://www.ni.com/tutorial/3698/en/
+ * Plug the Bluetooth Dongle (Bluetooth Adapter) of the Myoband in the PC
+ * Open MyoConnect application and open the 'ArmBand Manager' to check the device's status and settings. You can find it in the in the Notification Area (Windows). By right click on the MyoBand icon you can open it.
+   * Open the KeyBordManager application and deactivate all the commands, otherwise they may interfere with the intended use of the MyoBand
+ * Tap the bluetooth logo on the MyoBand and wait until connection is available. The logo should turn blue.  Then follow the instructions on the desktop notifications if any.
+ * In BioPatRec: select the MyoBand in the AFE selection. The recording parameters will be set automatically. Verify that the port is set to 'NI'
+
+## Usage ##
+ * Plug the Bluetooth Dongle (Bluetooth Adapter) of the Myoband in the PC
+ * Open MyoConnect application and open the 'ArmBand Manager' to check the device's status and settings. You can find it in the in the Notification Area (Windows). By right click on the MyoBand icon you can open it.
+   * Open the KeyBordManager application and deactivate all the commands, otherwise they may interfere with the intended use of the MyoBand
+ * Tap the bluetooth logo on the MyoBand and wait until connection is available. The logo should turn blue.  Then follow the instructions on the desktop notifications if any.
+ * In BioPatRec: select the MyoBand in the AFE selection. The recording parameters will be set automatically. Verify that the port is set to 'NI'
+
+## Troubleshooting ##
+ * In case no signal is recorded
+   * Make sure the MyoBand is connected properly by checking the status in MyoConnect's ArmBand Manager as explained previously
+   * Make sure that a NI-Device is connected by entering 'daq.getDevices()' in Matlab's prompt
+      * If any devices is available, plug in your NI-DAQ or setup the virtual NI-DAQ as explained previously in the SETUP section
