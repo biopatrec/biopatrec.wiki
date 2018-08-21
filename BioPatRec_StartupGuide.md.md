@@ -189,15 +189,15 @@ See [sEMG](sEMG.md) for tips on how to perform surface electromyography
    * Restart Matlab and type 'daq.getDevices()' in prompt. If no device is found, you may follow the steps at http://www.ni.com/tutorial/3698/en/
  * Plug the Bluetooth Dongle (Bluetooth Adapter) of the Myoband in the PC
  * Open MyoConnect application and open the 'ArmBand Manager' to check the device's status and settings. You can find it in the in the Notification Area (Windows). By right click on the MyoBand icon you can open it.
-   * Open the KeyBordManager application and deactivate all the commands, otherwise they may interfere with the intended use of the MyoBand
- * Tap the bluetooth logo on the MyoBand and wait until connection is available. The logo should turn blue.  Then follow the instructions on the desktop notifications if any.
+   * Open the 'KeyBord Manager' application and deactivate all the commands, otherwise they may interfere with the intended use of the MyoBand
+ * Tap the Bluetooth logo on the MyoBand and wait until connection is available. The logo should turn blue.  Then follow the instructions on the desktop notifications if any.
  * In BioPatRec: select the MyoBand in the AFE selection. The recording parameters will be set automatically. Verify that the port is set to 'NI'
 
 ## Usage ##
  * Plug the Bluetooth Dongle (Bluetooth Adapter) of the Myoband in the PC
  * Open MyoConnect application and open the 'ArmBand Manager' to check the device's status and settings. You can find it in the in the Notification Area (Windows). By right click on the MyoBand icon you can open it.
-   * Open the KeyBordManager application and deactivate all the commands, otherwise they may interfere with the intended use of the MyoBand
- * Tap the bluetooth logo on the MyoBand and wait until connection is available. The logo should turn blue.  Then follow the instructions on the desktop notifications if any.
+   * Open the 'KeyBord Manager' application and deactivate all the commands, otherwise they may interfere with the intended use of the MyoBand
+ * Tap the Bluetooth logo on the MyoBand and wait until connection is available. The logo should turn blue.  Then follow the instructions on the desktop notifications if any.
  * In BioPatRec: select the MyoBand in the AFE selection. The recording parameters will be set automatically. Verify that the port is set to 'NI'
 
 ## Troubleshooting ##
