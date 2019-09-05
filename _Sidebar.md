@@ -6,6 +6,7 @@
   * [Data Repository](Data_Repository.md)
   * [Wiki content](Wiki_content.md)
   * [Functions roadmap](BioPatRec_Roadmap.md)
+    * [RoadMap\_FEM](RoadMap_FEM.md)
     * [RoadMap\_FRA](RoadMap_FRA.md)
     * [RoadMap\_TRE](RoadMap_TRE.md)
     * [RoadMap\_TVA](RoadMap_TVA.md)
