@@ -35,6 +35,8 @@ This is a quick and general overview of the most relevant functions used in BioP
     * Filters
       * Power Line Harmonics
       * Notch 50 Hz
+      * Notch 60 Hz
+      * PLH North America
       * Spatial
         * SDF
         * DDF
