@@ -12,9 +12,13 @@ This is a quick and general overview of the most relevant functions used in BioP
     * [DAQShow\_SBI](DAQShow_SBI.md)
       * [InitSBI\_NI](InitSBI_NI.md)
 
+  * [pb\_plotSelected_Callback](pb_plotSelected_Callback) (Plot Selected Channel)
+  * [pb\_plotAll_Callback](pb_plotAll_Callback) (Plot All Channels)
+
   * [pb\_ApplyButter_Callback](pb_ApplyButter_Callback.md) (Apply Butter)
     * ApplyButterFilter
       * Data Show
+  * pb\_cropSig_Callback (Crops Signal)
   * pb\_ApplySepAlg_Callback (Performs Signal Separation)
     * ComputeSigSep
 
@@ -35,8 +39,6 @@ This is a quick and general overview of the most relevant functions used in BioP
     * Filters
       * Power Line Harmonics
       * Notch 50 Hz
-      * Notch 60 Hz
-      * PLH North America
       * Spatial
         * SDF
         * DDF
