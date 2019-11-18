@@ -88,7 +88,7 @@ This is a quick and general overview of the most relevant functions used in BioP
 
 # Pattern Recognition (PatRec) #
    
-## GUI\_PatRec ## [GUI\_PatRec](GUI_PatRec.md)
+## [GUI\_PatRec](GUI_PatRec.md) ##
 
   * pb_RunOfflineTraining_Callback (Run Offline Training)
     * Rand\_sigFeatures
