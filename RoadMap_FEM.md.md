@@ -44,8 +44,7 @@ This is a quick and general overview of the most relevant functions used in BioP
         * DDF
         * DDF Abs
     * Advanced Processing
-      * Wavelet de-noise
-      * Motion filter
+      * Virtual Reference
     * Tools
       * Select artifact for DB
       * Add Noise
@@ -79,10 +78,51 @@ This is a quick and general overview of the most relevant functions used in BioP
             * for other custom devices
               * ..
             * DataShow
+
+  * tb\_ArmLeg
+
 ## GUI\_RecordingSessionShow ##
 
   * pb\_Load
     * DataShow
+
+# Pattern Recognition (PatRec) #
+   
+## GUI\_PatRec ## [GUI\_PatRec](GUI_PatRec.md)
+
+  * pb_RunOfflineTraining_Callback (Run Offline Training)
+    * Rand\_sigFeatures
+    * Get the [xSets](xSets.md)
+      * GetSets\_Stack, or
+      * GetSets\_Stack\_IndvMov, or
+      * GetSets\_Stack\_MixedOut
+    * Normalize\_TrV
+    * Creates ([PatRec\_Topologies](PatRec_Topologies.md))
+    * OfflinePatRecTraining (returns [patRec](patRec.md))
+      * xTraining routines (MLP, LDA, etc...)
+    * [Accuracy\_patRec](Accuracy_patRec.md) (uses [patRec](patRec.md))
+      * NormalizeSet
+      * OneShotPatRecClassifier
+        * Calls ([PatRec\_Topologies](PatRec_Topologies.md))
+          * OneShotPatRec
+            * xTest routines
+
+  * pb_RealtimePatRec_Callback (uses [patRec](patRec.md))
+    * InitSBI\_NI
+    * [SignalProcessing\_RealtimePatRec](SignalProcessing_RealtimePatRec.md)
+      * ApplyFilters
+      * MotionFilt
+      * WaveletSignalDenoising
+          * msWaveletDec
+          * msWaveletThr
+          * msWaveletShrink
+          * msWaveletRec
+      * GetSigFeatures
+      * NormalizeSet
+    * OneShotPatRecClassifier
+      * Calls ([PatRec\_Topologies](PatRec_Topologies.md))
+        * OneShotPatRec
+          * xTest routines
 
 # Signal Treatment (SigTreatment) #
 
@@ -120,43 +160,7 @@ This is a quick and general overview of the most relevant functions used in BioP
     * GetSigFeatures
       * Calls every feature computation routines `GetSigFeatures_xxx`
 
-# Pattern Recognition (PatRec) #
 
-  * Main GUI: [GUI\_PatRec](GUI_PatRec.md)
-
-  * OfflinePatRec
-    * Rand\_sigFeatures
-    * Get the [xSets](xSets.md)
-      * GetSets\_Stack, or
-      * GetSets\_Stack\_IndvMov, or
-      * GetSets\_Stack\_MixedOut
-    * Normalize\_TrV
-    * Creates ([PatRec\_Topologies](PatRec_Topologies.md))
-    * OfflinePatRecTraining (returns [patRec](patRec.md))
-      * xTraining routines (MLP, LDA, etc...)
-    * [Accuracy\_patRec](Accuracy_patRec.md) (uses [patRec](patRec.md))
-      * NormalizeSet
-      * OneShotPatRecClassifier
-        * Calls ([PatRec\_Topologies](PatRec_Topologies.md))
-          * OneShotPatRec
-            * xTest routines
-
-  * RealtimePatRec (uses [patRec](patRec.md))
-    * InitSBI\_NI
-    * [SignalProcessing\_RealtimePatRec](SignalProcessing_RealtimePatRec.md)
-      * ApplyFilters
-      * MotionFilt
-      * WaveletSignalDenoising
-          * msWaveletDec
-          * msWaveletThr
-          * msWaveletShrink
-          * msWaveletRec
-      * GetSigFeatures
-      * NormalizeSet
-    * OneShotPatRecClassifier
-      * Calls ([PatRec\_Topologies](PatRec_Topologies.md))
-        * OneShotPatRec
-          * xTest routines
 
 # Control Algorithms #
 
