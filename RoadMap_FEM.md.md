@@ -50,6 +50,10 @@ This is a quick and general overview of the most relevant functions used in BioP
       * Add Noise
       * Plot figure
 
+## GUI\_SNR ##
+
+## GUI\_AFEselection ##
+
 ## GUI\_Recording Session ##
 
   * pb\_Record
@@ -85,44 +89,6 @@ This is a quick and general overview of the most relevant functions used in BioP
 
   * pb\_Load
     * DataShow
-
-# Pattern Recognition (PatRec) #
-   
-## [GUI\_PatRec](GUI_PatRec.md) ##
-
-  * pb_RunOfflineTraining_Callback (Run Offline Training)
-    * Rand\_sigFeatures
-    * Get the [xSets](xSets.md)
-      * GetSets\_Stack, or
-      * GetSets\_Stack\_IndvMov, or
-      * GetSets\_Stack\_MixedOut
-    * Normalize\_TrV
-    * Creates ([PatRec\_Topologies](PatRec_Topologies.md))
-    * OfflinePatRecTraining (returns [patRec](patRec.md))
-      * xTraining routines (MLP, LDA, etc...)
-    * [Accuracy\_patRec](Accuracy_patRec.md) (uses [patRec](patRec.md))
-      * NormalizeSet
-      * OneShotPatRecClassifier
-        * Calls ([PatRec\_Topologies](PatRec_Topologies.md))
-          * OneShotPatRec
-            * xTest routines
-
-  * pb_RealtimePatRec_Callback (uses [patRec](patRec.md))
-    * InitSBI\_NI
-    * [SignalProcessing\_RealtimePatRec](SignalProcessing_RealtimePatRec.md)
-      * ApplyFilters
-      * MotionFilt
-      * WaveletSignalDenoising
-          * msWaveletDec
-          * msWaveletThr
-          * msWaveletShrink
-          * msWaveletRec
-      * GetSigFeatures
-      * NormalizeSet
-    * OneShotPatRecClassifier
-      * Calls ([PatRec\_Topologies](PatRec_Topologies.md))
-        * OneShotPatRec
-          * xTest routines
 
 # Signal Treatment (SigTreatment) #
 
@@ -160,7 +126,60 @@ This is a quick and general overview of the most relevant functions used in BioP
     * GetSigFeatures
       * Calls every feature computation routines `GetSigFeatures_xxx`
 
+# Feature Selection (FeatureSelection) #
 
+# Data Analysis (DataAnalysis) #
+
+# Pattern Recognition (PatRec) #
+   
+## [GUI\_PatRec](GUI_PatRec.md) ##
+
+  * pb_GetFeatures_Callback (Get Sig. Features)
+    * load [recSession](recSession.md)
+    * calls GUI\_SigTreatment
+
+  * pb_featureSelection_Callback (Feature Selection)
+    * 
+
+  * pb_RunOfflineTraining_Callback (Run Offline Training)
+    * Rand\_sigFeatures
+    * Get the [xSets](xSets.md)
+      * GetSets\_Stack, or
+      * GetSets\_Stack\_IndvMov, or
+      * GetSets\_Stack\_MixedOut
+    * Normalize\_TrV
+    * Creates ([PatRec\_Topologies](PatRec_Topologies.md))
+    * OfflinePatRecTraining (returns [patRec](patRec.md))
+      * xTraining routines (MLP, LDA, etc...)
+    * [Accuracy\_patRec](Accuracy_patRec.md) (uses [patRec](patRec.md))
+      * NormalizeSet
+      * OneShotPatRecClassifier
+        * Calls ([PatRec\_Topologies](PatRec_Topologies.md))
+          * OneShotPatRec
+            * xTest routines
+
+  * pb_RealtimePatRec_Callback (uses [patRec](patRec.md))
+    * InitSBI\_NI
+    * [SignalProcessing\_RealtimePatRec](SignalProcessing_RealtimePatRec.md)
+      * ApplyFilters
+      * MotionFilt
+      * WaveletSignalDenoising
+          * msWaveletDec
+          * msWaveletThr
+          * msWaveletShrink
+          * msWaveletRec
+      * GetSigFeatures
+      * NormalizeSet
+    * OneShotPatRecClassifier
+      * Calls ([PatRec\_Topologies](PatRec_Topologies.md))
+        * OneShotPatRec
+          * xTest routines
+
+## [GUI\_TacTest](GUI_TacTest.md) ##
+
+## [GUI\_TestPatRec\_Mov2Mov](GUI\_TestPatRec\_Mov2Mov.md) ##
+
+## [GUI\_Threshold](GUI\_Threshold.md) ##
 
 # Control Algorithms #
 
@@ -177,6 +196,8 @@ see [Control](Control.md)
 # Device Control #
 
 see [Motors\_Protocol](Motors_Protocol.md)
+
+# Virtual Reality (VRE) #
 
 ### Object-oriented (OOP) ###
   * Move buttons at GUI\_TestPatRec\_Mov2Mov
