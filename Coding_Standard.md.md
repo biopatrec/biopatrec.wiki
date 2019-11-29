@@ -8,7 +8,7 @@ Every source file must include this [header](Copyright_Notice.md)
 
 ## Coding Standard ##
 
-Naming of variables, methods etc, should have descriptive names that give a direct indication to what it does.
+Naming of all variables, methods etc, should have descriptive names that give a direct indication to what it does.
 
 ### Variables ###
 
@@ -18,18 +18,16 @@ First letter shall always be in lower case. If the variable name includes multip
 
 > e.g.: _aLocalVariable_
 
-Variables which lack direct meaning, such as temporary variables inside iterations, may ignore the requirements of having a descriptive name.
-
 ### Global variables and constants ###
 
-Any global variable or constant shall be named using only upper case letters. If the name includes multiple words, each word shall be separated with 
+Global variables should be avoided at all costs unless they are used as constants. Any global variables or constants used shall be named using only upper case letters. If the name includes multiple words, each word shall be separated with an underscore.
 
-> e.g.: _'''A\_GLOBAL\_VARIABLE'''_
+> e.g.: _'''A\_GLOBAL\_CONSTANT'''_
 
 
 ### Iteration variables ###
 
-For iterations; i, j and k shall be used. If needed, a more descriptive name should be used with i,j or k as a prefix.
+For iterations; a descriptive name should be used with i, j or k as a prefix.
 
 > e.g. _iPatterns_
 
@@ -45,7 +43,7 @@ Use of suitable prefixes is required.
 
 For iterations, use i,j and k.
 
-For quantities, use n.
+For quantities, use n or num.
 
 If dealing with weight or height, use w or h respectively.
 
